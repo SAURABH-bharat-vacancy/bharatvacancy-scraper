@@ -31,7 +31,7 @@
  },
  "-35ee52f7": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "-51181c51": {
   "status": "nopdf"
@@ -59,6 +59,9 @@
  },
  "-796b7690": {
   "status": "nopdf"
+ },
+ "-8eb193e7": {
+  "status": "notext"
  },
  "-989cd74d": {
   "status": "nopdf"
@@ -302,11 +305,11 @@
  },
  "2024-320739de": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "2024-b9d5633e": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "2024-fa9f2ff8": {
   "status": "fail",
@@ -445,6 +448,9 @@
  },
  "2026-amendment-dated-17-04-2026-8e288b1f": {
   "status": "nopdf"
+ },
+ "2026-e7e8831d": {
+  "status": "notext"
  },
  "23-09-2026-472403d2": {
   "status": "ok"
@@ -880,6 +886,9 @@
  },
  "advertisement-for-junior-associate-consultants-for-engaging-as-radio-operators-in-chennai-1dc2769c": {
   "status": "nopdf"
+ },
+ "advertisement-for-lecturer-botany-at-sericultural-training-institute-titabor-jorhat-advt-no-13-2026-6525a6ec": {
+  "status": "enriched"
  },
  "advertisement-for-position-of-junior-associate-consultant-mro-at-ongc-mumbai-7d5e7c3e": {
   "status": "nopdf"
@@ -2041,7 +2050,7 @@
  },
  "assistant-professor-chemistry-exam-2024-interview-arrangement-2936c858": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "assistant-professor-college-education-exam-2023-56d613d0": {
   "status": "nopdf"
@@ -2172,7 +2181,7 @@
  },
  "associate-position-for-retired-executives-from-psus-govt-organizations-advt-18-26-ac65a518": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "associate-position-for-retired-executives-from-psus-govt-organizations-advt-ntpc-8f9a90fe": {
   "status": "fail",
@@ -2184,11 +2193,11 @@
  },
  "associate-position-for-retired-executives-hr-department-ntpc-chennai-fa6dd6d8": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "associate-position-for-retired-executives-ntpc-chennai-office-64824346": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "associate-positions-for-retired-executives-for-coal-coordination-liaisoning-eb691c7c": {
   "status": "fail",
@@ -2491,7 +2500,7 @@
  },
  "bid-notification-for-150-tables-on-gem-e6888818": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "bid-notification-for-20-mobile-lockers-on-gem-3bcf9180": {
   "status": "fail",
@@ -3081,6 +3090,9 @@
  "combined-civil-services-examination-iv-group-iv-services-notification-no-11-2026-a450db69": {
   "status": "enriched"
  },
+ "combined-civil-services-examination-iv-notification-no-07-2025-forest-guard-watcher-posts-c3637da8": {
+  "status": "nopdf"
+ },
  "combined-higher-secondary-10-2-level-examination-2025-declaration-of-first-round-of-tentative-allocation-frta-d53da5f5": {
   "status": "ok"
  },
@@ -3578,13 +3590,17 @@
   "status": "fail",
   "tries": 3
  },
+ "document-list-for-2nd-stage-cbt-diploma-engineer-trainee-advt-ntpc-wr-ii-hq-01-2023-ddc6c2c4": {
+  "status": "fail",
+  "tries": 1
+ },
  "document-list-for-2nd-stage-online-technical-test-adv-ntpc-wr-ii-hq-01-2023-412a8b22": {
   "status": "fail",
-  "tries": 2
+  "tries": 3
  },
  "document-list-for-diploma-engineer-trainee-2nd-stage-6853d036": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "document-submission-20-2026-27-deputy-executive-engineer-civil-class-2-gmb-e6131fcd": {
   "status": "enriched"
@@ -3651,7 +3667,7 @@
  },
  "eligibility-list-interview-1-2024-25-private-secretary-gujarati-stenographer-grade-i-class-2-33698f5c": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "eligibility-list-interview-10-2025-26-e5c02317": {
   "status": "fail",
@@ -3669,14 +3685,14 @@
  },
  "eligibility-list-interview-44-2025-26-private-secretary-gujarati-stenographer-grade-i-class-2-8c73fa3d": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "eligibility-list-interview-53-2024-25-stenographer-grade-i-gujarati-class-2-gwrdc-23a5fbb1": {
   "status": "enriched"
  },
  "eligibility-list-main-28-2025-26-private-secretary-english-stenographer-grade-i-class-2-special-recruitment-pwd-second-attempt-bc427362": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "eligibility-status-technical-screening-items-2-3-advt-no-154-f9d33909": {
   "status": "nopdf"
@@ -4190,7 +4206,7 @@
  },
  "final-key-main-27-2025-26-english-language-state-tax-inspector-class-3-efa1ba9c": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "final-key-prelim-2-2026-27-dca7b783": {
   "status": "fail",
@@ -4206,7 +4222,7 @@
  },
  "final-key-prelim-26-2026-27-concerned-subject-assistant-geologist-class-2-industry-and-mine-e2b3a336": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "final-key-prelim-33-2026-27-senior-drugs-inspector-class-2-f6ac1d08": {
   "status": "fail",
@@ -4394,7 +4410,7 @@
  },
  "granthpal-pariksha-2024-saakshatkaar-ayojan-39778f7b": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "group-c-civilian-vacant-post-direct-recruitment-in-cgrhq-a-n-17ae658e": {
   "status": "notext"
@@ -4573,11 +4589,11 @@
  },
  "ineligibility-list-interview-39-2026-27-with-reason-industrial-safety-and-health-officer-class-2-db9c41d1": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "ineligibility-list-interview-45-2025-26-amendment-with-reason-cd092d5a": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "ineligibility-list-interview-54-2026-27-assistant-director-class-1-industries-and-mines-special-recruitment-pwd-third-attempt-abc68bdd": {
   "status": "fail",
@@ -4585,7 +4601,7 @@
  },
  "ineligibility-list-interview-8-2026-27-with-reason-principal-gujarat-nursing-service-class-1-health-family-welfare-department-e388cb7b": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "ineligible-list-42-2026-27-marine-engineer-class-1-gujarat-maritime-board-special-recruitment-drive-6c8c9641": {
   "status": "fail",
@@ -4602,10 +4618,16 @@
  "inet-26-avr-ssr-avr-mr-and-ssr-med-b3c252c1": {
   "status": "nopdf"
  },
+ "information-handout-english-for-cbt-for-young-professionals-ad-no-rsp-r-yp-2026-01-ranchi-c95a0dcf": {
+  "status": "ok"
+ },
  "information-handout-for-online-exam-for-the-post-of-hindi-officer-46d058c5": {
   "status": "notext"
  },
  "information-handout-hindi-cbt-for-young-professionals-advt-no-rsp-r-yp-2026-01-5f4a59ce": {
+  "status": "ok"
+ },
+ "information-handout-hindi-for-cbt-for-young-professionals-at-bokaro-steel-plant-ad-no-bsl-r-yp-2026-01-016cc307": {
   "status": "ok"
  },
  "information-regarding-the-city-of-examination-and-admission-certificate-for-the-candidates-of-combined-graduate-level-examination-2026-tier-i-083c0888": {
@@ -4625,7 +4647,7 @@
  },
  "inspection-of-answer-booklet-for-skt-assistant-district-attorney-advt-no-18-2025-e38d82d4": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "inspector-of-drugs-s-06-04-reopen-advt-no-d-6-e-1-2025-7af1ecf4": {
   "status": "nopdf"
@@ -4650,7 +4672,7 @@
  },
  "internal-accounts-examiner-officer-interview-arrangement-2026-5a08d125": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "interview-dates-asst-prof-college-education-2025-business-administration-law-26175d1f": {
   "status": "enriched"
@@ -4710,6 +4732,9 @@
   "status": "ok"
  },
  "interview-trainees-for-training-programmes-ispat-general-hospital-rourkela-stipend-basis-adv-no-hr-t-m-2498-bf545d8a": {
+  "status": "enriched"
+ },
+ "interview-viva-voce-for-assistant-engineer-civil-mechanical-chemical-under-public-health-engineering-department-advt-no-31-2025-0122b213": {
   "status": "enriched"
  },
  "interview-viva-voce-for-district-museum-officer-grade-i-advt-no-34-2025-9071fda4": {
@@ -4892,7 +4917,7 @@
  },
  "limited-departmental-competitive-examination-for-sso-manager-gr-ii-office-superintendent-assistant-head-clerk-udc-ldc-and-pa-e5b6534d": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "link-for-capturing-aadhaar-consent-aadhaar-number-for-crp-po-mts-xvi-eabf68dc": {
   "status": "nopdf"
@@ -5560,12 +5585,18 @@
  "notification-of-online-examination-for-various-post-codes-of-various-departments-27-oct-5-dec-2026-05cd614b": {
   "status": "nopdf"
  },
+ "notification-of-online-examination-pgt-physical-education-post-code-41-22-717c5b00": {
+  "status": "nopdf"
+ },
  "notification-of-online-examination-post-code-41-22-physical-education-teacher-directorate-of-education-14-12-2026-15-12-2026-37b573a9": {
   "status": "nopdf"
  },
  "notification-regarding-interview-viva-voce-for-the-post-of-research-assistant-under-finance-budget-department-advt-no-28-2025-dated-30-08-2025-cb53fa76": {
   "status": "fail",
   "tries": 2
+ },
+ "notification-regarding-the-04-posts-of-senior-assistant-in-the-office-of-punjab-public-service-commission-patiala-on-transfer-basis-d1aed935": {
+  "status": "nopdf"
  },
  "notification-regarding-the-04-posts-of-senior-assistant-in-the-office-of-punjab-public-service-commission-patiala-on-transfer-basis-uploaded-on-04-08-2026-71ead2be": {
   "status": "nopdf"
@@ -5653,6 +5684,9 @@
   "status": "nopdf"
  },
  "online-application-accountant-assistant-accountant-others-a92d26de": {
+  "status": "nopdf"
+ },
+ "online-application-food-safety-officer-group-b-advt-no-25-of-2026-52b0c1f3": {
   "status": "nopdf"
  },
  "online-application-for-avr-mr-inet-26-live-from-14-mar-26-b487cda9": {
@@ -5953,6 +5987,9 @@
  "personal-assistant-establishment-hon-high-court-exam-2025-detailed-notification-for-exam-fee-and-formats-02-03-04-72e90582": {
   "status": "nopdf"
  },
+ "personal-assistant-establishment-hon-high-court-exam-2025-exam-fee-submission-details-f3c11e96": {
+  "status": "nopdf"
+ },
  "personal-assistant-establishment-hon-high-court-exam-2025-notification-on-exam-fee-formats-02-04-fc004649": {
   "status": "nopdf"
  },
@@ -6234,7 +6271,7 @@
  },
  "proposed-examination-program-2027-94c3801e": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "prosecution-officer-preliminary-competitive-examination-omr-sheets-download-518a707d": {
   "status": "notext"
@@ -6309,6 +6346,9 @@
  },
  "publication-of-dates-and-important-information-for-pet-of-uttar-pradesh-home-guards-enrolment-2025-ae7fb1e3": {
   "status": "notext"
+ },
+ "publication-of-notification-to-the-post-in-combined-technical-services-examination-non-interview-posts-notification-no-14-2026-338bb488": {
+  "status": "nopdf"
  },
  "punjab-state-civil-services-appointment-by-combined-competitive-examination-rules-2009-with-amendments-2014-and-2015-31c55380": {
   "status": "nopdf"
@@ -6473,7 +6513,7 @@
  },
  "recruitment-advertisement-scientific-officer-chemistry-2026-adv-no-06-2026-17e805f4": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "recruitment-closure-notice-for-scientist-d-advt-no-153-a147f97d": {
   "status": "nopdf"
@@ -6617,15 +6657,15 @@
  },
  "recruitment-of-experienced-professionals-fixed-term-for-gas-engine-project-great-nicobar-island-advt-15-26-english-pdf-af3efbfc": {
   "status": "fail",
-  "tries": 2
+  "tries": 3
  },
  "recruitment-of-experienced-professionals-fixed-term-gas-engine-project-gni-advt-16-26-840dd26a": {
   "status": "fail",
-  "tries": 2
+  "tries": 3
  },
  "recruitment-of-experienced-professionals-fixed-term-gas-engine-project-gni-advt-17-26-cef5b019": {
   "status": "fail",
-  "tries": 2
+  "tries": 3
  },
  "recruitment-of-experienced-professionals-in-e-8-grade-through-lateral-entry-35871f2f": {
   "status": "nopdf"
@@ -6636,7 +6676,7 @@
  },
  "recruitment-of-experienced-professionals-in-finance-advt-18-26-english-pdf-9763ba93": {
   "status": "fail",
-  "tries": 2
+  "tries": 3
  },
  "recruitment-of-experienced-professionals-on-fixed-term-basis-advt-15-26-fa46fd9d": {
   "status": "fail",
@@ -6804,7 +6844,7 @@
  },
  "recruitment-of-senior-level-experienced-professionals-fixed-term-gas-engine-project-great-nicobar-island-advt-16-26-e48036f9": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "recruitment-of-specialist-cadre-officer-assistant-manager-engineer-fire-62c145db": {
   "status": "nopdf"
@@ -6871,11 +6911,11 @@
  },
  "recruitment-process-of-senior-residents-8d60c78a": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "recruitment-process-of-teaching-faculty-f4704199": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "recruitment-rules-65-2026-27-assistant-engineer-electrical-class-2-gmb-23dca18e": {
   "status": "enriched"
@@ -7309,7 +7349,7 @@
  },
  "senior-level-experienced-professional-on-fixed-term-adv-16-26-great-nicobar-island-58d89ebd": {
   "status": "fail",
-  "tries": 2
+  "tries": 3
  },
  "senior-level-experienced-professional-on-fixed-term-basis-for-gas-engine-based-power-project-at-great-nicobar-island-a269c425": {
   "status": "fail",
@@ -7368,6 +7408,9 @@
   "tries": 2
  },
  "sidbi-recruitment-of-officers-6dd1816b": {
+  "status": "nopdf"
+ },
+ "sidbi-recruitment-of-officers-ffe28dd9": {
   "status": "nopdf"
  },
  "social-security-assistant-ssa-direct-recruitment-2023-7a3dabba": {
@@ -7824,7 +7867,7 @@
  },
  "submission-of-documents-with-late-fee-assistant-accounts-officer-assistant-director-farmer-welfare-agriculture-development-accounts-establishment-2026-04c30ecd": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "supplementary-list-of-selected-candidates-advt-no-a-7-e-1-2021-u-p-technical-education-b18550d9": {
   "status": "notext"
@@ -8212,6 +8255,9 @@
  "walk-in-interview-for-full-time-part-time-contractual-specialist-d5ff44e6": {
   "status": "enriched"
  },
+ "walk-in-interview-for-full-time-part-time-specialists-senior-residents-3-year-contract-chandigarh-1325e80a": {
+  "status": "enriched"
+ },
  "walk-in-interview-for-full-time-specialist-part-time-specialist-senior-resident-at-esic-hospital-tirunelveli-3314c769": {
   "status": "enriched"
  },
@@ -8254,7 +8300,7 @@
  },
  "walk-in-interview-for-the-post-of-contractual-medical-officer-7c565284": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "walk-in-interview-for-the-post-of-senior-resident-on-contract-basis-for-01-phulwarisharif-patna-31b1f32b": {
   "status": "enriched"
@@ -8276,7 +8322,7 @@
  },
  "walk-in-interview-on-27-11-2026-for-teaching-faculty-broad-and-super-specialty-on-contract-basis-at-esic-medical-college-hospital-faridabad-d493b7ad": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "walk-in-interviews-for-professors-associate-professors-assistant-professors-senior-residents-3-year-1-year-contract-esic-hospital-bibvewadi-pune-714c9a65": {
   "status": "enriched"
