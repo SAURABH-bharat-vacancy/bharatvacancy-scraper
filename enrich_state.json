@@ -34,7 +34,7 @@
  },
  "-35ee52f7": {
   "status": "fail",
-  "tries": 2
+  "tries": 3
  },
  "-51181c51": {
   "status": "nopdf"
@@ -350,7 +350,7 @@
  },
  "2025-2081bdf1": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "2025-30916b50": {
   "status": "nopdf"
@@ -453,7 +453,7 @@
  },
  "2026-16-11-2026-3a645ae5": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "2026-amendment-dated-17-04-2026-8e288b1f": {
   "status": "nopdf"
@@ -910,7 +910,7 @@
  },
  "advertisement-for-selection-to-the-post-of-sub-inspector-gd-in-capf-through-limited-department-competitive-examination-2026-4303d71a": {
   "status": "fail",
-  "tries": 2
+  "tries": 3
  },
  "advertisement-for-server-administrator-walk-in-selection-61cd8722": {
   "status": "ok"
@@ -1173,6 +1173,10 @@
  },
  "advt-no-004-2023-chief-drilling-engineer-group-a-in-the-directorate-of-groundwater-surveys-and-development-agency-0a485d00": {
   "status": "notext"
+ },
+ "advt-no-004-2026-005-2026-007-2026-009-2026-016-2026-022-2026-announcement-regarding-acceptance-of-applications-from-overaged-candidates-05e686c8": {
+  "status": "fail",
+  "tries": 1
  },
  "advt-no-004-2026-deputy-superintendent-group-a-group-of-t-b-hospitals-mcgm-advertisement-a1d4406f": {
   "status": "notext"
@@ -1790,7 +1794,7 @@
  },
  "announcement-dated-13-11-2026-regarding-withdrawn-of-advt-no-10-2025-for-the-posts-of-assistant-director-toxicology-in-fsl-madhunban-karnal-haryana-e1dd149c": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "announcement-for-assistant-district-attorney-advt-no-18-2025-7554290e": {
   "status": "fail",
@@ -2223,7 +2227,7 @@
  },
  "associate-position-for-retired-executives-from-psus-govt-organizations-to-be-deployed-at-hr-department-ntpc-chennai-office-aeb006d0": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "associate-position-for-retired-executives-hr-department-ntpc-chennai-fa6dd6d8": {
   "status": "fail",
@@ -2534,11 +2538,11 @@
  },
  "bid-notification-for-150-tables-on-gem-e6888818": {
   "status": "fail",
-  "tries": 2
+  "tries": 3
  },
  "bid-notification-for-20-mobile-lockers-on-gem-3bcf9180": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "bio-data-form-and-documents-mtt-posts-a10f87cb": {
   "status": "nopdf"
@@ -3287,7 +3291,7 @@
  },
  "contractual-part-time-specialist-senior-resident-medical-officer-esi-society-hospital-mulund-b36c9b9b": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "correspondence-form-format-link-912f78df": {
   "status": "nopdf"
@@ -3629,7 +3633,7 @@
  },
  "document-list-for-2nd-stage-cbt-diploma-engineer-trainee-advt-ntpc-wr-ii-hq-01-2023-ddc6c2c4": {
   "status": "fail",
-  "tries": 2
+  "tries": 3
  },
  "document-list-for-2nd-stage-online-technical-test-adv-ntpc-wr-ii-hq-01-2023-412a8b22": {
   "status": "fail",
@@ -3649,6 +3653,9 @@
   "status": "ok"
  },
  "download-the-admission-letter-for-preliminary-examination-of-ctsre-2025-1f1ce592": {
+  "status": "nopdf"
+ },
+ "dpa-recruitment-of-aee-and-atm-21b770ac": {
   "status": "nopdf"
  },
  "driver-advt-75-6ef730e3": {
@@ -3715,7 +3722,7 @@
  },
  "eligibility-list-interview-125-2025-26-deputy-executive-engineer-electrical-class-2-new-municipal-corporations-90a9451c": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "eligibility-list-interview-128-2025-26-veterinary-officer-class-2-new-municipal-corporations-f89ffdfb": {
   "status": "enriched"
@@ -3735,7 +3742,7 @@
  },
  "eligibility-list-main-28-2025-26-private-secretary-english-stenographer-grade-i-class-2-special-recruitment-pwd-second-attempt-bc427362": {
   "status": "fail",
-  "tries": 2
+  "tries": 3
  },
  "eligibility-status-technical-screening-items-2-3-advt-no-154-f9d33909": {
   "status": "nopdf"
@@ -4262,7 +4269,7 @@
  },
  "final-key-prelim-13-2026-27-concentrated-subject-deputy-director-of-horticulture-class-1-2482c662": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "final-key-prelim-2-2026-27-dca7b783": {
   "status": "fail",
@@ -4282,19 +4289,19 @@
  },
  "final-key-prelim-33-2026-27-senior-drugs-inspector-class-2-f6ac1d08": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "final-key-prelim-36-2026-27-concentrated-subject-ict-officer-class-2-various-municipalities-3f219810": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "final-key-prelim-37-2026-27-legal-officer-class-2-various-municipalities-57fd9be6": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "final-key-prelim-38-2026-27-administrative-officer-class-2-various-municipalities-abedd1c0": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "final-key-prelim-41-2026-27-concerned-subject-district-education-officer-district-primary-education-officer-and-equivalent-gujarat-educational-service-class-1-administrative-branch-special-recruitment-pwd-second-attempt-f7b1914d": {
   "status": "fail",
@@ -4577,6 +4584,9 @@
  "ieb-direct-recruitment-drive-for-management-trainees-and-managers-8103bbe0": {
   "status": "nopdf"
  },
+ "ieb-direct-recruitment-drive-for-management-trainees-and-managers-registration-from-27-nov-2026-de6defd6": {
+  "status": "nopdf"
+ },
  "ieb-special-recruitment-drive-srd-57d42413": {
   "status": "nopdf"
  },
@@ -4652,15 +4662,15 @@
  },
  "ineligibility-list-interview-21-2026-27-with-reason-assistant-engineer-mechanical-class-2-gwssb-992e04da": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "ineligibility-list-interview-30-2026-27-with-reason-assistant-engineer-mechanical-class-2-gmb-6e9f9536": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "ineligibility-list-interview-39-2026-27-with-reason-industrial-safety-and-health-officer-class-2-db9c41d1": {
   "status": "fail",
-  "tries": 2
+  "tries": 3
  },
  "ineligibility-list-interview-45-2025-26-amendment-with-reason-cd092d5a": {
   "status": "fail",
@@ -4825,6 +4835,9 @@
  "interview-viva-voce-intimation-research-assistant-finance-budget-advt-no-28-2025-7afa3ec1": {
   "status": "nopdf"
  },
+ "intimation-letter-for-interview-viva-voce-assistant-engineer-civil-advt-no-31-2025-6c802c95": {
+  "status": "nopdf"
+ },
  "invitation-for-retired-ongc-radio-officers-for-junior-associate-consultants-posts-in-chennai-005c28e9": {
   "status": "nopdf"
  },
@@ -4847,6 +4860,9 @@
   "status": "nopdf"
  },
  "iob-recruitment-of-security-guards-registration-926ce708": {
+  "status": "nopdf"
+ },
+ "ippb-recruitment-of-cyber-security-experts-7f8df07d": {
   "status": "nopdf"
  },
  "isolated-category-b4ab3329": {
@@ -5241,6 +5257,9 @@
   "status": "nopdf"
  },
  "manit-recruitment-of-various-group-b-c-non-teaching-positions-55922966": {
+  "status": "nopdf"
+ },
+ "manit-recruitment-of-various-group-b-c-non-teaching-positions-registration-from-13-nov-2026-2ce54932": {
   "status": "nopdf"
  },
  "marks-after-interview-asst-agriculture-officer-2021-cbbca92d": {
@@ -6360,7 +6379,7 @@
  },
  "proposed-examination-program-2027-94c3801e": {
   "status": "fail",
-  "tries": 2
+  "tries": 3
  },
  "prosecution-officer-preliminary-competitive-examination-omr-sheets-download-518a707d": {
   "status": "notext"
@@ -6412,6 +6431,9 @@
   "status": "ok"
  },
  "psb-lateral-recruitment-of-specialist-officers-83dc2905": {
+  "status": "nopdf"
+ },
+ "psb-lateral-recruitment-of-specialist-officers-registration-from-01-dec-2026-554bee2e": {
   "status": "nopdf"
  },
  "psblateral-recruitment-of-specialist-officers-be507d88": {
@@ -6541,6 +6563,9 @@
  "raj-state-and-sub-services-comb-comp-exam-2026-c6f0e959": {
   "status": "nopdf"
  },
+ "rbi-recruitment-for-the-post-of-officers-eb37db1d": {
+  "status": "nopdf"
+ },
  "rcf-recruitment-of-assistant-officer-secretarial-e0-grade-c65114ca": {
   "status": "nopdf"
  },
@@ -6548,6 +6573,9 @@
   "status": "nopdf"
  },
  "rcf-recruitment-of-management-trainees-registration-f8a461ea": {
+  "status": "nopdf"
+ },
+ "rcf-recruitment-of-various-posts-03988d85": {
   "status": "nopdf"
  },
  "rebuttal-of-fake-news-for-prohibition-constable-jail-warder-mobile-squad-advt-no-03-2025-28c12698": {
@@ -6722,6 +6750,9 @@
  "recruitment-of-engineer-trainees-2026-through-gate-2026-advt-no-cc-04-2025-dated-27-09-2025-ab186809": {
   "status": "enriched"
  },
+ "recruitment-of-engineer-trainees-2027-through-gate-2027-advt-no-cc-03-2026-6da8f6fc": {
+  "status": "enriched"
+ },
  "recruitment-of-engineering-executive-trainees-2027-through-gate-2027-4e66a276": {
   "status": "fail",
   "tries": 3
@@ -6761,7 +6792,7 @@
  },
  "recruitment-of-experienced-professionals-in-finance-advt-18-26-5a994f76": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "recruitment-of-experienced-professionals-in-finance-advt-18-26-english-pdf-9763ba93": {
   "status": "fail",
@@ -7003,7 +7034,7 @@
  },
  "recruitment-process-completed-director-of-libraries-class-1-zero-recommendation-e3c4232a": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "recruitment-process-of-senior-residents-8d60c78a": {
   "status": "fail",
@@ -7235,6 +7266,9 @@
  "sbi-recruitment-of-sco-rajbhasha-adhikari-jmgs-i-e3b3d1b8": {
   "status": "nopdf"
  },
+ "sbi-recruitment-of-sco-rajbhasha-adhikari-jmgs-i-registration-from-30-nov-2026-8c520cd3": {
+  "status": "nopdf"
+ },
  "sbi-recruitment-of-specialist-cadre-officer-assistant-manager-engineer-fire-cd97c69f": {
   "status": "nopdf"
  },
@@ -7248,6 +7282,9 @@
   "status": "nopdf"
  },
  "sbi-recruitment-of-specialist-cadre-officers-on-regular-basis-77701dd5": {
+  "status": "nopdf"
+ },
+ "sbi-recruitment-of-specialist-cadre-officers-on-regular-basis-registration-from-20-nov-2026-c93e6c31": {
   "status": "nopdf"
  },
  "scaler-forest-development-corporation-direct-recruitment-notification-6dd440fb": {
@@ -7510,6 +7547,9 @@
   "status": "nopdf"
  },
  "sidbi-recruitment-of-officers-ffe28dd9": {
+  "status": "nopdf"
+ },
+ "sidbi-recruitment-of-officers-registration-from-21-nov-2026-c773772e": {
   "status": "nopdf"
  },
  "social-security-assistant-ssa-direct-recruitment-2023-7a3dabba": {
@@ -7966,7 +8006,7 @@
  },
  "submission-of-documents-with-late-fee-assistant-accounts-officer-assistant-director-farmer-welfare-agriculture-development-accounts-establishment-2026-04c30ecd": {
   "status": "fail",
-  "tries": 2
+  "tries": 3
  },
  "supplementary-list-of-selected-candidates-advt-no-a-7-e-1-2021-u-p-technical-education-b18550d9": {
   "status": "notext"
@@ -8307,7 +8347,7 @@
  },
  "walk-in-interview-for-contractual-part-time-specialist-senior-resident-and-medical-officer-at-esic-society-hospital-mulund-18c3b6fe": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "walk-in-interview-for-contractual-senior-resident-3-year-tenure-and-full-time-part-time-contractual-specialists-5ff35670": {
   "status": "enriched"
@@ -8359,8 +8399,7 @@
   "tries": 1
  },
  "walk-in-interview-for-full-time-part-time-contractual-specialist-and-contractual-senior-resident-3-years-1-year-at-esic-hospital-maharashtra-99851c05": {
-  "status": "fail",
-  "tries": 1
+  "status": "enriched"
  },
  "walk-in-interview-for-full-time-part-time-contractual-specialist-d5ff44e6": {
   "status": "enriched"
@@ -8379,6 +8418,9 @@
   "status": "fail",
   "tries": 3
  },
+ "walk-in-interview-for-recruitment-of-teaching-faculty-and-senior-residents-on-contract-basis-69e881c0": {
+  "status": "enriched"
+ },
  "walk-in-interview-for-recruitment-of-teaching-faculty-and-senior-residents-on-contract-basis-at-esic-medical-college-hospital-indore-4d6d6e02": {
   "status": "enriched"
  },
@@ -8386,6 +8428,9 @@
   "status": "enriched"
  },
  "walk-in-interview-for-recruitment-of-teaching-faculty-on-contractual-basis-english-5596738b": {
+  "status": "enriched"
+ },
+ "walk-in-interview-for-recruitment-to-the-post-of-senior-residents-and-specialist-on-contract-basis-9b49051c": {
   "status": "enriched"
  },
  "walk-in-interview-for-recruitment-to-the-post-of-sr-against-gdmo-on-contract-basis-for-esic-hospital-tinsukia-assam-13a91cdd": {
@@ -8402,15 +8447,14 @@
   "status": "enriched"
  },
  "walk-in-interview-for-senior-resident-contractual-specialist-and-contractual-super-specialist-ba901c9d": {
-  "status": "fail",
-  "tries": 1
+  "status": "enriched"
  },
  "walk-in-interview-for-senior-resident-sr-on-contract-basis-at-esic-hospital-tinsukia-assam-624c1fa5": {
   "status": "enriched"
  },
  "walk-in-interview-for-the-post-of-contractual-medical-officer-7c565284": {
   "status": "fail",
-  "tries": 2
+  "tries": 3
  },
  "walk-in-interview-for-the-post-of-senior-resident-on-contract-basis-for-01-phulwarisharif-patna-31b1f32b": {
   "status": "enriched"
@@ -8432,7 +8476,7 @@
  },
  "walk-in-interview-on-27-11-2026-for-teaching-faculty-broad-and-super-specialty-on-contract-basis-at-esic-medical-college-hospital-faridabad-d493b7ad": {
   "status": "fail",
-  "tries": 2
+  "tries": 3
  },
  "walk-in-interviews-for-professors-associate-professors-assistant-professors-senior-residents-3-year-1-year-contract-esic-hospital-bibvewadi-pune-714c9a65": {
   "status": "enriched"
