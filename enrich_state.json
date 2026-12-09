@@ -350,7 +350,7 @@
  },
  "2025-2081bdf1": {
   "status": "fail",
-  "tries": 2
+  "tries": 3
  },
  "2025-30916b50": {
   "status": "nopdf"
@@ -453,7 +453,7 @@
  },
  "2026-16-11-2026-3a645ae5": {
   "status": "fail",
-  "tries": 2
+  "tries": 3
  },
  "2026-amendment-dated-17-04-2026-8e288b1f": {
   "status": "nopdf"
@@ -902,6 +902,9 @@
  "advertisement-for-position-of-junior-associate-consultant-mro-at-ongc-mumbai-7d5e7c3e": {
   "status": "nopdf"
  },
+ "advertisement-for-recruitment-of-insurance-medical-officers-grade-ii-imo-gr-ii-3d8b3058": {
+  "status": "enriched"
+ },
  "advertisement-for-recruitment-of-junior-resident-and-tutor-demonstrator-on-contractual-basis-e0210b64": {
   "status": "enriched"
  },
@@ -1175,8 +1178,7 @@
   "status": "notext"
  },
  "advt-no-004-2026-005-2026-007-2026-009-2026-016-2026-022-2026-announcement-regarding-acceptance-of-applications-from-overaged-candidates-05e686c8": {
-  "status": "fail",
-  "tries": 1
+  "status": "notext"
  },
  "advt-no-004-2026-deputy-superintendent-group-a-group-of-t-b-hospitals-mcgm-advertisement-a1d4406f": {
   "status": "notext"
@@ -1794,7 +1796,7 @@
  },
  "announcement-dated-13-11-2026-regarding-withdrawn-of-advt-no-10-2025-for-the-posts-of-assistant-director-toxicology-in-fsl-madhunban-karnal-haryana-e1dd149c": {
   "status": "fail",
-  "tries": 2
+  "tries": 3
  },
  "announcement-for-assistant-district-attorney-advt-no-18-2025-7554290e": {
   "status": "fail",
@@ -2054,6 +2056,9 @@
  "assistant-government-examiner-of-questioned-documents-ageqd-8cb5b1ba": {
   "status": "notext"
  },
+ "assistant-horticulture-officer-advt-no-06-of-2026-27-14bc01ad": {
+  "status": "nopdf"
+ },
  "assistant-law-officer-60e938b3": {
   "status": "nopdf"
  },
@@ -2227,7 +2232,7 @@
  },
  "associate-position-for-retired-executives-from-psus-govt-organizations-to-be-deployed-at-hr-department-ntpc-chennai-office-aeb006d0": {
   "status": "fail",
-  "tries": 2
+  "tries": 3
  },
  "associate-position-for-retired-executives-hr-department-ntpc-chennai-fa6dd6d8": {
   "status": "fail",
@@ -2542,7 +2547,7 @@
  },
  "bid-notification-for-20-mobile-lockers-on-gem-3bcf9180": {
   "status": "fail",
-  "tries": 2
+  "tries": 3
  },
  "bio-data-form-and-documents-mtt-posts-a10f87cb": {
   "status": "nopdf"
@@ -3291,7 +3296,7 @@
  },
  "contractual-part-time-specialist-senior-resident-medical-officer-esi-society-hospital-mulund-b36c9b9b": {
   "status": "fail",
-  "tries": 2
+  "tries": 3
  },
  "correspondence-form-format-link-912f78df": {
   "status": "nopdf"
@@ -3643,6 +3648,9 @@
   "status": "fail",
   "tries": 3
  },
+ "document-submission-13-2026-27-deputy-director-of-horticulture-class-1-agriculture-farmers-welfare-and-co-operation-department-fd779840": {
+  "status": "enriched"
+ },
  "document-submission-20-2026-27-deputy-executive-engineer-civil-class-2-gmb-e6131fcd": {
   "status": "enriched"
  },
@@ -3722,7 +3730,7 @@
  },
  "eligibility-list-interview-125-2025-26-deputy-executive-engineer-electrical-class-2-new-municipal-corporations-90a9451c": {
   "status": "fail",
-  "tries": 2
+  "tries": 3
  },
  "eligibility-list-interview-128-2025-26-veterinary-officer-class-2-new-municipal-corporations-f89ffdfb": {
   "status": "enriched"
@@ -4269,7 +4277,7 @@
  },
  "final-key-prelim-13-2026-27-concentrated-subject-deputy-director-of-horticulture-class-1-2482c662": {
   "status": "fail",
-  "tries": 2
+  "tries": 3
  },
  "final-key-prelim-2-2026-27-dca7b783": {
   "status": "fail",
@@ -4289,19 +4297,19 @@
  },
  "final-key-prelim-33-2026-27-senior-drugs-inspector-class-2-f6ac1d08": {
   "status": "fail",
-  "tries": 2
+  "tries": 3
  },
  "final-key-prelim-36-2026-27-concentrated-subject-ict-officer-class-2-various-municipalities-3f219810": {
   "status": "fail",
-  "tries": 2
+  "tries": 3
  },
  "final-key-prelim-37-2026-27-legal-officer-class-2-various-municipalities-57fd9be6": {
   "status": "fail",
-  "tries": 2
+  "tries": 3
  },
  "final-key-prelim-38-2026-27-administrative-officer-class-2-various-municipalities-abedd1c0": {
   "status": "fail",
-  "tries": 2
+  "tries": 3
  },
  "final-key-prelim-41-2026-27-concerned-subject-district-education-officer-district-primary-education-officer-and-equivalent-gujarat-educational-service-class-1-administrative-branch-special-recruitment-pwd-second-attempt-f7b1914d": {
   "status": "fail",
@@ -4662,11 +4670,11 @@
  },
  "ineligibility-list-interview-21-2026-27-with-reason-assistant-engineer-mechanical-class-2-gwssb-992e04da": {
   "status": "fail",
-  "tries": 2
+  "tries": 3
  },
  "ineligibility-list-interview-30-2026-27-with-reason-assistant-engineer-mechanical-class-2-gmb-6e9f9536": {
   "status": "fail",
-  "tries": 2
+  "tries": 3
  },
  "ineligibility-list-interview-39-2026-27-with-reason-industrial-safety-and-health-officer-class-2-db9c41d1": {
   "status": "fail",
@@ -5770,6 +5778,9 @@
  "omr-answer-sheets-for-examinations-conducted-on-17-18-19-04-2021-55882d96": {
   "status": "nopdf"
  },
+ "one-candidate-provisionally-recommended-for-appointment-in-posts-of-ato-iti-welder-trade-under-combined-technical-service-recruitment-exam-2022-advt-no-6506-ossc-48ad7c6a": {
+  "status": "nopdf"
+ },
  "one-candidate-provisionally-recommended-for-appointment-in-the-posts-of-ato-iti-welder-trade-under-the-director-of-technical-education-training-odisha-cuttack-under-the-combined-technical-service-recruitment-exam-2022-6d853c55": {
   "status": "nopdf"
  },
@@ -5848,8 +5859,17 @@
  "online-application-for-avr-ssr-inet-26-live-from-14-mar-26-3764e405": {
   "status": "nopdf"
  },
+ "online-application-for-junior-assistant-computer-assistant-colliery-clerk-3733d531": {
+  "status": "nopdf"
+ },
  "online-application-for-ssr-medical-inet-26-live-from-14-mar-26-9d8e50ed": {
   "status": "nopdf"
+ },
+ "online-application-for-uniformed-sepoi-posts-ebe694d7": {
+  "status": "enriched"
+ },
+ "online-application-for-uniformed-sub-inspector-a1d9faf4": {
+  "status": "enriched"
  },
  "online-application-form-18fd3043": {
   "status": "nopdf"
@@ -6671,10 +6691,16 @@
  "recruitment-for-the-posts-of-medical-officer-ayurveda-medical-officer-homeopathy-55cf287a": {
   "status": "enriched"
  },
+ "recruitment-forms-for-application-a75e7c6e": {
+  "status": "nopdf"
+ },
  "recruitment-in-engineering-and-geoscience-disciplines-at-e1-level-through-computer-based-test-cbt-advt-no-1-2025-r-p-2c1d2d57": {
   "status": "nopdf"
  },
  "recruitment-notice-for-senior-resident-and-contractual-full-part-time-specialist-42fb6996": {
+  "status": "enriched"
+ },
+ "recruitment-notice-of-icmr-project-48df17b7": {
   "status": "enriched"
  },
  "recruitment-of-24-posts-of-staff-car-ordinary-grade-under-direct-recruitment-in-tamilnadu-circle-944e9829": {
@@ -6792,7 +6818,7 @@
  },
  "recruitment-of-experienced-professionals-in-finance-advt-18-26-5a994f76": {
   "status": "fail",
-  "tries": 2
+  "tries": 3
  },
  "recruitment-of-experienced-professionals-in-finance-advt-18-26-english-pdf-9763ba93": {
   "status": "fail",
@@ -6969,6 +6995,9 @@
   "status": "fail",
   "tries": 2
  },
+ "recruitment-of-senior-residents-and-super-specialist-senior-residents-at-esic-medical-college-hospital-bihta-patna-cd8c5838": {
+  "status": "enriched"
+ },
  "recruitment-of-specialist-cadre-officer-assistant-manager-engineer-fire-62c145db": {
   "status": "nopdf"
  },
@@ -7034,7 +7063,7 @@
  },
  "recruitment-process-completed-director-of-libraries-class-1-zero-recommendation-e3c4232a": {
   "status": "fail",
-  "tries": 2
+  "tries": 3
  },
  "recruitment-process-of-senior-residents-8d60c78a": {
   "status": "fail",
@@ -7550,6 +7579,9 @@
   "status": "nopdf"
  },
  "sidbi-recruitment-of-officers-registration-from-21-nov-2026-c773772e": {
+  "status": "nopdf"
+ },
+ "skill-test-list-for-stenographer-bpsc-competitive-examination-advt-no-01-2026-ee78a7ed": {
   "status": "nopdf"
  },
  "social-security-assistant-ssa-direct-recruitment-2023-7a3dabba": {
@@ -8347,7 +8379,7 @@
  },
  "walk-in-interview-for-contractual-part-time-specialist-senior-resident-and-medical-officer-at-esic-society-hospital-mulund-18c3b6fe": {
   "status": "fail",
-  "tries": 2
+  "tries": 3
  },
  "walk-in-interview-for-contractual-senior-resident-3-year-tenure-and-full-time-part-time-contractual-specialists-5ff35670": {
   "status": "enriched"
