@@ -762,6 +762,9 @@
  "advertisement-23-2026-27-research-officer-class-2-general-administrative-department-afc79a47": {
   "status": "enriched"
  },
+ "advertisement-66-2026-27-detailed-advertisement-superitending-engineer-civil-class-1-gmb-df127ec4": {
+  "status": "enriched"
+ },
  "advertisement-advisors-consultants-2026-27-at-iisco-steel-plant-burnpur-ef17903d": {
   "status": "ok"
  },
@@ -1768,6 +1771,9 @@
  "aiims-recruitment-to-various-group-a-non-faculty-posts-ed06d60b": {
   "status": "nopdf"
  },
+ "allocation-of-dnb-and-diploma-seats-at-central-hospital-ccl-ranchi-and-bccl-dhanbad-2026-0d20756a": {
+  "status": "enriched"
+ },
  "amendment-dt-05-08-2025-to-the-post-of-assistant-public-prosecutors-in-andhra-pradesh-state-prosecution-department-1b285249": {
   "status": "fail",
   "tries": 1
@@ -2034,6 +2040,10 @@
  },
  "assistant-engineer-operation-discipline-mechanical-e0-special-recruitment-drive-for-scs-282d9fc1": {
   "status": "nopdf"
+ },
+ "assistant-environmental-scientist-competitive-examination-advt-no-88-2025-15816d1f": {
+  "status": "fail",
+  "tries": 1
  },
  "assistant-environmental-scientist-competitive-examination-e733af24": {
   "status": "notext"
@@ -3014,6 +3024,9 @@
   "status": "nopdf"
  },
  "cen-rrc-01-2019-level-1-posts-d270bbb9": {
+  "status": "nopdf"
+ },
+ "ceo-engagement-bcgcl-and-cgil-fixed-term-contract-e6e598b5": {
   "status": "nopdf"
  },
  "change-of-centres-and-dates-for-physical-efficiency-examination-recruitment-2025-78b72999": {
@@ -4039,6 +4052,9 @@
  "entrance-card-download-for-pet-under-direct-recruitment-2025-24-09-2026-d7d61987": {
   "status": "notext"
  },
+ "eoi-office-stationery-articles-empanelment-aa9611cb": {
+  "status": "nopdf"
+ },
  "et-finance-ca-cma-24bddbe8": {
   "status": "nopdf"
  },
@@ -4410,6 +4426,9 @@
  },
  "fsl-scientific-assistants-recruitment-69644ec8": {
   "status": "nopdf"
+ },
+ "full-time-sr-advisor-security-cil-5fa2dfaa": {
+  "status": "notext"
  },
  "gdmo-1d034ba6": {
   "status": "nopdf"
@@ -6069,6 +6088,9 @@
   "status": "fail",
   "tries": 3
  },
+ "online-exam-notification-various-post-codes-c0b6a0f2": {
+  "status": "nopdf"
+ },
  "online-exam-notification-various-post-codes-of-various-departments-7d5ef240": {
   "status": "nopdf"
  },
@@ -6573,6 +6595,9 @@
  "question-paper-sub-inspector-comb-comp-re-exam-2021-general-hindi-83132e88": {
   "status": "fail",
   "tries": 3
+ },
+ "quotation-call-optical-fiber-connectivity-6b6e9c10": {
+  "status": "nopdf"
  },
  "radiologist-sonologist-at-bokaro-steel-plant-7802dedc": {
   "status": "nopdf"
@@ -8413,6 +8438,9 @@
  },
  "walk-in-interview-for-engagement-of-doctor-part-time-on-contract-basis-at-bhubaneswar-advt-no-5-2024-r-p-c649df36": {
   "status": "nopdf"
+ },
+ "walk-in-interview-for-engagement-of-full-time-part-time-specialists-1-year-senior-residents-under-the-residency-scheme-3-years-on-contract-basis-28a226e7": {
+  "status": "enriched"
  },
  "walk-in-interview-for-engagement-of-junior-consultant-mamlatdar-on-contract-basis-at-ongc-hazira-plant-3b5943b0": {
   "status": "nopdf"
