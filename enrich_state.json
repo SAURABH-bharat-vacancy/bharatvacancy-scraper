@@ -856,6 +856,9 @@
  "advertisement-for-engagement-of-retired-surveyor-as-junior-consultant-for-land-acquisition-laq-rights-of-use-rou-related-jobs-on-contract-basis-at-tripura-asset-agartala-e5157a49": {
   "status": "nopdf"
  },
+ "advertisement-for-engagement-of-senior-resident-3-years-tenure-under-7th-cpc-2271f54c": {
+  "status": "enriched"
+ },
  "advertisement-for-engagement-of-teaching-faculty-on-contract-basis-in-esic-medical-college-hospital-k-k-nagar-chennai-b1763889": {
   "status": "fail",
   "tries": 2
@@ -2043,7 +2046,7 @@
  },
  "assistant-environmental-scientist-competitive-examination-advt-no-88-2025-15816d1f": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "assistant-environmental-scientist-competitive-examination-e733af24": {
   "status": "notext"
@@ -4695,6 +4698,10 @@
   "status": "fail",
   "tries": 3
  },
+ "ineligibility-list-interview-34-2026-27-deputy-director-industrial-safety-and-health-class-1-545e0484": {
+  "status": "fail",
+  "tries": 1
+ },
  "ineligibility-list-interview-39-2026-27-with-reason-industrial-safety-and-health-officer-class-2-db9c41d1": {
   "status": "fail",
   "tries": 3
@@ -4706,6 +4713,10 @@
  "ineligibility-list-interview-54-2026-27-assistant-director-class-1-industries-and-mines-special-recruitment-pwd-third-attempt-abc68bdd": {
   "status": "fail",
   "tries": 3
+ },
+ "ineligibility-list-interview-56-2026-27-joint-director-horticulture-class-1-987cf1b3": {
+  "status": "fail",
+  "tries": 1
  },
  "ineligibility-list-interview-8-2026-27-with-reason-principal-gujarat-nursing-service-class-1-health-family-welfare-department-e388cb7b": {
   "status": "fail",
@@ -7398,6 +7409,9 @@
  "school-teacher-tre-4-0-advertisement-advt-no-15-2026-c60368af": {
   "status": "notext"
  },
+ "scientific-officer-forensic-science-laboratory-exam-2025-disposal-order-4b24a415": {
+  "status": "nopdf"
+ },
  "scientist-d-through-deputation-for-inmas-advt-no-153-850ccaf9": {
   "status": "nopdf"
  },
@@ -8442,6 +8456,9 @@
  "walk-in-interview-for-engagement-of-full-time-part-time-specialists-1-year-senior-residents-under-the-residency-scheme-3-years-on-contract-basis-28a226e7": {
   "status": "enriched"
  },
+ "walk-in-interview-for-engagement-of-full-time-specialists-and-senior-residents-on-contract-basis-41a1e84a": {
+  "status": "enriched"
+ },
  "walk-in-interview-for-engagement-of-junior-consultant-mamlatdar-on-contract-basis-at-ongc-hazira-plant-3b5943b0": {
   "status": "nopdf"
  },
@@ -8462,6 +8479,9 @@
   "status": "enriched"
  },
  "walk-in-interview-for-full-time-part-time-contractual-specialist-d5ff44e6": {
+  "status": "enriched"
+ },
+ "walk-in-interview-for-full-time-part-time-contractual-specialists-and-senior-residents-kolhapur-50fa6c11": {
   "status": "enriched"
  },
  "walk-in-interview-for-full-time-part-time-specialists-senior-residents-3-year-contract-chandigarh-1325e80a": {
