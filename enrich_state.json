@@ -762,6 +762,9 @@
  "advertisement-23-2026-27-research-officer-class-2-general-administrative-department-afc79a47": {
   "status": "enriched"
  },
+ "advertisement-51-2026-27-re-open-naval-architect-class-1-gujarat-maritime-board-2fe49aea": {
+  "status": "enriched"
+ },
  "advertisement-66-2026-27-detailed-advertisement-superitending-engineer-civil-class-1-gmb-df127ec4": {
   "status": "enriched"
  },
@@ -834,6 +837,9 @@
  },
  "advertisement-for-engagement-of-consultants-for-well-services-assam-asset-790b2cae": {
   "status": "nopdf"
+ },
+ "advertisement-for-engagement-of-engineers-on-contract-basis-0f0c8d52": {
+  "status": "enriched"
  },
  "advertisement-for-engagement-of-junior-associate-consultant-for-well-services-mehsana-asset-e7f82cef": {
   "status": "nopdf"
@@ -2046,7 +2052,7 @@
  },
  "assistant-environmental-scientist-competitive-examination-advt-no-88-2025-15816d1f": {
   "status": "fail",
-  "tries": 2
+  "tries": 3
  },
  "assistant-environmental-scientist-competitive-examination-e733af24": {
   "status": "notext"
@@ -4700,7 +4706,7 @@
  },
  "ineligibility-list-interview-34-2026-27-deputy-director-industrial-safety-and-health-class-1-545e0484": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "ineligibility-list-interview-39-2026-27-with-reason-industrial-safety-and-health-officer-class-2-db9c41d1": {
   "status": "fail",
@@ -4716,7 +4722,7 @@
  },
  "ineligibility-list-interview-56-2026-27-joint-director-horticulture-class-1-987cf1b3": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "ineligibility-list-interview-8-2026-27-with-reason-principal-gujarat-nursing-service-class-1-health-family-welfare-department-e388cb7b": {
   "status": "fail",
@@ -5835,6 +5841,9 @@
  "online-application-food-safety-officer-group-b-advt-no-25-of-2026-52b0c1f3": {
   "status": "nopdf"
  },
+ "online-application-for-accountant-assistant-accountant-office-assistant-9e31ea26": {
+  "status": "enriched"
+ },
  "online-application-for-avr-mr-inet-26-live-from-14-mar-26-b487cda9": {
   "status": "nopdf"
  },
@@ -5889,11 +5898,23 @@
  "online-application-for-avr-ssr-inet-26-live-from-14-mar-26-3764e405": {
   "status": "nopdf"
  },
+ "online-application-for-draftsman-surveyor-cartographer-advt-no-86-115ab513": {
+  "status": "enriched"
+ },
  "online-application-for-junior-assistant-computer-assistant-colliery-clerk-3733d531": {
   "status": "nopdf"
  },
+ "online-application-for-junior-assistant-computer-assistant-executive-clerk-72939967": {
+  "status": "enriched"
+ },
+ "online-application-for-personal-assistant-typist-a916f379": {
+  "status": "enriched"
+ },
  "online-application-for-ssr-medical-inet-26-live-from-14-mar-26-9d8e50ed": {
   "status": "nopdf"
+ },
+ "online-application-for-uniformed-constable-4083ed53": {
+  "status": "enriched"
  },
  "online-application-for-uniformed-sepoi-posts-ebe694d7": {
   "status": "enriched"
@@ -5910,10 +5931,16 @@
  "online-application-form-for-accountant-assistant-accountant-office-assistant-iii-cashier-master-35ae1ca1": {
   "status": "nopdf"
  },
+ "online-application-form-for-junior-assistant-computer-assistant-clerk-and-other-posts-6df01a1e": {
+  "status": "nopdf"
+ },
  "online-application-form-for-junior-assistant-typist-grade-1-civil-court-of-family-f7114971": {
   "status": "nopdf"
  },
  "online-application-form-for-personal-assistant-stenographer-other-posts-56745f81": {
+  "status": "nopdf"
+ },
+ "online-application-form-for-private-assistant-typist-and-other-posts-3f65379e": {
   "status": "nopdf"
  },
  "online-application-form-for-technician-grade-ii-electric-mechanic-ptc-uttarakhand-power-transmission-corporation-f51f68ad": {
@@ -6107,6 +6134,10 @@
  },
  "online-examination-notification-for-various-post-codes-of-various-departments-c27aa171": {
   "status": "nopdf"
+ },
+ "online-interview-for-assistant-manager-operation-maintenance-mechanical-7763e73e": {
+  "status": "fail",
+  "tries": 1
  },
  "online-interview-for-assistant-manager-operation-maintenance-mechanical-advt-13-26-e4ed262f": {
   "status": "nopdf"
