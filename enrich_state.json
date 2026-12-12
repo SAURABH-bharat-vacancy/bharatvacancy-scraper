@@ -2269,6 +2269,9 @@
   "status": "fail",
   "tries": 3
  },
+ "associate-professor-and-assistant-professor-on-contractual-basis-at-esic-dental-college-hospital-kalaburagi-591eff46": {
+  "status": "enriched"
+ },
  "associate-professors-of-various-subjects-in-govt-engineering-colleges-1f4507b7": {
   "status": "notext"
  },
@@ -4696,6 +4699,10 @@
   "status": "fail",
   "tries": 2
  },
+ "ineligibility-list-interview-20-2026-27-deputy-executive-engineer-civil-class-2-gmb-e3bf3363": {
+  "status": "fail",
+  "tries": 1
+ },
  "ineligibility-list-interview-21-2026-27-with-reason-assistant-engineer-mechanical-class-2-gwssb-992e04da": {
   "status": "fail",
   "tries": 3
@@ -4706,7 +4713,7 @@
  },
  "ineligibility-list-interview-34-2026-27-deputy-director-industrial-safety-and-health-class-1-545e0484": {
   "status": "fail",
-  "tries": 2
+  "tries": 3
  },
  "ineligibility-list-interview-39-2026-27-with-reason-industrial-safety-and-health-officer-class-2-db9c41d1": {
   "status": "fail",
@@ -4722,7 +4729,7 @@
  },
  "ineligibility-list-interview-56-2026-27-joint-director-horticulture-class-1-987cf1b3": {
   "status": "fail",
-  "tries": 2
+  "tries": 3
  },
  "ineligibility-list-interview-8-2026-27-with-reason-principal-gujarat-nursing-service-class-1-health-family-welfare-department-e388cb7b": {
   "status": "fail",
@@ -6137,7 +6144,7 @@
  },
  "online-interview-for-assistant-manager-operation-maintenance-mechanical-7763e73e": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "online-interview-for-assistant-manager-operation-maintenance-mechanical-advt-13-26-e4ed262f": {
   "status": "nopdf"
