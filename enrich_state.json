@@ -4701,7 +4701,7 @@
  },
  "ineligibility-list-interview-20-2026-27-deputy-executive-engineer-civil-class-2-gmb-e3bf3363": {
   "status": "fail",
-  "tries": 2
+  "tries": 3
  },
  "ineligibility-list-interview-21-2026-27-with-reason-assistant-engineer-mechanical-class-2-gwssb-992e04da": {
   "status": "fail",
@@ -7062,6 +7062,10 @@
  },
  "recruitment-of-security-guards-iob-d4e4464d": {
   "status": "nopdf"
+ },
+ "recruitment-of-senior-level-experienced-professional-gni-advt-16-26-0330e3be": {
+  "status": "fail",
+  "tries": 1
  },
  "recruitment-of-senior-level-experienced-professional-on-fixed-term-basis-advt-16-26-a7ca7cc1": {
   "status": "fail",
