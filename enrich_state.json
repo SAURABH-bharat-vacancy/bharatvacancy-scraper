@@ -4701,7 +4701,7 @@
  },
  "ineligibility-list-interview-20-2026-27-deputy-executive-engineer-civil-class-2-gmb-e3bf3363": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "ineligibility-list-interview-21-2026-27-with-reason-assistant-engineer-mechanical-class-2-gwssb-992e04da": {
   "status": "fail",
@@ -5249,6 +5249,9 @@
  },
  "management-trainee-mtt-recruitment-advt-no-hr-rec-c-97-mtt-2025-b47102e6": {
   "status": "enriched"
+ },
+ "management-trainee-recruitment-cbt-26-7c730e51": {
+  "status": "nopdf"
  },
  "management-trainee-technical-advertisement-no-hr-rec-c-97-mtt-2025-1a709f96": {
   "status": "nopdf"
@@ -5857,6 +5860,9 @@
  "online-application-for-avr-ssr-avr-mr-and-ssr-med-for-inet-26-67dee51f": {
   "status": "nopdf"
  },
+ "online-application-for-avr-ssr-avr-mr-and-ssr-med-for-inet-26-advertisements-downloaded-closed-0364496a": {
+  "status": "nopdf"
+ },
  "online-application-for-avr-ssr-avr-mr-and-ssr-med-for-inet-26-is-live-from-14-mar-26-35c133e0": {
   "status": "nopdf"
  },
@@ -6144,7 +6150,7 @@
  },
  "online-interview-for-assistant-manager-operation-maintenance-mechanical-7763e73e": {
   "status": "fail",
-  "tries": 2
+  "tries": 3
  },
  "online-interview-for-assistant-manager-operation-maintenance-mechanical-advt-13-26-e4ed262f": {
   "status": "nopdf"
