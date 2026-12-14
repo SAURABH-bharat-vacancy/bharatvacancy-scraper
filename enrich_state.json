@@ -6914,6 +6914,10 @@
  "recruitment-of-experienced-professionals-on-fixed-term-basis-for-gas-engine-based-power-project-at-great-nicobar-island-gni-advt-15-26-567b39fd": {
   "status": "nopdf"
  },
+ "recruitment-of-experienced-professionals-senior-level-advt-16-26-09e6c514": {
+  "status": "fail",
+  "tries": 1
+ },
  "recruitment-of-generalist-specialist-officers-9202975e": {
   "status": "nopdf"
  },
@@ -7065,7 +7069,7 @@
  },
  "recruitment-of-senior-level-experienced-professional-gni-advt-16-26-0330e3be": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "recruitment-of-senior-level-experienced-professional-on-fixed-term-basis-advt-16-26-a7ca7cc1": {
   "status": "fail",
