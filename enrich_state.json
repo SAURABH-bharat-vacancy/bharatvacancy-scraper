@@ -455,6 +455,9 @@
   "status": "fail",
   "tries": 3
  },
+ "2026-56c57fb3": {
+  "status": "notext"
+ },
  "2026-amendment-dated-17-04-2026-8e288b1f": {
   "status": "nopdf"
  },
@@ -534,6 +537,9 @@
   "status": "nopdf"
  },
  "administrative-screening-status-mechanical-aeronautical-aerospace-items-6-8-9-10-11-12-advt-no-152-b7927132": {
+  "status": "nopdf"
+ },
+ "admission-card-diploma-engineer-trainee-technical-test-adv-ntpc-wr-ii-hq-01-2023-57d55a24": {
   "status": "nopdf"
  },
  "admission-card-for-cbt-assistant-officer-corporate-communication-advt-12-26-e2f1ccb5": {
@@ -1925,6 +1931,10 @@
  "applications-for-5-vacant-positions-in-various-projects-of-ongc-energy-centre-94e049b6": {
   "status": "enriched"
  },
+ "applications-invited-for-project-research-scientist-non-medical-and-project-technical-support-positions-at-esic-medical-college-and-hospital-gulbarg-8df78732": {
+  "status": "fail",
+  "tries": 1
+ },
  "apply-assistant-architect-planner-sports-officer-programmer-grade-2-2026-b0988579": {
   "status": "nopdf"
  },
@@ -3245,6 +3255,9 @@
  "combined-technical-services-examination-iti-level-ii-notification-no-13-2025-post-of-field-assistant-physical-test-11-11-2026-to-14-11-2026-3f8ed339": {
   "status": "nopdf"
  },
+ "combined-technical-services-examination-non-interview-posts-answer-papers-f022ff79": {
+  "status": "nopdf"
+ },
  "combined-technical-services-examination-non-interview-posts-notification-no-04-2026-12674e4d": {
   "status": "nopdf"
  },
@@ -3256,6 +3269,9 @@
  },
  "common-recruitment-process-for-crp-po-mts-xvi-86dfb626": {
   "status": "ok"
+ },
+ "communication-regarding-assistant-teacher-lt-posts-b2785460": {
+  "status": "nopdf"
  },
  "compassionate-appointment-in-crpf-2026-15cc3950": {
   "status": "fail",
@@ -3776,6 +3792,14 @@
  "eligibility-list-main-28-2025-26-private-secretary-english-stenographer-grade-i-class-2-special-recruitment-pwd-second-attempt-bc427362": {
   "status": "fail",
   "tries": 3
+ },
+ "eligibility-list-main-4-2026-27-accounts-officer-class-1-gujarat-accounts-service-5569d5bc": {
+  "status": "fail",
+  "tries": 1
+ },
+ "eligibility-list-main-6-2026-27-accounts-officer-class-2-gujarat-accounts-service-579097cc": {
+  "status": "fail",
+  "tries": 1
  },
  "eligibility-status-technical-screening-items-2-3-advt-no-154-f9d33909": {
   "status": "nopdf"
@@ -4343,6 +4367,10 @@
   "status": "fail",
   "tries": 3
  },
+ "final-key-prelim-6-2026-27-concerned-subject-accounts-officer-class-2-6c00bfe5": {
+  "status": "fail",
+  "tries": 1
+ },
  "final-marks-after-interview-for-sub-inspector-telecom-comp-exam-2024-2b3b1ae2": {
   "status": "nopdf"
  },
@@ -4760,6 +4788,9 @@
   "status": "notext"
  },
  "information-handout-hindi-cbt-for-young-professionals-advt-no-rsp-r-yp-2026-01-5f4a59ce": {
+  "status": "ok"
+ },
+ "information-handout-hindi-cbt-for-young-professionals-bokaro-c50ac036": {
   "status": "ok"
  },
  "information-handout-hindi-for-cbt-for-young-professionals-at-bokaro-steel-plant-ad-no-bsl-r-yp-2026-01-016cc307": {
@@ -5851,6 +5882,9 @@
  "online-application-food-safety-officer-group-b-advt-no-25-of-2026-52b0c1f3": {
   "status": "nopdf"
  },
+ "online-application-for-accountant-assistant-accountant-cashier-2b6cadfb": {
+  "status": "enriched"
+ },
  "online-application-for-accountant-assistant-accountant-office-assistant-9e31ea26": {
   "status": "enriched"
  },
@@ -5911,6 +5945,9 @@
  "online-application-for-avr-ssr-inet-26-live-from-14-mar-26-3764e405": {
   "status": "nopdf"
  },
+ "online-application-for-drafter-surveyor-cartographer-advt-no-86-7caa04b4": {
+  "status": "enriched"
+ },
  "online-application-for-draftsman-surveyor-cartographer-advt-no-86-115ab513": {
   "status": "enriched"
  },
@@ -5918,6 +5955,12 @@
   "status": "nopdf"
  },
  "online-application-for-junior-assistant-computer-assistant-executive-clerk-72939967": {
+  "status": "enriched"
+ },
+ "online-application-for-junior-assistant-computer-assistant-managing-clerk-42c89ef8": {
+  "status": "enriched"
+ },
+ "online-application-for-personal-assistant-stenographer-75d19707": {
   "status": "enriched"
  },
  "online-application-for-personal-assistant-typist-a916f379": {
@@ -5930,6 +5973,9 @@
   "status": "enriched"
  },
  "online-application-for-uniformed-sepoi-posts-ebe694d7": {
+  "status": "enriched"
+ },
+ "online-application-for-uniformed-sepoy-posts-in-various-departments-4d809d7d": {
   "status": "enriched"
  },
  "online-application-for-uniformed-sub-inspector-a1d9faf4": {
@@ -6362,6 +6408,9 @@
  "press-note-regarding-subject-wise-exam-dates-for-sr-scientific-officer-2026-7f814388": {
   "status": "fail",
   "tries": 3
+ },
+ "press-release-publication-of-annual-planner-for-2027-ddf7eb83": {
+  "status": "nopdf"
  },
  "press-release-publication-of-answer-booklets-for-combined-civil-services-examination-ii-fc2016be": {
   "status": "nopdf"
@@ -6916,7 +6965,7 @@
  },
  "recruitment-of-experienced-professionals-senior-level-advt-16-26-09e6c514": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "recruitment-of-generalist-specialist-officers-9202975e": {
   "status": "nopdf"
@@ -7069,7 +7118,7 @@
  },
  "recruitment-of-senior-level-experienced-professional-gni-advt-16-26-0330e3be": {
   "status": "fail",
-  "tries": 2
+  "tries": 3
  },
  "recruitment-of-senior-level-experienced-professional-on-fixed-term-basis-advt-16-26-a7ca7cc1": {
   "status": "fail",
@@ -8064,6 +8113,9 @@
  "ssr-medical-inet-26-fba6c2ef": {
   "status": "nopdf"
  },
+ "staff-recruitment-for-multidisciplinary-research-unit-mru-esic-medical-college-and-hospital-faridabad-939678c3": {
+  "status": "enriched"
+ },
  "staff-recruitment-for-research-project-esic-medical-college-and-hospital-faridabad-a66e0a4d": {
   "status": "enriched"
  },
@@ -8272,6 +8324,9 @@
  "upcoming-advertisements-to-be-published-in-the-year-2026-by-gujarat-public-service-commission-e80c7dfc": {
   "status": "fail",
   "tries": 2
+ },
+ "updated-final-vacancy-for-multi-tasking-non-technical-and-havaldar-cbic-amp-cbn-examination-2025-as-on-14-12-2026-170790e2": {
+  "status": "ok"
  },
  "updated-vacancies-as-on-09-09-2026-for-common-recruitment-process-for-crp-rrbs-xv-0b5057fd": {
   "status": "ok"
@@ -8542,6 +8597,9 @@
  "walk-in-interview-for-full-time-specialist-part-time-specialist-senior-resident-at-esic-hospital-tirunelveli-3314c769": {
   "status": "enriched"
  },
+ "walk-in-interview-for-professor-associate-professor-assistant-professor-on-contract-basis-broad-specialty-department-958cd4b0": {
+  "status": "enriched"
+ },
  "walk-in-interview-for-recruitment-of-professor-associate-professor-assistant-professor-senior-resident-3-year-senior-resident-1-year-medical-officer-for-esic-dcbos-and-part-time-ayurvedic-physician-on-contract-basis-d3f62f93": {
   "status": "fail",
   "tries": 1
@@ -8588,6 +8646,9 @@
   "status": "fail",
   "tries": 3
  },
+ "walk-in-interview-for-the-post-of-senior-resident-esic-medical-college-hospital-kalaburagi-karnataka-d95388f3": {
+  "status": "enriched"
+ },
  "walk-in-interview-for-the-post-of-senior-resident-on-contract-basis-for-01-phulwarisharif-patna-31b1f32b": {
   "status": "enriched"
  },
@@ -8602,6 +8663,14 @@
  },
  "walk-in-interview-on-13-11-2026-for-full-time-contractual-specialists-and-senior-resident-on-contractual-basis-at-esic-model-hospital-gurugram-haryana-d3338624": {
   "status": "enriched"
+ },
+ "walk-in-interview-on-17-12-2026-for-recruitment-of-senior-resident-super-specialty-departments-on-contract-basis-at-esic-medical-college-and-hospital-faridabad-99f63f9f": {
+  "status": "fail",
+  "tries": 1
+ },
+ "walk-in-interview-on-17-12-2026-for-teaching-faculty-broad-and-super-specialty-departments-on-contract-basis-at-esic-medical-college-and-hospital-faridabad-3bb2ee67": {
+  "status": "fail",
+  "tries": 1
  },
  "walk-in-interview-on-20-11-2026-for-engagement-of-specialists-full-time-part-time-senior-residents-1-year-on-contractual-basis-771c5015": {
   "status": "enriched"
