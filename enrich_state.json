@@ -1829,6 +1829,9 @@
  "annual-departmental-typing-test-english-hindi-and-stenographer-skill-test-english-hindi-80-100-120-wpm-examination-2026-is-to-be-held-in-the-1st-week-of-march-2027-reg-e3483bc3": {
   "status": "notext"
  },
+ "annual-planner-for-the-year-2027-press-release-f5814ac0": {
+  "status": "nopdf"
+ },
  "answer-booklets-for-combined-civil-services-examination-ii-group-ii-and-iia-services-notification-no-08-2024-dated-20-06-2024-5575d2b9": {
   "status": "nopdf"
  },
@@ -1932,8 +1935,7 @@
   "status": "enriched"
  },
  "applications-invited-for-project-research-scientist-non-medical-and-project-technical-support-positions-at-esic-medical-college-and-hospital-gulbarg-8df78732": {
-  "status": "fail",
-  "tries": 1
+  "status": "enriched"
  },
  "apply-assistant-architect-planner-sports-officer-programmer-grade-2-2026-b0988579": {
   "status": "nopdf"
@@ -3261,6 +3263,10 @@
  "combined-technical-services-examination-non-interview-posts-notification-no-04-2026-12674e4d": {
   "status": "nopdf"
  },
+ "common-detailed-interview-programme-advertisement-no-125-2025-26-and-no-122-2025-26-deputy-executive-engineer-electrical-assistant-engineer-electrical-780e6485": {
+  "status": "fail",
+  "tries": 1
+ },
  "common-recruitment-of-junior-engineers-i-junior-accountant-assistant-ii-944d0caf": {
   "status": "nopdf"
  },
@@ -3795,11 +3801,11 @@
  },
  "eligibility-list-main-4-2026-27-accounts-officer-class-1-gujarat-accounts-service-5569d5bc": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "eligibility-list-main-6-2026-27-accounts-officer-class-2-gujarat-accounts-service-579097cc": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "eligibility-status-technical-screening-items-2-3-advt-no-154-f9d33909": {
   "status": "nopdf"
@@ -3812,6 +3818,10 @@
  },
  "empanelment-of-retired-officers-as-inquiry-officers-for-departmental-inquiries-d7b71496": {
   "status": "enriched"
+ },
+ "empanelment-of-specialist-on-case-to-case-basis-in-esic-hospital-tinsukia-walk-in-interview-fda7418d": {
+  "status": "fail",
+  "tries": 1
  },
  "enforcement-officer-accounts-officer-824a49d2": {
   "status": "nopdf"
@@ -4369,7 +4379,7 @@
  },
  "final-key-prelim-6-2026-27-concerned-subject-accounts-officer-class-2-6c00bfe5": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "final-marks-after-interview-for-sub-inspector-telecom-comp-exam-2024-2b3b1ae2": {
   "status": "nopdf"
@@ -5742,6 +5752,9 @@
  "notification-frequently-asked-questions-regarding-cen-02-2026-technicians-d59ce6dc": {
   "status": "nopdf"
  },
+ "notification-no-07-2025-for-ccse-iv-group-iv-services-forest-guard-posts-press-release-8f5ba79e": {
+  "status": "nopdf"
+ },
  "notification-no-b-683-dated-08-08-2025-regarding-engagement-of-full-time-advisor-secretarial-in-director-hr-secretariat-cil-04fe92e8": {
   "status": "ok"
  },
@@ -6076,6 +6089,9 @@
  },
  "online-application-window-for-10-2-b-tech-cadet-entry-jan-27-course-extended-upto-29-jun-26-e0ec34c8": {
   "status": "nopdf"
+ },
+ "online-application-window-for-10-2-b-tech-cadet-entry-jul-27-course-will-be-live-from-18-dec-26-11-jan-27-3fd6ad92": {
+  "status": "enriched"
  },
  "online-application-window-for-ssc-various-entries-jan-27-course-fe483b6d": {
   "status": "nopdf"
@@ -6965,7 +6981,7 @@
  },
  "recruitment-of-experienced-professionals-senior-level-advt-16-26-09e6c514": {
   "status": "fail",
-  "tries": 2
+  "tries": 3
  },
  "recruitment-of-generalist-specialist-officers-9202975e": {
   "status": "nopdf"
@@ -8642,6 +8658,10 @@
  "walk-in-interview-for-senior-resident-sr-on-contract-basis-at-esic-hospital-tinsukia-assam-624c1fa5": {
   "status": "enriched"
  },
+ "walk-in-interview-for-specialist-pgmo-senior-resident-on-contractual-basis-regional-office-mumbai-77c0323f": {
+  "status": "fail",
+  "tries": 1
+ },
  "walk-in-interview-for-the-post-of-contractual-medical-officer-7c565284": {
   "status": "fail",
   "tries": 3
@@ -8666,11 +8686,11 @@
  },
  "walk-in-interview-on-17-12-2026-for-recruitment-of-senior-resident-super-specialty-departments-on-contract-basis-at-esic-medical-college-and-hospital-faridabad-99f63f9f": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "walk-in-interview-on-17-12-2026-for-teaching-faculty-broad-and-super-specialty-departments-on-contract-basis-at-esic-medical-college-and-hospital-faridabad-3bb2ee67": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "walk-in-interview-on-20-11-2026-for-engagement-of-specialists-full-time-part-time-senior-residents-1-year-on-contractual-basis-771c5015": {
   "status": "enriched"
