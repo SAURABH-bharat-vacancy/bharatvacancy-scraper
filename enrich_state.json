@@ -1168,6 +1168,9 @@
  "advt-81-2ee653de": {
   "status": "ok"
  },
+ "advt-86-online-application-fc8c9e49": {
+  "status": "nopdf"
+ },
  "advt-no-001-2023-maharashtra-non-gazetted-group-b-and-group-c-services-combined-preliminary-examination-2023-advertisement-0e825276": {
   "status": "notext"
  },
@@ -3265,7 +3268,7 @@
  },
  "common-detailed-interview-programme-advertisement-no-125-2025-26-and-no-122-2025-26-deputy-executive-engineer-electrical-assistant-engineer-electrical-780e6485": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "common-recruitment-of-junior-engineers-i-junior-accountant-assistant-ii-944d0caf": {
   "status": "nopdf"
@@ -3621,6 +3624,9 @@
  "direct-recruitment-of-fourth-class-employee-2024-ebb4ff9f": {
   "status": "nopdf"
  },
+ "direct-recruitment-online-application-form-45cfbbd2": {
+  "status": "nopdf"
+ },
  "director-ayush-group-a-in-the-directorate-of-ayurved-medical-education-and-drugs-department-advertisement-119be18d": {
   "status": "ok"
  },
@@ -3801,11 +3807,11 @@
  },
  "eligibility-list-main-4-2026-27-accounts-officer-class-1-gujarat-accounts-service-5569d5bc": {
   "status": "fail",
-  "tries": 2
+  "tries": 3
  },
  "eligibility-list-main-6-2026-27-accounts-officer-class-2-gujarat-accounts-service-579097cc": {
   "status": "fail",
-  "tries": 2
+  "tries": 3
  },
  "eligibility-status-technical-screening-items-2-3-advt-no-154-f9d33909": {
   "status": "nopdf"
@@ -3820,8 +3826,7 @@
   "status": "enriched"
  },
  "empanelment-of-specialist-on-case-to-case-basis-in-esic-hospital-tinsukia-walk-in-interview-fda7418d": {
-  "status": "fail",
-  "tries": 1
+  "status": "enriched"
  },
  "enforcement-officer-accounts-officer-824a49d2": {
   "status": "nopdf"
@@ -4379,7 +4384,7 @@
  },
  "final-key-prelim-6-2026-27-concerned-subject-accounts-officer-class-2-6c00bfe5": {
   "status": "fail",
-  "tries": 2
+  "tries": 3
  },
  "final-marks-after-interview-for-sub-inspector-telecom-comp-exam-2024-2b3b1ae2": {
   "status": "nopdf"
@@ -6220,6 +6225,10 @@
  "online-interview-for-assistant-officer-safety-advt-13-26-285c00b8": {
   "status": "nopdf"
  },
+ "online-interview-for-executive-electrical-gni-advt-15-26-54875fdf": {
+  "status": "fail",
+  "tries": 1
+ },
  "online-main-exam-call-letter-for-crp-po-mts-xvi-0fb5c342": {
   "status": "nopdf"
  },
@@ -7212,6 +7221,9 @@
   "status": "nopdf"
  },
  "recruitment-of-various-posts-in-ibps-ab7b994a": {
+  "status": "nopdf"
+ },
+ "recruitment-online-application-81a8ec93": {
   "status": "nopdf"
  },
  "recruitment-process-completed-director-of-libraries-class-1-zero-recommendation-e3c4232a": {
@@ -8660,7 +8672,7 @@
  },
  "walk-in-interview-for-specialist-pgmo-senior-resident-on-contractual-basis-regional-office-mumbai-77c0323f": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "walk-in-interview-for-the-post-of-contractual-medical-officer-7c565284": {
   "status": "fail",
@@ -8686,11 +8698,11 @@
  },
  "walk-in-interview-on-17-12-2026-for-recruitment-of-senior-resident-super-specialty-departments-on-contract-basis-at-esic-medical-college-and-hospital-faridabad-99f63f9f": {
   "status": "fail",
-  "tries": 2
+  "tries": 3
  },
  "walk-in-interview-on-17-12-2026-for-teaching-faculty-broad-and-super-specialty-departments-on-contract-basis-at-esic-medical-college-and-hospital-faridabad-3bb2ee67": {
   "status": "fail",
-  "tries": 2
+  "tries": 3
  },
  "walk-in-interview-on-20-11-2026-for-engagement-of-specialists-full-time-part-time-senior-residents-1-year-on-contractual-basis-771c5015": {
   "status": "enriched"
