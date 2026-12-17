@@ -121,8 +121,7 @@
   "status": "nopdf"
  },
  "10-2-b-tech-cadet-entry-application-procedure-ae6af881": {
-  "status": "fail",
-  "tries": 1
+  "status": "enriched"
  },
  "10-2-b-tech-cadet-entry-jan-27-application-window-extended-to-29-jun-2026-528e83c6": {
   "status": "nopdf"
@@ -3640,6 +3639,9 @@
  "direct-recruitment-of-fourth-class-employee-2024-ebb4ff9f": {
   "status": "nopdf"
  },
+ "direct-recruitment-of-various-posts-nsel-07ef5754": {
+  "status": "nopdf"
+ },
  "direct-recruitment-online-application-form-45cfbbd2": {
   "status": "nopdf"
  },
@@ -7035,6 +7037,9 @@
  "recruitment-of-junior-officer-trainee-hr-for-regions-and-corporate-centre-27c70883": {
   "status": "nopdf"
  },
+ "recruitment-of-junior-officers-clerical-grade-crnssbl-94a70c9c": {
+  "status": "nopdf"
+ },
  "recruitment-of-junior-translation-officer-7047f8f9": {
   "status": "nopdf"
  },
@@ -7321,6 +7326,9 @@
   "tries": 1
  },
  "release-of-vacancy-of-01-commandant-architect-to-conduct-walk-in-interview-for-contractual-appointment-37c77e19": {
+  "status": "enriched"
+ },
+ "renewal-of-redhat-enterprise-linux-licenses-57ee32fa": {
   "status": "enriched"
  },
  "request-for-empanelment-of-artists-for-designing-of-postage-stamps-and-other-philatelic-items-baebbe94": {
