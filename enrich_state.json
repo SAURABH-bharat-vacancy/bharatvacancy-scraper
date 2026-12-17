@@ -32,6 +32,9 @@
  "-26eab2f1": {
   "status": "notext"
  },
+ "-2b91caf1": {
+  "status": "notext"
+ },
  "-35ee52f7": {
   "status": "fail",
   "tries": 3
@@ -62,6 +65,9 @@
  },
  "-6fb90201": {
   "status": "notext"
+ },
+ "-752757af": {
+  "status": "nopdf"
  },
  "-796b7690": {
   "status": "nopdf"
@@ -113,6 +119,10 @@
  },
  "1-e07a7af5": {
   "status": "nopdf"
+ },
+ "10-2-b-tech-cadet-entry-application-procedure-ae6af881": {
+  "status": "fail",
+  "tries": 1
  },
  "10-2-b-tech-cadet-entry-jan-27-application-window-extended-to-29-jun-2026-528e83c6": {
   "status": "nopdf"
@@ -3600,11 +3610,17 @@
  "direct-recruitment-2020-21-special-appeal-for-sub-inspector-pac-platoon-commander-fire-service-officer-6e2268cf": {
   "status": "ok"
  },
+ "direct-recruitment-2026-for-sub-inspector-confidential-police-assistant-sub-inspector-clerk-assistant-sub-inspector-account-919d1454": {
+  "status": "notext"
+ },
  "direct-recruitment-for-group-c-civilian-vacancies-in-cgrhq-a-n-9e3d9f01": {
   "status": "notext"
  },
  "direct-recruitment-for-scientist-b-advertisement-no-156-7e748739": {
   "status": "enriched"
+ },
+ "direct-recruitment-for-sub-inspector-civil-police-2026-e5d313ee": {
+  "status": "notext"
  },
  "direct-recruitment-for-the-post-of-dgm-8d8cfcac": {
   "status": "nopdf"
@@ -6227,7 +6243,7 @@
  },
  "online-interview-for-executive-electrical-gni-advt-15-26-54875fdf": {
   "status": "fail",
-  "tries": 2
+  "tries": 3
  },
  "online-main-exam-call-letter-for-crp-po-mts-xvi-0fb5c342": {
   "status": "nopdf"
@@ -8408,6 +8424,9 @@
   "status": "nopdf"
  },
  "vacancy-notification-personal-secretary-trainee-for-istc-5e0ca328": {
+  "status": "nopdf"
+ },
+ "vacancy-notification-selection-of-storekeeper-for-csl-an-ship-repair-unit-cansru-54639d9b": {
   "status": "nopdf"
  },
  "vacancy-notification-selection-of-workmen-posts-on-contract-basis-for-cmsru-c594e6de": {
