@@ -5796,6 +5796,12 @@
  "notification-no-ecl-c-5-d-ee-advisor-civil-fmc-25-2088695-2182-dated-03-11-2025-regarding-engagement-of-full-time-advisor-civil-fmc-in-ecl-on-contract-basis-0b82d4b0": {
   "status": "notext"
  },
+ "notification-of-online-exam-pgt-physical-education-14-15-dec-2026-8aee6729": {
+  "status": "nopdf"
+ },
+ "notification-of-online-exam-various-posts-15-dec-2026-1915973d": {
+  "status": "nopdf"
+ },
  "notification-of-online-examination-for-post-code-41-22-physical-education-teacher-directorate-of-education-ad270f61": {
   "status": "nopdf"
  },
@@ -6268,6 +6274,9 @@
  },
  "opportunity-for-ex-executives-of-sail-as-advisor-bhilai-steel-plant-6e51316f": {
   "status": "ok"
+ },
+ "order-re-non-nomination-of-ms-usha-rani-auxiliary-nurse-midwife-ae186bd8": {
+  "status": "nopdf"
  },
  "paramedical-category-a80b9a50": {
   "status": "nopdf"
@@ -7339,6 +7348,10 @@
  },
  "request-for-proposal-rfp-for-development-of-online-applications-portal-for-candidates-registration-with-grievance-redressal-system-and-hosting-of-ibps-website-93760582": {
   "status": "ok"
+ },
+ "request-for-senior-resident-interview-advertisement-esic-mc-hospital-noida-9b8fdd73": {
+  "status": "fail",
+  "tries": 1
  },
  "requirement-of-valid-gate-score-for-direct-recruitment-of-scientist-b-1441f595": {
   "status": "enriched"
@@ -8653,6 +8666,9 @@
   "status": "enriched"
  },
  "walk-in-interview-for-professor-associate-professor-assistant-professor-on-contract-basis-broad-specialty-department-958cd4b0": {
+  "status": "enriched"
+ },
+ "walk-in-interview-for-recruitment-of-full-time-part-time-specialists-senior-residents-at-esic-hospital-bhiwadi-alwar-0815712c": {
   "status": "enriched"
  },
  "walk-in-interview-for-recruitment-of-professor-associate-professor-assistant-professor-senior-resident-3-year-senior-resident-1-year-medical-officer-for-esic-dcbos-and-part-time-ayurvedic-physician-on-contract-basis-d3f62f93": {
