@@ -1546,6 +1546,9 @@
  "advt-no-135-2025-architect-public-works-department-group-a-advertisement-b4a43075": {
   "status": "notext"
  },
+ "advt-no-14-2026-assistant-accounts-officer-in-assam-power-generation-corporation-limited-apgcl-a712bd1d": {
+  "status": "enriched"
+ },
  "advt-no-153-recruitment-for-scientist-d-deputation-closure-notice-4bbb0201": {
   "status": "nopdf"
  },
@@ -3185,6 +3188,10 @@
  "combined-civil-services-examination-iv-notification-no-07-2025-forest-guard-watcher-posts-c3637da8": {
   "status": "nopdf"
  },
+ "combined-competitive-exam-amendment-rules-2019-80d9a8d8": {
+  "status": "fail",
+  "tries": 1
+ },
  "combined-higher-secondary-10-2-level-examination-2025-declaration-of-first-round-of-tentative-allocation-frta-d53da5f5": {
   "status": "ok"
  },
@@ -3261,6 +3268,9 @@
   "status": "nopdf"
  },
  "combined-technical-services-examination-interview-posts-oral-test-memo-b269945b": {
+  "status": "nopdf"
+ },
+ "combined-technical-services-examination-iti-level-ii-notification-no-13-2025-dated-03-09-2025-for-the-post-of-field-assistant-attending-physical-test-from-11-11-2026-to-14-11-2026-hosted-on-the-commission-s-website-press-release-reg-152fa830": {
   "status": "nopdf"
  },
  "combined-technical-services-examination-iti-level-ii-notification-no-13-2025-f76de76a": {
@@ -6470,6 +6480,9 @@
  "press-release-publication-of-notification-for-posts-in-combined-civil-services-examination-iv-notification-no-11-2026-c8d7f4c4": {
   "status": "nopdf"
  },
+ "press-release-regarding-the-publication-of-notification-to-the-posts-in-combined-civil-services-examination-iv-group-iv-services-notification-no-11-2026-dated-06-10-2026-27319b33": {
+  "status": "nopdf"
+ },
  "press-release-regarding-withdrawal-of-advertisement-for-physiotherapist-2026-ce9bc8df": {
   "status": "enriched"
  },
@@ -7351,7 +7364,7 @@
  },
  "request-for-senior-resident-interview-advertisement-esic-mc-hospital-noida-9b8fdd73": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "requirement-of-valid-gate-score-for-direct-recruitment-of-scientist-b-1441f595": {
   "status": "enriched"
