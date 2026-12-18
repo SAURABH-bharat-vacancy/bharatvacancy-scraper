@@ -3190,7 +3190,7 @@
  },
  "combined-competitive-exam-amendment-rules-2019-80d9a8d8": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "combined-higher-secondary-10-2-level-examination-2025-declaration-of-first-round-of-tentative-allocation-frta-d53da5f5": {
   "status": "ok"
@@ -3464,6 +3464,10 @@
  "departmental-examinations-december-2026-notification-34b86441": {
   "status": "nopdf"
  },
+ "deputy-commandant-pilot-eb28d0da": {
+  "status": "fail",
+  "tries": 1
+ },
  "deputy-director-audit-and-assistant-director-audit-1be7e8c0": {
   "status": "nopdf"
  },
@@ -3595,6 +3599,10 @@
  "detailed-centralised-employment-notification-section-controller-cen-03-2026-e2f93e69": {
   "status": "nopdf"
  },
+ "detailed-interview-program-phase-1-of-advt-no-132-2024-25-48-2025-26-50-2025-26-101-2025-26-111-2025-26-116-2025-26-and-131-2025-26-19df57b9": {
+  "status": "fail",
+  "tries": 1
+ },
  "detailed-notification-for-crp-po-mts-xvi-5ae44cd5": {
   "status": "ok"
  },
@@ -3647,6 +3655,9 @@
   "status": "nopdf"
  },
  "direct-recruitment-of-fourth-class-employee-2024-ebb4ff9f": {
+  "status": "nopdf"
+ },
+ "direct-recruitment-of-various-posts-2b3fcc68": {
   "status": "nopdf"
  },
  "direct-recruitment-of-various-posts-nsel-07ef5754": {
@@ -4806,6 +4817,10 @@
   "status": "fail",
   "tries": 2
  },
+ "ineligibility-list-mains-exam-29-2026-27-amendment-gujarati-reporter-class-2-the-legislative-secretariat-5a396ab7": {
+  "status": "fail",
+  "tries": 1
+ },
  "ineligible-list-42-2026-27-marine-engineer-class-1-gujarat-maritime-board-special-recruitment-drive-6c8c9641": {
   "status": "fail",
   "tries": 3
@@ -4961,6 +4976,9 @@
   "status": "nopdf"
  },
  "intimation-letter-for-interview-viva-voce-assistant-engineer-civil-advt-no-31-2025-6c802c95": {
+  "status": "nopdf"
+ },
+ "intimation-letter-for-interview-viva-voce-for-assistant-engineer-civil-mechanical-chemical-advt-no-31-2025-dtd-09-09-2025-787257d7": {
   "status": "nopdf"
  },
  "invitation-for-retired-ongc-radio-officers-for-junior-associate-consultants-posts-in-chennai-005c28e9": {
@@ -6882,6 +6900,9 @@
  "recruitment-for-the-post-of-cook-catering-attendant-a-isac-f7f1b8c0": {
   "status": "nopdf"
  },
+ "recruitment-for-the-post-of-officers-28bec68f": {
+  "status": "nopdf"
+ },
  "recruitment-for-the-posts-of-medical-officer-ayurveda-medical-officer-homeopathy-55cf287a": {
   "status": "enriched"
  },
@@ -6959,6 +6980,9 @@
   "tries": 3
  },
  "recruitment-of-credit-officers-in-gbo-stream-7dc067c7": {
+  "status": "nopdf"
+ },
+ "recruitment-of-cyber-security-experts-2c4555f6": {
   "status": "nopdf"
  },
  "recruitment-of-diploma-trainee-electrical-civil-electronics-for-regions-and-corporate-centre-778ee5a6": {
@@ -7364,7 +7388,7 @@
  },
  "request-for-senior-resident-interview-advertisement-esic-mc-hospital-noida-9b8fdd73": {
   "status": "fail",
-  "tries": 2
+  "tries": 3
  },
  "requirement-of-valid-gate-score-for-direct-recruitment-of-scientist-b-1441f595": {
   "status": "enriched"
@@ -7665,6 +7689,9 @@
  },
  "selected-specialists-general-duty-medical-officers-isp-advertisement-no-isp-rectt-cont-doc-2026-307-10772278": {
   "status": "enriched"
+ },
+ "selection-for-dnb-and-diploma-seats-at-central-hospital-ccl-and-bccl-dhanbad-4a3816dd": {
+  "status": "ok"
  },
  "selection-for-the-post-of-director-exploration-ongc-67edec13": {
   "status": "nopdf"
