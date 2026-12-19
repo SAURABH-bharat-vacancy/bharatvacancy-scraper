@@ -2730,6 +2730,9 @@
   "status": "fail",
   "tries": 3
  },
+ "ccse-iv-group-iv-services-notification-no-07-2025-dated-25-04-2025-press-release-3306e51b": {
+  "status": "nopdf"
+ },
  "ccse-iv-group-iv-services-notification-no-07-2025-posts-of-forest-guard-forest-guard-with-driving-licence-forest-watcher-forest-watcher-tribal-youth-8a947d76": {
   "status": "nopdf"
  },
@@ -3276,6 +3279,9 @@
  "combined-technical-services-examination-iti-level-ii-notification-no-13-2025-f76de76a": {
   "status": "nopdf"
  },
+ "combined-technical-services-examination-iti-level-ii-notification-no-13-2025-for-field-assistant-press-release-582924b5": {
+  "status": "nopdf"
+ },
  "combined-technical-services-examination-iti-level-ii-notification-no-13-2025-post-of-field-assistant-physical-test-11-11-2026-to-14-11-2026-3f8ed339": {
   "status": "nopdf"
  },
@@ -3368,6 +3374,9 @@
   "tries": 3
  },
  "correspondence-form-format-link-912f78df": {
+  "status": "nopdf"
+ },
+ "crnssbl-recruitment-of-junior-officers-clerical-grade-registration-from-12-dec-2026-b9f84015": {
   "status": "nopdf"
  },
  "crp-csa-xv-86a60fd8": {
@@ -3466,7 +3475,7 @@
  },
  "deputy-commandant-pilot-eb28d0da": {
   "status": "fail",
-  "tries": 2
+  "tries": 3
  },
  "deputy-director-audit-and-assistant-director-audit-1be7e8c0": {
   "status": "nopdf"
@@ -3601,7 +3610,7 @@
  },
  "detailed-interview-program-phase-1-of-advt-no-132-2024-25-48-2025-26-50-2025-26-101-2025-26-111-2025-26-116-2025-26-and-131-2025-26-19df57b9": {
   "status": "fail",
-  "tries": 2
+  "tries": 3
  },
  "detailed-notification-for-crp-po-mts-xvi-5ae44cd5": {
   "status": "ok"
@@ -3756,6 +3765,9 @@
   "status": "nopdf"
  },
  "dpa-recruitment-of-aee-and-atm-21b770ac": {
+  "status": "nopdf"
+ },
+ "dpa-recruitment-of-aee-and-atm-registration-from-05-dec-2026-7d7a3191": {
   "status": "nopdf"
  },
  "driver-advt-75-6ef730e3": {
@@ -3929,6 +3941,9 @@
  },
  "engagement-of-apprentices-at-rourkela-steel-plant-ref-no-l-d-adv-app-158-557399f0": {
   "status": "ok"
+ },
+ "engagement-of-apprentices-under-the-apprentice-act-1961-4ad8ed68": {
+  "status": "enriched"
  },
  "engagement-of-assistant-engineer-civil-assistant-engineer-electrical-junior-engineer-civil-junior-engineer-electrical-on-contract-basis-for-retired-engineers-from-government-departments-only-65bd97ea": {
   "status": "enriched"
@@ -4155,6 +4170,9 @@
   "status": "nopdf"
  },
  "exam-district-info-slip-for-advt-no-d-3-e-1-2023-lecturers-under-uttar-pradesh-ayush-ayurveda-department-931a466c": {
+  "status": "nopdf"
+ },
+ "exam-district-information-slip-advt-no-d-6-e-1-2025-chikitsa-adhikari-ayurved-0605d02e": {
   "status": "nopdf"
  },
  "exam-scientific-officer-biology-chemistry-physics-examination-2026-c9c4bcf4": {
@@ -4819,7 +4837,7 @@
  },
  "ineligibility-list-mains-exam-29-2026-27-amendment-gujarati-reporter-class-2-the-legislative-secretariat-5a396ab7": {
   "status": "fail",
-  "tries": 2
+  "tries": 3
  },
  "ineligible-list-42-2026-27-marine-engineer-class-1-gujarat-maritime-board-special-recruitment-drive-6c8c9641": {
   "status": "fail",
@@ -5006,6 +5024,9 @@
   "status": "nopdf"
  },
  "ippb-recruitment-of-cyber-security-experts-7f8df07d": {
+  "status": "nopdf"
+ },
+ "ippb-recruitment-of-cyber-security-experts-registration-from-05-dec-2026-d3e247bf": {
   "status": "nopdf"
  },
  "isolated-category-b4ab3329": {
@@ -5864,6 +5885,9 @@
  "notificaton-for-engagement-of-full-time-sr-advisor-finance-in-mcl-on-contract-basis-for-wide-circulation-regd-8326b0cd": {
   "status": "ok"
  },
+ "nsel-direct-recruitment-of-various-posts-registration-from-09-dec-2026-69c8ff3f": {
+  "status": "nopdf"
+ },
  "ntpc-graduate-posts-b14f3924": {
   "status": "nopdf"
  },
@@ -6381,6 +6405,9 @@
  "post-of-catering-attendant-a-760ff0f0": {
   "status": "nopdf"
  },
+ "posts-in-combined-technical-services-examination-interview-posts-notification-no-08-2026-dated-31-08-2026-press-release-54484c65": {
+  "status": "nopdf"
+ },
  "posts-on-deputation-basis-audit-division-dafc933e": {
   "status": "nopdf"
  },
@@ -6798,6 +6825,9 @@
  "rbi-recruitment-for-the-post-of-officers-eb37db1d": {
   "status": "nopdf"
  },
+ "rbi-recruitment-for-the-post-of-officers-registration-from-04-dec-2026-838c95ca": {
+  "status": "nopdf"
+ },
  "rcf-recruitment-of-assistant-officer-secretarial-e0-grade-c65114ca": {
   "status": "nopdf"
  },
@@ -6808,6 +6838,9 @@
   "status": "nopdf"
  },
  "rcf-recruitment-of-various-posts-03988d85": {
+  "status": "nopdf"
+ },
+ "rcf-recruitment-of-various-posts-registration-from-05-dec-2026-1f6eb979": {
   "status": "nopdf"
  },
  "rebuttal-of-fake-news-for-prohibition-constable-jail-warder-mobile-squad-advt-no-03-2025-28c12698": {
@@ -7435,6 +7468,9 @@
   "status": "nopdf"
  },
  "research-assistant-level-06-deputation-basis-b6aa842c": {
+  "status": "nopdf"
+ },
+ "response-portions-answer-papers-for-combined-technical-services-examination-non-interview-posts-notification-no-04-2026-etc-press-release-78b5a8d7": {
   "status": "nopdf"
  },
  "results-final-personal-interviews-all-vacancies-advt-no-154-23771a4b": {
@@ -8330,6 +8366,9 @@
   "tries": 3
  },
  "the-answer-booklets-relating-to-the-main-written-examination-for-direct-recruitment-to-the-posts-included-in-combined-civil-services-examination-ii-group-ii-and-iia-services-be9eee72": {
+  "status": "nopdf"
+ },
+ "the-cbt-response-portions-pertaining-to-the-posts-in-combined-technical-services-examination-diploma-iti-level-hosted-on-otr-34428971": {
   "status": "nopdf"
  },
  "the-computer-based-test-cbt-for-the-post-of-assistant-executive-operation-on-fixed-term-basis-against-advt-no-05-26-757cc18d": {
