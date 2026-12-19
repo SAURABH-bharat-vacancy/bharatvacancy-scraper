@@ -3190,7 +3190,7 @@
  },
  "combined-competitive-exam-amendment-rules-2019-80d9a8d8": {
   "status": "fail",
-  "tries": 2
+  "tries": 3
  },
  "combined-higher-secondary-10-2-level-examination-2025-declaration-of-first-round-of-tentative-allocation-frta-d53da5f5": {
   "status": "ok"
@@ -3466,7 +3466,7 @@
  },
  "deputy-commandant-pilot-eb28d0da": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "deputy-director-audit-and-assistant-director-audit-1be7e8c0": {
   "status": "nopdf"
@@ -3601,7 +3601,7 @@
  },
  "detailed-interview-program-phase-1-of-advt-no-132-2024-25-48-2025-26-50-2025-26-101-2025-26-111-2025-26-116-2025-26-and-131-2025-26-19df57b9": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "detailed-notification-for-crp-po-mts-xvi-5ae44cd5": {
   "status": "ok"
@@ -4819,7 +4819,7 @@
  },
  "ineligibility-list-mains-exam-29-2026-27-amendment-gujarati-reporter-class-2-the-legislative-secretariat-5a396ab7": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "ineligible-list-42-2026-27-marine-engineer-class-1-gujarat-maritime-board-special-recruitment-drive-6c8c9641": {
   "status": "fail",
