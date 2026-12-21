@@ -7287,6 +7287,9 @@
  "recruitment-of-teaching-faculty-on-contract-basis-at-esic-medical-college-hospital-bihta-patna-ref-12738-2026-9d9b351a": {
   "status": "enriched"
  },
+ "recruitment-of-teaching-faculty-professor-associate-professor-assistant-professor-senior-residents-contract-basis-e3060046": {
+  "status": "enriched"
+ },
  "recruitment-of-technician-b-draughtsman-b-technical-assistant-537e8bf2": {
   "status": "nopdf"
  },
@@ -8585,7 +8588,7 @@
  },
  "walk-in-interview-22-12-2026-8f417911": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "walk-in-interview-audio-logists-short-term-contract-bokaro-steel-plant-2a1a8a15": {
   "status": "ok"
@@ -8848,7 +8851,7 @@
  },
  "walk-interview-for-the-post-of-senior-resident-on-contract-basis-broad-specialty-department-5c8af6a9": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "welfare-officer-deputation-basis-144caba3": {
   "status": "nopdf"
