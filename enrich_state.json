@@ -5869,6 +5869,9 @@
  "notification-of-online-examination-pgt-physical-education-post-code-41-22-717c5b00": {
   "status": "nopdf"
  },
+ "notification-of-online-examination-post-code-41-22-e474dc8b": {
+  "status": "nopdf"
+ },
  "notification-of-online-examination-post-code-41-22-physical-education-teacher-directorate-of-education-14-12-2026-15-12-2026-37b573a9": {
   "status": "nopdf"
  },
@@ -8580,6 +8583,10 @@
  "visiting-part-time-lecturers-hourly-esic-college-of-nursing-bengaluru-0325fa25": {
   "status": "enriched"
  },
+ "walk-in-interview-22-12-2026-8f417911": {
+  "status": "fail",
+  "tries": 1
+ },
  "walk-in-interview-audio-logists-short-term-contract-bokaro-steel-plant-2a1a8a15": {
   "status": "ok"
  },
@@ -8838,6 +8845,10 @@
  },
  "walk-in-selection-general-worker-canteen-on-contract-basis-089dee16": {
   "status": "nopdf"
+ },
+ "walk-interview-for-the-post-of-senior-resident-on-contract-basis-broad-specialty-department-5c8af6a9": {
+  "status": "fail",
+  "tries": 1
  },
  "welfare-officer-deputation-basis-144caba3": {
   "status": "nopdf"
