@@ -938,6 +938,10 @@
  "advertisement-for-recruitment-of-junior-residents-esic-joka-da561250": {
   "status": "enriched"
  },
+ "advertisement-for-selection-to-the-post-of-assistant-commandant-gd-in-capfs-through-limited-departmental-competitive-examination-for-vacancy-year-2026-8397ece8": {
+  "status": "fail",
+  "tries": 1
+ },
  "advertisement-for-selection-to-the-post-of-sub-inspector-gd-in-capf-through-limited-department-competitive-examination-2026-4303d71a": {
   "status": "fail",
   "tries": 3
@@ -3206,6 +3210,10 @@
  },
  "combined-state-upper-subordinate-services-m-exam-2025-format-of-preference-sheet-7e0a6645": {
   "status": "notext"
+ },
+ "combined-subject-knowledge-test-for-curator-numismatic-officer-assistant-director-advt-no-55-2023-56-2023-39-2024-16201a11": {
+  "status": "fail",
+  "tries": 1
  },
  "combined-technical-services-examination-diploma-iti-level-certificate-verification-53060b18": {
   "status": "nopdf"
@@ -6405,6 +6413,12 @@
  "physical-fitness-examination-dates-for-direct-recruitment-of-arks-civilians-police-and-equivalent-posts-2025-e4ec5f8e": {
   "status": "ok"
  },
+ "physical-measurement-test-for-male-constable-gd-male-constable-government-railway-police-advt-no-01-2026-a025235c": {
+  "status": "nopdf"
+ },
+ "physical-measurement-test-for-various-posts-advt-no-01-2026-police-department-cb6fe755": {
+  "status": "nopdf"
+ },
  "pnb-recruitment-of-local-bank-officer-in-jmgs-i-992905c1": {
   "status": "nopdf"
  },
@@ -6679,6 +6693,9 @@
  "provisional-key-main-44-2025-26-gujarati-private-secretary-gujarati-stenographer-grade-i-class-2-682c1e43": {
   "status": "fail",
   "tries": 3
+ },
+ "provisional-physical-measurement-test-for-forest-guard-advt-no-04-2026-9759e571": {
+  "status": "nopdf"
  },
  "provisional-qualifiers-for-mains-advt-no-a-10-e-1-2025-cf7e3ea5": {
   "status": "notext"
@@ -7793,6 +7810,9 @@
  "selection-process-cancelled-for-assistant-officer-corporate-communication-adv-12-26-dbbab201": {
   "status": "nopdf"
  },
+ "selection-recommendation-list-for-assistant-boring-technician-advt-74-98ad773a": {
+  "status": "notext"
+ },
  "senior-executive-commercial-on-fixed-term-basis-48eca049": {
   "status": "nopdf"
  },
@@ -8548,6 +8568,9 @@
   "status": "nopdf"
  },
  "vacancy-notification-supervisory-posts-on-regular-basis-nesting-mechanical-fa12a2c2": {
+  "status": "nopdf"
+ },
+ "vacant-uniformed-soldier-positions-online-application-5d651c75": {
   "status": "nopdf"
  },
  "various-posts-in-is-division-on-deputation-basis-29a4a4dd": {
