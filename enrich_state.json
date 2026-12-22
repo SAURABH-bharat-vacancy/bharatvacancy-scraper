@@ -4854,6 +4854,9 @@
  "inet-26-avr-ssr-avr-mr-and-ssr-med-b3c252c1": {
   "status": "nopdf"
  },
+ "information-handout-english-cbt-for-young-professionals-bokaro-steel-plant-b76a95f5": {
+  "status": "ok"
+ },
  "information-handout-english-cbt-yp-bokaro-advt-no-bsl-r-yp-2026-01-33c3f375": {
   "status": "ok"
  },
@@ -8588,7 +8591,7 @@
  },
  "walk-in-interview-22-12-2026-8f417911": {
   "status": "fail",
-  "tries": 2
+  "tries": 3
  },
  "walk-in-interview-audio-logists-short-term-contract-bokaro-steel-plant-2a1a8a15": {
   "status": "ok"
@@ -8851,7 +8854,7 @@
  },
  "walk-interview-for-the-post-of-senior-resident-on-contract-basis-broad-specialty-department-5c8af6a9": {
   "status": "fail",
-  "tries": 2
+  "tries": 3
  },
  "welfare-officer-deputation-basis-144caba3": {
   "status": "nopdf"
