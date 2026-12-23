@@ -938,6 +938,9 @@
  "advertisement-for-recruitment-of-junior-residents-esic-joka-da561250": {
   "status": "enriched"
  },
+ "advertisement-for-recruitment-to-various-posts-of-assistant-lecturer-and-instructor-2026-odia-language-literature-and-culture-dept-f35fff1f": {
+  "status": "nopdf"
+ },
  "advertisement-for-selection-to-the-post-of-assistant-commandant-gd-in-capfs-through-limited-departmental-competitive-examination-for-vacancy-year-2026-8397ece8": {
   "status": "fail",
   "tries": 3
@@ -2667,11 +2670,11 @@
  },
  "bsc-nursing-2026-940bbe9e": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "bsc-nursing-course-2026-second-allotment-list-ba89f1cc": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "calculator-instructions-for-competitive-examination-senior-assistant-accounts-puda-advt-no-202270-84180f00": {
   "status": "nopdf"
@@ -3415,6 +3418,9 @@
  },
  "crp-csa-xvi-annexure-4bc06e5c": {
   "status": "ok"
+ },
+ "crp-csa-xvi-clerical-cadre-recruitment-8caa3000": {
+  "status": "nopdf"
  },
  "crp-csa-xvi-online-pre-examination-training-b66373dc": {
   "status": "nopdf"
@@ -4433,6 +4439,10 @@
   "status": "fail",
   "tries": 3
  },
+ "final-key-main-45-2025-26-paper-2-english-deputy-director-of-information-class-1-and-assistant-director-of-information-journalism-class-2-information-and-broadcasting-department-a024474b": {
+  "status": "fail",
+  "tries": 1
+ },
  "final-key-prelim-13-2026-27-concentrated-subject-deputy-director-of-horticulture-class-1-2482c662": {
   "status": "fail",
   "tries": 3
@@ -4813,6 +4823,15 @@
  "indian-bank-engagement-of-apprentices-9ed8eccb": {
   "status": "nopdf"
  },
+ "indicative-advertisement-for-combined-graduate-level-recruitment-examination-cglre-2026-5b5bdcd1": {
+  "status": "nopdf"
+ },
+ "indicative-advertisement-for-combined-recruitment-examination-for-junior-stenographer-and-data-entry-operator-2026-f07f166b": {
+  "status": "nopdf"
+ },
+ "indicative-advertisement-for-recruitment-to-the-post-of-tutor-group-b-under-directorate-of-nursing-health-and-family-welfare-dept-72bc4624": {
+  "status": "nopdf"
+ },
  "indicative-syllabus-assistant-chemist-trainee-advt-no-09-26-34f64c3d": {
   "status": "fail",
   "tries": 3
@@ -4880,6 +4899,10 @@
  "ineligible-list-43-2026-27-engineer-surveyor-class-1-gujarat-maritime-board-special-recruitment-drive-212ab419": {
   "status": "fail",
   "tries": 3
+ },
+ "ineligible-list-45-2025-26-amendment-2-ed04476a": {
+  "status": "fail",
+  "tries": 1
  },
  "ineligible-list-45-2026-27-with-reason-assistant-port-officer-gujarat-maritime-board-01ba96d1": {
   "status": "fail",
@@ -5074,7 +5097,7 @@
  },
  "jag-125-2c749f63": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "jkb-recruitment-of-various-posts-4807865a": {
   "status": "nopdf"
@@ -6026,6 +6049,9 @@
  "online-application-accountant-assistant-accountant-others-a92d26de": {
   "status": "nopdf"
  },
+ "online-application-engineer-surveyor-cartographer-advt-no-86-e0b03d3c": {
+  "status": "enriched"
+ },
  "online-application-food-safety-officer-group-b-advt-no-25-of-2026-52b0c1f3": {
   "status": "nopdf"
  },
@@ -6119,6 +6145,9 @@
  "online-application-for-uniformed-constable-4083ed53": {
   "status": "enriched"
  },
+ "online-application-for-uniformed-police-constable-2a41289a": {
+  "status": "enriched"
+ },
  "online-application-for-uniformed-sepoi-posts-ebe694d7": {
   "status": "enriched"
  },
@@ -6155,6 +6184,9 @@
  "online-application-junior-assistant-computer-assistant-project-officer-4eacc6a8": {
   "status": "nopdf"
  },
+ "online-application-junior-assistant-computer-assistant-record-writer-012ac1d0": {
+  "status": "enriched"
+ },
  "online-application-personal-assistant-typist-other-posts-027ce4b7": {
   "status": "nopdf"
  },
@@ -6166,6 +6198,9 @@
  },
  "online-application-technician-grade-ii-electrical-mechanical-b3726dcd": {
   "status": "nopdf"
+ },
+ "online-application-uniformed-under-inspector-c19e9cc3": {
+  "status": "enriched"
  },
  "online-application-window-for-10-2-b-tech-cadet-entry-for-jan-27-course-dc92fc0d": {
   "status": "nopdf"
@@ -7944,27 +7979,27 @@
  },
  "short-service-commission-ncc-special-entry-women-125-2c6788ff": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "short-service-commission-ncc-spl-entry-men-125-d2c49e68": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "short-service-commission-rvc-men-95-5c8944f1": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "short-service-commission-rvc-women-95-14321abe": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "short-service-commission-technical-men-68-f6788607": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "short-service-commission-technical-women-68-3674ecdf": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "sidbi-recruitment-of-officers-6dd1816b": {
   "status": "nopdf"
@@ -8066,7 +8101,7 @@
  },
  "ssc-in-mns-2017-b54b40d2": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "ssc-it-jan-27-course-b9c2cc71": {
   "status": "nopdf"
@@ -8456,7 +8491,7 @@
  },
  "technical-graduate-course-145-aeff5a67": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "technical-work-in-jia-website-43f9ad89": {
   "status": "nopdf"
@@ -8487,11 +8522,11 @@
  },
  "territorial-army-17-ba20fbae": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "tes-10-2-57-ad675d4a": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "test-diagnostic-job-rrb-bhubaneswar-7213c66b": {
   "status": "nopdf"
@@ -8567,6 +8602,10 @@
  "ubi-recruitment-of-officers-ff2acea1": {
   "status": "nopdf"
  },
+ "udc-appointment-order-o-o-360-a-of-2026-131da6b7": {
+  "status": "fail",
+  "tries": 1
+ },
  "uiicl-recruitment-of-administrative-officer-scale-i-6889ced3": {
   "status": "nopdf"
  },
@@ -8575,7 +8614,7 @@
  },
  "university-entry-scheme-27-680e8244": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "up-jail-training-school-service-mains-qualified-candidates-list-advt-no-a-6-e-1-2025-0a0795b9": {
   "status": "notext"
@@ -8651,6 +8690,9 @@
   "status": "nopdf"
  },
  "uttarakhand-judicial-service-civil-judge-junior-division-exam-2023-notification-interview-memo-interview-programme-checklist-format-02-03-and-04-and-self-declaration-regarding-difference-in-name-bd6e8113": {
+  "status": "nopdf"
+ },
+ "uttarakhand-sssc-communication-regarding-assistant-teacher-l-t-73ec1ee3": {
   "status": "nopdf"
  },
  "vacancy-notification-assistant-manager-finance-on-contract-basis-chengalpattu-c95f6ef1": {
@@ -8966,7 +9008,7 @@
  },
  "walk-in-interview-notification-senior-resident-and-part-time-specialist-on-contract-at-esis-hospital-mulund-3124e663": {
   "status": "fail",
-  "tries": 2
+  "tries": 3
  },
  "walk-in-interview-on-13-11-2026-for-full-time-contractual-specialists-and-senior-resident-on-contractual-basis-at-esic-model-hospital-gurugram-haryana-d3338624": {
   "status": "enriched"
