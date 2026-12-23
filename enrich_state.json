@@ -940,7 +940,7 @@
  },
  "advertisement-for-selection-to-the-post-of-assistant-commandant-gd-in-capfs-through-limited-departmental-competitive-examination-for-vacancy-year-2026-8397ece8": {
   "status": "fail",
-  "tries": 2
+  "tries": 3
  },
  "advertisement-for-selection-to-the-post-of-sub-inspector-gd-in-capf-through-limited-department-competitive-examination-2026-4303d71a": {
   "status": "fail",
@@ -2106,6 +2106,9 @@
  "assistant-government-examiner-of-questioned-documents-ageqd-8cb5b1ba": {
   "status": "notext"
  },
+ "assistant-government-examiner-of-questioned-documents-ageqd-home-police-dept-advt-no-22-2026-ca0f065b": {
+  "status": "notext"
+ },
  "assistant-horticulture-officer-advt-no-06-of-2026-27-14bc01ad": {
   "status": "nopdf"
  },
@@ -2304,6 +2307,9 @@
   "status": "enriched"
  },
  "associate-professors-of-various-subjects-in-govt-engineering-colleges-1f4507b7": {
+  "status": "notext"
+ },
+ "associate-professors-various-subjects-govt-engineering-colleges-advt-nos-23-25-2026-0876100f": {
   "status": "notext"
  },
  "asst-agriculture-officer-2018-8bc36c7e": {
@@ -3213,7 +3219,7 @@
  },
  "combined-subject-knowledge-test-for-curator-numismatic-officer-assistant-director-advt-no-55-2023-56-2023-39-2024-16201a11": {
   "status": "fail",
-  "tries": 2
+  "tries": 3
  },
  "combined-technical-services-examination-diploma-iti-level-certificate-verification-53060b18": {
   "status": "nopdf"
@@ -3726,6 +3732,9 @@
   "status": "fail",
   "tries": 3
  },
+ "district-art-and-culture-officer-art-culture-dept-advt-no-26-2026-594cb95b": {
+  "status": "notext"
+ },
  "district-art-and-culture-officer-art-culture-dept-d23685be": {
   "status": "notext"
  },
@@ -4071,6 +4080,9 @@
  },
  "engagement-of-retired-central-government-officer-as-consultant-in-staff-selection-commission-hq-58784dbd": {
   "status": "notext"
+ },
+ "engagement-of-retired-engineers-on-contractual-basis-assistant-engineer-electrical-junior-engineer-electrical-junior-engineer-civil-in-telangana-region-abadae6f": {
+  "status": "enriched"
  },
  "engagement-of-retired-government-officers-as-consultant-international-cooperation-on-contract-basis-in-epfo-399aac6a": {
   "status": "nopdf"
@@ -8850,6 +8862,10 @@
  },
  "walk-in-interview-in-crpf-for-engagement-of-clinical-psychologist-on-contractual-basis-12d02e59": {
   "status": "nopdf"
+ },
+ "walk-in-interview-notification-senior-resident-and-part-time-specialist-on-contract-at-esis-hospital-mulund-3124e663": {
+  "status": "fail",
+  "tries": 1
  },
  "walk-in-interview-on-13-11-2026-for-full-time-contractual-specialists-and-senior-resident-on-contractual-basis-at-esic-model-hospital-gurugram-haryana-d3338624": {
   "status": "enriched"
