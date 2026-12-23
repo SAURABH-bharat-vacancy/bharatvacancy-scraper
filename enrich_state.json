@@ -2650,6 +2650,9 @@
  "bokaro-steel-plant-walk-in-interview-for-engagement-of-audiologists-on-short-term-contract-basis-24eac4ea": {
   "status": "ok"
  },
+ "bom-recruitment-of-generalist-officers-in-scale-ii-8b31026a": {
+  "status": "nopdf"
+ },
  "bpcl-recruitment-to-non-management-posts-f3f45529": {
   "status": "nopdf"
  },
@@ -2661,6 +2664,14 @@
  },
  "bpcl-special-recruitment-drive-for-persons-with-benchmark-disabilities-pwbds-divyangjans-registration-from-09-nov-2026-ee25ddec": {
   "status": "nopdf"
+ },
+ "bsc-nursing-2026-940bbe9e": {
+  "status": "fail",
+  "tries": 1
+ },
+ "bsc-nursing-course-2026-second-allotment-list-ba89f1cc": {
+  "status": "fail",
+  "tries": 1
  },
  "calculator-instructions-for-competitive-examination-senior-assistant-accounts-puda-advt-no-202270-84180f00": {
   "status": "nopdf"
@@ -3388,6 +3399,9 @@
   "tries": 3
  },
  "correspondence-form-format-link-912f78df": {
+  "status": "nopdf"
+ },
+ "crnssbl-recruitment-of-junior-officers-clerical-grade-c822a684": {
   "status": "nopdf"
  },
  "crnssbl-recruitment-of-junior-officers-clerical-grade-registration-from-12-dec-2026-b9f84015": {
@@ -5052,8 +5066,15 @@
  "ippb-recruitment-of-cyber-security-experts-registration-from-05-dec-2026-d3e247bf": {
   "status": "nopdf"
  },
+ "ippbl-recruitment-of-junior-associate-no-scale-and-assistant-manager-scale-i-587bf6ca": {
+  "status": "nopdf"
+ },
  "isolated-category-b4ab3329": {
   "status": "nopdf"
+ },
+ "jag-125-2c749f63": {
+  "status": "fail",
+  "tries": 1
  },
  "jkb-recruitment-of-various-posts-4807865a": {
   "status": "nopdf"
@@ -5582,6 +5603,9 @@
  "nabard-recruitment-of-specialists-on-contract-2026-27-ciso-dos-csite-6818e0af": {
   "status": "nopdf"
  },
+ "nabard-recruitment-to-the-post-of-assistant-manager-ec4722ed": {
+  "status": "nopdf"
+ },
  "nainital-h-c-court-junior-asstt-scribe-online-application-link-181af3b0": {
   "status": "nopdf"
  },
@@ -5910,6 +5934,9 @@
  },
  "notificaton-for-engagement-of-full-time-sr-advisor-finance-in-mcl-on-contract-basis-for-wide-circulation-regd-8326b0cd": {
   "status": "ok"
+ },
+ "nsel-direct-recruitment-of-various-posts-95f224ed": {
+  "status": "nopdf"
  },
  "nsel-direct-recruitment-of-various-posts-registration-from-09-dec-2026-69c8ff3f": {
   "status": "nopdf"
@@ -6872,7 +6899,13 @@
  "rcf-recruitment-of-management-trainees-registration-f8a461ea": {
   "status": "nopdf"
  },
+ "rcf-recruitment-of-operator-chemical-trainee-8b5c0e61": {
+  "status": "nopdf"
+ },
  "rcf-recruitment-of-various-posts-03988d85": {
+  "status": "nopdf"
+ },
+ "rcf-recruitment-of-various-posts-8efef6c5": {
   "status": "nopdf"
  },
  "rcf-recruitment-of-various-posts-registration-from-05-dec-2026-1f6eb979": {
@@ -7124,6 +7157,9 @@
   "status": "fail",
   "tries": 3
  },
+ "recruitment-of-generalist-officers-in-scale-ii-registration-from-16-dec-26-7cdef4d6": {
+  "status": "nopdf"
+ },
  "recruitment-of-generalist-specialist-officers-9202975e": {
   "status": "nopdf"
  },
@@ -7143,6 +7179,9 @@
   "status": "nopdf"
  },
  "recruitment-of-human-resource-bob-701fd7fc": {
+  "status": "nopdf"
+ },
+ "recruitment-of-junior-associate-no-scale-and-assistant-manager-scale-i-registration-from-21-dec-26-a19cabb9": {
   "status": "nopdf"
  },
  "recruitment-of-junior-associates-customer-support-sales-d9d2c478": {
@@ -7239,6 +7278,9 @@
   "status": "nopdf"
  },
  "recruitment-of-officers-in-various-streams-upto-scale-iv-boi-8a1bdd43": {
+  "status": "nopdf"
+ },
+ "recruitment-of-operator-chemical-trainee-registration-from-23-dec-26-8e4d385a": {
   "status": "nopdf"
  },
  "recruitment-of-professor-in-esic-pgimsrs-esic-medical-colleges-c7c38778": {
@@ -7361,6 +7403,9 @@
  "recruitment-of-various-posts-in-ibps-ab7b994a": {
   "status": "nopdf"
  },
+ "recruitment-of-various-posts-registration-from-19-dec-26-0f2b38d4": {
+  "status": "nopdf"
+ },
  "recruitment-online-application-81a8ec93": {
   "status": "nopdf"
  },
@@ -7398,6 +7443,9 @@
   "status": "nopdf"
  },
  "recruitment-to-technician-b-and-drivers-advt-no-ursc-04-2026-81bd0ef9": {
+  "status": "nopdf"
+ },
+ "recruitment-to-the-post-of-assistant-manager-registration-from-23-dec-26-bc3fb94f": {
   "status": "nopdf"
  },
  "recruitment-to-the-post-of-scientist-engineer-sc-electronics-mechanical-and-computer-science-ee64ff30": {
@@ -7894,6 +7942,30 @@
   "status": "fail",
   "tries": 2
  },
+ "short-service-commission-ncc-special-entry-women-125-2c6788ff": {
+  "status": "fail",
+  "tries": 1
+ },
+ "short-service-commission-ncc-spl-entry-men-125-d2c49e68": {
+  "status": "fail",
+  "tries": 1
+ },
+ "short-service-commission-rvc-men-95-5c8944f1": {
+  "status": "fail",
+  "tries": 1
+ },
+ "short-service-commission-rvc-women-95-14321abe": {
+  "status": "fail",
+  "tries": 1
+ },
+ "short-service-commission-technical-men-68-f6788607": {
+  "status": "fail",
+  "tries": 1
+ },
+ "short-service-commission-technical-women-68-3674ecdf": {
+  "status": "fail",
+  "tries": 1
+ },
  "sidbi-recruitment-of-officers-6dd1816b": {
   "status": "nopdf"
  },
@@ -7991,6 +8063,10 @@
  },
  "ssc-for-various-entries-jan-27-batch-223c8589": {
   "status": "nopdf"
+ },
+ "ssc-in-mns-2017-b54b40d2": {
+  "status": "fail",
+  "tries": 1
  },
  "ssc-it-jan-27-course-b9c2cc71": {
   "status": "nopdf"
@@ -8378,6 +8454,16 @@
  "technical-assistants-nurses-lab-technicians-technicians-draughtsman-hindi-typist-and-firemen-c1e690c9": {
   "status": "nopdf"
  },
+ "technical-graduate-course-145-aeff5a67": {
+  "status": "fail",
+  "tries": 1
+ },
+ "technical-work-in-jia-website-43f9ad89": {
+  "status": "nopdf"
+ },
+ "technical-work-jia-website-not-functioning-19-23-dec-2026-e1a4bc78": {
+  "status": "nopdf"
+ },
  "technician-grade-i-signal-2ea959f5": {
   "status": "nopdf"
  },
@@ -8398,6 +8484,14 @@
  },
  "tentative-vacancy-of-combined-graduate-level-examination-2026-as-on-24-09-2026-410cb82c": {
   "status": "ok"
+ },
+ "territorial-army-17-ba20fbae": {
+  "status": "fail",
+  "tries": 1
+ },
+ "tes-10-2-57-ad675d4a": {
+  "status": "fail",
+  "tries": 1
  },
  "test-diagnostic-job-rrb-bhubaneswar-7213c66b": {
   "status": "nopdf"
@@ -8478,6 +8572,10 @@
  },
  "uiicl-recruitment-of-administrative-officer-scale-i-registration-6d865aee": {
   "status": "nopdf"
+ },
+ "university-entry-scheme-27-680e8244": {
+  "status": "fail",
+  "tries": 1
  },
  "up-jail-training-school-service-mains-qualified-candidates-list-advt-no-a-6-e-1-2025-0a0795b9": {
   "status": "notext"
@@ -8584,6 +8682,9 @@
  },
  "vacant-uniformed-soldier-positions-online-application-5d651c75": {
   "status": "nopdf"
+ },
+ "various-posts-agriculture-department-advt-nos-17-21-2026-76813cb7": {
+  "status": "notext"
  },
  "various-posts-in-is-division-on-deputation-basis-29a4a4dd": {
   "status": "nopdf"
@@ -8865,7 +8966,7 @@
  },
  "walk-in-interview-notification-senior-resident-and-part-time-specialist-on-contract-at-esis-hospital-mulund-3124e663": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "walk-in-interview-on-13-11-2026-for-full-time-contractual-specialists-and-senior-resident-on-contractual-basis-at-esic-model-hospital-gurugram-haryana-d3338624": {
   "status": "enriched"
