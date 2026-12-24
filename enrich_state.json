@@ -2670,11 +2670,15 @@
  },
  "bsc-nursing-2026-940bbe9e": {
   "status": "fail",
-  "tries": 2
+  "tries": 3
+ },
+ "bsc-nursing-course-2026-second-allotment-list-69d238aa": {
+  "status": "fail",
+  "tries": 1
  },
  "bsc-nursing-course-2026-second-allotment-list-ba89f1cc": {
   "status": "fail",
-  "tries": 2
+  "tries": 3
  },
  "calculator-instructions-for-competitive-examination-senior-assistant-accounts-puda-advt-no-202270-84180f00": {
   "status": "nopdf"
@@ -4441,7 +4445,7 @@
  },
  "final-key-main-45-2025-26-paper-2-english-deputy-director-of-information-class-1-and-assistant-director-of-information-journalism-class-2-information-and-broadcasting-department-a024474b": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "final-key-prelim-13-2026-27-concentrated-subject-deputy-director-of-horticulture-class-1-2482c662": {
   "status": "fail",
@@ -4902,7 +4906,7 @@
  },
  "ineligible-list-45-2025-26-amendment-2-ed04476a": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "ineligible-list-45-2026-27-with-reason-assistant-port-officer-gujarat-maritime-board-01ba96d1": {
   "status": "fail",
@@ -5024,6 +5028,9 @@
   "status": "fail",
   "tries": 3
  },
+ "interview-program-district-sports-officer-assistant-director-sports-youth-lecturer-advt-no-90-2025-3db2c7c4": {
+  "status": "notext"
+ },
  "interview-results-for-ada-advt-no-128-eade83ff": {
   "status": "nopdf"
  },
@@ -5097,7 +5104,7 @@
  },
  "jag-125-2c749f63": {
   "status": "fail",
-  "tries": 2
+  "tries": 3
  },
  "jkb-recruitment-of-various-posts-4807865a": {
   "status": "nopdf"
@@ -7979,27 +7986,27 @@
  },
  "short-service-commission-ncc-special-entry-women-125-2c6788ff": {
   "status": "fail",
-  "tries": 2
+  "tries": 3
  },
  "short-service-commission-ncc-spl-entry-men-125-d2c49e68": {
   "status": "fail",
-  "tries": 2
+  "tries": 3
  },
  "short-service-commission-rvc-men-95-5c8944f1": {
   "status": "fail",
-  "tries": 2
+  "tries": 3
  },
  "short-service-commission-rvc-women-95-14321abe": {
   "status": "fail",
-  "tries": 2
+  "tries": 3
  },
  "short-service-commission-technical-men-68-f6788607": {
   "status": "fail",
-  "tries": 2
+  "tries": 3
  },
  "short-service-commission-technical-women-68-3674ecdf": {
   "status": "fail",
-  "tries": 2
+  "tries": 3
  },
  "sidbi-recruitment-of-officers-6dd1816b": {
   "status": "nopdf"
@@ -8101,7 +8108,7 @@
  },
  "ssc-in-mns-2017-b54b40d2": {
   "status": "fail",
-  "tries": 2
+  "tries": 3
  },
  "ssc-it-jan-27-course-b9c2cc71": {
   "status": "nopdf"
@@ -8491,7 +8498,7 @@
  },
  "technical-graduate-course-145-aeff5a67": {
   "status": "fail",
-  "tries": 2
+  "tries": 3
  },
  "technical-work-in-jia-website-43f9ad89": {
   "status": "nopdf"
@@ -8522,11 +8529,11 @@
  },
  "territorial-army-17-ba20fbae": {
   "status": "fail",
-  "tries": 2
+  "tries": 3
  },
  "tes-10-2-57-ad675d4a": {
   "status": "fail",
-  "tries": 2
+  "tries": 3
  },
  "test-diagnostic-job-rrb-bhubaneswar-7213c66b": {
   "status": "nopdf"
@@ -8604,7 +8611,7 @@
  },
  "udc-appointment-order-o-o-360-a-of-2026-131da6b7": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "uiicl-recruitment-of-administrative-officer-scale-i-6889ced3": {
   "status": "nopdf"
@@ -8614,7 +8621,7 @@
  },
  "university-entry-scheme-27-680e8244": {
   "status": "fail",
-  "tries": 2
+  "tries": 3
  },
  "up-jail-training-school-service-mains-qualified-candidates-list-advt-no-a-6-e-1-2025-0a0795b9": {
   "status": "notext"
@@ -9118,6 +9125,12 @@
   "status": "nopdf"
  },
  "young-professionals-law-contract-basis-0c84fb96": {
+  "status": "nopdf"
+ },
+ "young-professionals-recruitment-advt-no-bsp-21-26-27-b43e49db": {
+  "status": "ok"
+ },
+ "young-professionals-recruitment-advt-no-cmo-yp-2026-01-abe94aff": {
   "status": "nopdf"
  },
  "young-professionals-recruitment-at-bokaro-steel-plant-advt-no-bsl-r-yp-2026-01-2924c70b": {
