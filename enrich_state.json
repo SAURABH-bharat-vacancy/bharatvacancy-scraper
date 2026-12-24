@@ -2121,6 +2121,9 @@
  "assistant-law-officers-through-clat-2026-8fc27fc6": {
   "status": "nopdf"
  },
+ "assistant-lecturer-and-instructor-2026-odisha-language-literature-and-culture-department-f3dac7a9": {
+  "status": "nopdf"
+ },
  "assistant-manager-e3-company-secretary-14e9c9c4": {
   "status": "nopdf"
  },
@@ -2184,6 +2187,9 @@
  },
  "assistant-professor-govt-degree-college-mains-qualified-candidates-list-advt-no-a-7-e-1-2025-aa515c79": {
   "status": "notext"
+ },
+ "assistant-professor-govt-degree-college-selection-2021-interview-memo-programme-checklist-and-formats-9b21782c": {
+  "status": "nopdf"
  },
  "assistant-professor-medical-education-2024-e2c0d16b": {
   "status": "nopdf"
@@ -2570,6 +2576,9 @@
  "avr-ssr-avr-mr-and-ssr-medical-inet-26-applications-live-from-14-mar-26-c1a66ff5": {
   "status": "nopdf"
  },
+ "avr-ssr-avr-mr-and-ssr-medical-inet-26-online-application-live-84622fe5": {
+  "status": "nopdf"
+ },
  "avr-ssr-avr-mr-ssr-med-inet-26-application-live-from-14-mar-2026-2174a7d8": {
   "status": "nopdf"
  },
@@ -2674,7 +2683,7 @@
  },
  "bsc-nursing-course-2026-second-allotment-list-69d238aa": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "bsc-nursing-course-2026-second-allotment-list-ba89f1cc": {
   "status": "fail",
@@ -3223,6 +3232,9 @@
   "status": "fail",
   "tries": 3
  },
+ "combined-graduate-level-recruitment-examination-for-group-b-specialist-posts-services-cglre-specialist-2026-903e3b02": {
+  "status": "nopdf"
+ },
  "combined-higher-secondary-10-2-level-examination-2025-declaration-of-first-round-of-tentative-allocation-frta-d53da5f5": {
   "status": "ok"
  },
@@ -3321,6 +3333,9 @@
   "status": "nopdf"
  },
  "combined-technical-services-examination-non-interview-posts-notification-no-04-2026-12674e4d": {
+  "status": "nopdf"
+ },
+ "combined-technical-services-recruitment-examination-ctsre-2026-9e0f6b54": {
   "status": "nopdf"
  },
  "common-detailed-interview-programme-advertisement-no-125-2025-26-and-no-122-2025-26-deputy-executive-engineer-electrical-assistant-engineer-electrical-780e6485": {
@@ -4105,8 +4120,15 @@
  "engagement-of-retired-central-government-officer-as-consultant-in-staff-selection-commission-hq-58784dbd": {
   "status": "notext"
  },
+ "engagement-of-retired-engineers-on-contractual-basis-4c191ec4": {
+  "status": "enriched"
+ },
  "engagement-of-retired-engineers-on-contractual-basis-assistant-engineer-electrical-junior-engineer-electrical-junior-engineer-civil-in-telangana-region-abadae6f": {
   "status": "enriched"
+ },
+ "engagement-of-retired-engineers-on-contractual-basis-in-wb-sikkim-region-215105d2": {
+  "status": "fail",
+  "tries": 1
  },
  "engagement-of-retired-government-officers-as-consultant-international-cooperation-on-contract-basis-in-epfo-399aac6a": {
   "status": "nopdf"
@@ -4445,7 +4467,7 @@
  },
  "final-key-main-45-2025-26-paper-2-english-deputy-director-of-information-class-1-and-assistant-director-of-information-journalism-class-2-information-and-broadcasting-department-a024474b": {
   "status": "fail",
-  "tries": 2
+  "tries": 3
  },
  "final-key-prelim-13-2026-27-concentrated-subject-deputy-director-of-horticulture-class-1-2482c662": {
   "status": "fail",
@@ -4906,7 +4928,7 @@
  },
  "ineligible-list-45-2025-26-amendment-2-ed04476a": {
   "status": "fail",
-  "tries": 2
+  "tries": 3
  },
  "ineligible-list-45-2026-27-with-reason-assistant-port-officer-gujarat-maritime-board-01ba96d1": {
   "status": "fail",
@@ -6056,6 +6078,15 @@
  "online-application-accountant-assistant-accountant-others-a92d26de": {
   "status": "nopdf"
  },
+ "online-application-armed-sepoy-various-departments-91b65645": {
+  "status": "enriched"
+ },
+ "online-application-armed-sub-inspector-various-departments-6f079540": {
+  "status": "enriched"
+ },
+ "online-application-draughtsman-surveyor-mapper-and-others-advt-no-86-596b3526": {
+  "status": "enriched"
+ },
  "online-application-engineer-surveyor-cartographer-advt-no-86-e0b03d3c": {
   "status": "enriched"
  },
@@ -6192,6 +6223,9 @@
   "status": "nopdf"
  },
  "online-application-junior-assistant-computer-assistant-record-writer-012ac1d0": {
+  "status": "enriched"
+ },
+ "online-application-junior-asst-computer-asst-office-asst-grade-3-05bad113": {
   "status": "enriched"
  },
  "online-application-personal-assistant-typist-other-posts-027ce4b7": {
@@ -6494,6 +6528,9 @@
  "physical-fitness-examination-dates-for-direct-recruitment-of-arks-civilians-police-and-equivalent-posts-2025-e4ec5f8e": {
   "status": "ok"
  },
+ "physical-measurement-pet-for-combined-recruitment-examination-advt-no-980-ossc-ed8440ac": {
+  "status": "nopdf"
+ },
  "physical-measurement-test-for-male-constable-gd-male-constable-government-railway-police-advt-no-01-2026-a025235c": {
   "status": "nopdf"
  },
@@ -6780,6 +6817,9 @@
  },
  "provisional-qualifiers-for-mains-advt-no-a-10-e-1-2025-cf7e3ea5": {
   "status": "notext"
+ },
+ "provisional-recommended-list-for-group-b-c-posts-cglre-2025-b3a574e2": {
+  "status": "nopdf"
  },
  "provisionally-selected-candidates-for-gnm-programme-bokaro-general-hospital-8cde6da0": {
   "status": "ok"
@@ -7185,6 +7225,10 @@
   "status": "fail",
   "tries": 3
  },
+ "recruitment-of-experienced-professionals-in-internal-audit-advt-19-26-b07268e1": {
+  "status": "fail",
+  "tries": 1
+ },
  "recruitment-of-experienced-professionals-on-fixed-term-basis-advt-15-26-fa46fd9d": {
   "status": "fail",
   "tries": 1
@@ -7198,6 +7242,13 @@
  "recruitment-of-experienced-professionals-senior-level-advt-16-26-09e6c514": {
   "status": "fail",
   "tries": 3
+ },
+ "recruitment-of-faculty-and-senior-residents-on-contractual-basis-ecf4818d": {
+  "status": "fail",
+  "tries": 1
+ },
+ "recruitment-of-generalist-officers-in-scale-ii-ebc00b4e": {
+  "status": "nopdf"
  },
  "recruitment-of-generalist-officers-in-scale-ii-registration-from-16-dec-26-7cdef4d6": {
   "status": "nopdf"
@@ -7221,6 +7272,9 @@
   "status": "nopdf"
  },
  "recruitment-of-human-resource-bob-701fd7fc": {
+  "status": "nopdf"
+ },
+ "recruitment-of-junior-associate-no-scale-and-assistant-manager-scale-i-c2105cd2": {
   "status": "nopdf"
  },
  "recruitment-of-junior-associate-no-scale-and-assistant-manager-scale-i-registration-from-21-dec-26-a19cabb9": {
@@ -7322,8 +7376,15 @@
  "recruitment-of-officers-in-various-streams-upto-scale-iv-boi-8a1bdd43": {
   "status": "nopdf"
  },
+ "recruitment-of-operator-chemical-trainee-651c4d0e": {
+  "status": "nopdf"
+ },
  "recruitment-of-operator-chemical-trainee-registration-from-23-dec-26-8e4d385a": {
   "status": "nopdf"
+ },
+ "recruitment-of-paramedical-staff-2027-95867d78": {
+  "status": "fail",
+  "tries": 1
  },
  "recruitment-of-professor-in-esic-pgimsrs-esic-medical-colleges-c7c38778": {
   "status": "fail",
@@ -7396,6 +7457,10 @@
  },
  "recruitment-of-specialists-on-contract-2026-27-ciso-dos-csit-c2212ccb": {
   "status": "nopdf"
+ },
+ "recruitment-of-sub-inspector-ldce-exam-2026-in-capfs-8962d77a": {
+  "status": "fail",
+  "tries": 1
  },
  "recruitment-of-teaching-faculty-on-contract-basis-at-esic-medical-college-hospital-bihta-patna-c67c87da": {
   "status": "enriched"
@@ -7484,7 +7549,13 @@
  "recruitment-to-four-hundred-eighteen-vacancies-for-the-post-of-enforcement-officer-accounts-officer-in-employees-provident-fund-organisation-ministry-of-labour-employment-14497a5b": {
   "status": "nopdf"
  },
+ "recruitment-to-posts-of-asi-steno-and-head-constable-ministerial-on-compassionate-grounds-ea357e62": {
+  "status": "enriched"
+ },
  "recruitment-to-technician-b-and-drivers-advt-no-ursc-04-2026-81bd0ef9": {
+  "status": "nopdf"
+ },
+ "recruitment-to-the-post-of-assistant-manager-56d153a1": {
   "status": "nopdf"
  },
  "recruitment-to-the-post-of-assistant-manager-registration-from-23-dec-26-bc3fb94f": {
@@ -7684,6 +7755,9 @@
   "status": "nopdf"
  },
  "sailor-agniveer-recruitment-helpline-number-changed-24ba95c3": {
+  "status": "nopdf"
+ },
+ "sanvad-assistant-teacher-l-t-related-c7594b41": {
   "status": "nopdf"
  },
  "sanvad-post-name-l-t-teacher-related-e44611b8": {
@@ -8293,6 +8367,9 @@
  "ssc-various-entries-jan-27-course-recruitment-notice-38f98e82": {
   "status": "nopdf"
  },
+ "ssc-various-entries-jan-28-course-online-application-window-6612e28f": {
+  "status": "enriched"
+ },
  "ssc-various-entries-jun-27-course-application-extended-to-03-aug-2026-10d41cba": {
   "status": "nopdf"
  },
@@ -8611,7 +8688,7 @@
  },
  "udc-appointment-order-o-o-360-a-of-2026-131da6b7": {
   "status": "fail",
-  "tries": 2
+  "tries": 3
  },
  "uiicl-recruitment-of-administrative-officer-scale-i-6889ced3": {
   "status": "nopdf"
@@ -8697,6 +8774,9 @@
   "status": "nopdf"
  },
  "uttarakhand-judicial-service-civil-judge-junior-division-exam-2023-notification-interview-memo-interview-programme-checklist-format-02-03-and-04-and-self-declaration-regarding-difference-in-name-bd6e8113": {
+  "status": "nopdf"
+ },
+ "uttarakhand-special-subordinate-education-lecturer-group-c-services-exam-2025-application-form-hindi-9fcf5507": {
   "status": "nopdf"
  },
  "uttarakhand-sssc-communication-regarding-assistant-teacher-l-t-73ec1ee3": {
@@ -8867,6 +8947,10 @@
  },
  "walk-in-interview-for-consultants-gdmo-specialists-at-dsp-asp-2026-4b9c7a5d": {
   "status": "enriched"
+ },
+ "walk-in-interview-for-contractual-appointment-of-19-specialist-medical-officers-84c40c8a": {
+  "status": "fail",
+  "tries": 1
  },
  "walk-in-interview-for-contractual-part-time-specialist-senior-resident-and-medical-officer-at-esic-society-hospital-mulund-18c3b6fe": {
   "status": "fail",
@@ -9059,6 +9143,12 @@
  },
  "whats-new-filling-up-of-the-post-of-lecturer-ii-non-engineering-office-management-and-computer-application-in-skill-deptt-deficiency-of-documents-thereof-8e4be5e7": {
   "status": "nopdf"
+ },
+ "window-advertisement-english-for-engineer-trainees-2027-d5f431c8": {
+  "status": "notext"
+ },
+ "window-advertisement-hindi-for-engineer-trainees-2027-95657e59": {
+  "status": "notext"
  },
  "window-notification-for-crp-csa-xvi-fa9a3f9c": {
   "status": "ok"
