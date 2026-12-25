@@ -2683,7 +2683,7 @@
  },
  "bsc-nursing-course-2026-second-allotment-list-69d238aa": {
   "status": "fail",
-  "tries": 2
+  "tries": 3
  },
  "bsc-nursing-course-2026-second-allotment-list-ba89f1cc": {
   "status": "fail",
@@ -2726,6 +2726,9 @@
   "status": "nopdf"
  },
  "canara-bank-engagement-of-graduate-apprentices-e4828764": {
+  "status": "nopdf"
+ },
+ "canara-bank-engagement-to-the-posts-of-internal-ombudsman-and-chief-digital-officer-on-contract-basis-97c87bd1": {
   "status": "nopdf"
  },
  "cancellation-notice-for-the-post-of-ayurvedic-pharmacist-post-code-mp10826-under-selection-posts-examination-phase-xiv-2026-95d47d2b": {
@@ -4128,7 +4131,7 @@
  },
  "engagement-of-retired-engineers-on-contractual-basis-in-wb-sikkim-region-215105d2": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "engagement-of-retired-government-officers-as-consultant-international-cooperation-on-contract-basis-in-epfo-399aac6a": {
   "status": "nopdf"
@@ -5655,6 +5658,9 @@
  "nabard-recruitment-of-specialists-on-contract-2026-27-ciso-dos-csite-6818e0af": {
   "status": "nopdf"
  },
+ "nabard-recruitment-to-the-post-of-assistant-manager-5266f2f7": {
+  "status": "nopdf"
+ },
  "nabard-recruitment-to-the-post-of-assistant-manager-ec4722ed": {
   "status": "nopdf"
  },
@@ -6972,6 +6978,9 @@
  "rbi-recruitment-for-the-post-of-officers-registration-from-04-dec-2026-838c95ca": {
   "status": "nopdf"
  },
+ "rcf-recruitment-for-the-post-of-officer-finance-e1-grade-0cca40cb": {
+  "status": "nopdf"
+ },
  "rcf-recruitment-of-assistant-officer-secretarial-e0-grade-c65114ca": {
   "status": "nopdf"
  },
@@ -6979,6 +6988,9 @@
   "status": "nopdf"
  },
  "rcf-recruitment-of-management-trainees-registration-f8a461ea": {
+  "status": "nopdf"
+ },
+ "rcf-recruitment-of-operator-chemical-trainee-0b13d6f8": {
   "status": "nopdf"
  },
  "rcf-recruitment-of-operator-chemical-trainee-8b5c0e61": {
@@ -7227,7 +7239,7 @@
  },
  "recruitment-of-experienced-professionals-in-internal-audit-advt-19-26-b07268e1": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "recruitment-of-experienced-professionals-on-fixed-term-basis-advt-15-26-fa46fd9d": {
   "status": "fail",
@@ -7245,7 +7257,7 @@
  },
  "recruitment-of-faculty-and-senior-residents-on-contractual-basis-ecf4818d": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "recruitment-of-generalist-officers-in-scale-ii-ebc00b4e": {
   "status": "nopdf"
@@ -7384,7 +7396,7 @@
  },
  "recruitment-of-paramedical-staff-2027-95867d78": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "recruitment-of-professor-in-esic-pgimsrs-esic-medical-colleges-c7c38778": {
   "status": "fail",
@@ -7460,7 +7472,7 @@
  },
  "recruitment-of-sub-inspector-ldce-exam-2026-in-capfs-8962d77a": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "recruitment-of-teaching-faculty-on-contract-basis-at-esic-medical-college-hospital-bihta-patna-c67c87da": {
   "status": "enriched"
@@ -8950,7 +8962,7 @@
  },
  "walk-in-interview-for-contractual-appointment-of-19-specialist-medical-officers-84c40c8a": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "walk-in-interview-for-contractual-part-time-specialist-senior-resident-and-medical-officer-at-esic-society-hospital-mulund-18c3b6fe": {
   "status": "fail",
