@@ -2191,6 +2191,9 @@
  "assistant-professor-govt-degree-college-selection-2021-interview-memo-programme-checklist-and-formats-9b21782c": {
   "status": "nopdf"
  },
+ "assistant-professor-govt-degree-college-selection-2021-notification-interview-memo-interview-programme-checklist-format-02-03-and-04-9d2a4e95": {
+  "status": "nopdf"
+ },
  "assistant-professor-medical-education-2024-e2c0d16b": {
   "status": "nopdf"
  },
@@ -4130,8 +4133,7 @@
   "status": "enriched"
  },
  "engagement-of-retired-engineers-on-contractual-basis-in-wb-sikkim-region-215105d2": {
-  "status": "fail",
-  "tries": 2
+  "status": "enriched"
  },
  "engagement-of-retired-government-officers-as-consultant-international-cooperation-on-contract-basis-in-epfo-399aac6a": {
   "status": "nopdf"
@@ -5052,6 +5054,10 @@
  "interview-notification-assistant-professor-english-exam-2024-db90374f": {
   "status": "fail",
   "tries": 3
+ },
+ "interview-personality-test-for-combined-competitive-examination-2025-cd9d4b50": {
+  "status": "fail",
+  "tries": 1
  },
  "interview-program-district-sports-officer-assistant-director-sports-youth-lecturer-advt-no-90-2025-3db2c7c4": {
   "status": "notext"
@@ -7239,7 +7245,11 @@
  },
  "recruitment-of-experienced-professionals-in-internal-audit-advt-19-26-b07268e1": {
   "status": "fail",
-  "tries": 2
+  "tries": 3
+ },
+ "recruitment-of-experienced-professionals-in-internal-audit-on-fixed-term-basis-635d8a9b": {
+  "status": "fail",
+  "tries": 1
  },
  "recruitment-of-experienced-professionals-on-fixed-term-basis-advt-15-26-fa46fd9d": {
   "status": "fail",
@@ -7256,8 +7266,7 @@
   "tries": 3
  },
  "recruitment-of-faculty-and-senior-residents-on-contractual-basis-ecf4818d": {
-  "status": "fail",
-  "tries": 2
+  "status": "enriched"
  },
  "recruitment-of-generalist-officers-in-scale-ii-ebc00b4e": {
   "status": "nopdf"
@@ -7395,8 +7404,7 @@
   "status": "nopdf"
  },
  "recruitment-of-paramedical-staff-2027-95867d78": {
-  "status": "fail",
-  "tries": 2
+  "status": "enriched"
  },
  "recruitment-of-professor-in-esic-pgimsrs-esic-medical-colleges-c7c38778": {
   "status": "fail",
@@ -7472,7 +7480,7 @@
  },
  "recruitment-of-sub-inspector-ldce-exam-2026-in-capfs-8962d77a": {
   "status": "fail",
-  "tries": 2
+  "tries": 3
  },
  "recruitment-of-teaching-faculty-on-contract-basis-at-esic-medical-college-hospital-bihta-patna-c67c87da": {
   "status": "enriched"
@@ -8961,8 +8969,7 @@
   "status": "enriched"
  },
  "walk-in-interview-for-contractual-appointment-of-19-specialist-medical-officers-84c40c8a": {
-  "status": "fail",
-  "tries": 2
+  "status": "enriched"
  },
  "walk-in-interview-for-contractual-part-time-specialist-senior-resident-and-medical-officer-at-esic-society-hospital-mulund-18c3b6fe": {
   "status": "fail",
