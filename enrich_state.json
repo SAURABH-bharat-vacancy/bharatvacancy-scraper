@@ -2668,6 +2668,9 @@
  "bom-recruitment-of-generalist-officers-in-scale-ii-8b31026a": {
   "status": "nopdf"
  },
+ "bom-recruitment-of-generalist-officers-in-scale-ii-f4d68cdb": {
+  "status": "nopdf"
+ },
  "bpcl-recruitment-to-non-management-posts-f3f45529": {
   "status": "nopdf"
  },
@@ -2729,6 +2732,9 @@
   "status": "nopdf"
  },
  "canara-bank-engagement-of-graduate-apprentices-e4828764": {
+  "status": "nopdf"
+ },
+ "canara-bank-engagement-to-the-posts-of-internal-ombudsman-and-chief-digital-officer-on-contract-basis-697652d6": {
   "status": "nopdf"
  },
  "canara-bank-engagement-to-the-posts-of-internal-ombudsman-and-chief-digital-officer-on-contract-basis-97c87bd1": {
@@ -3429,6 +3435,9 @@
  "correspondence-form-format-link-912f78df": {
   "status": "nopdf"
  },
+ "crnssbl-recruitment-of-junior-officers-clerical-grade-0cd8a34a": {
+  "status": "nopdf"
+ },
  "crnssbl-recruitment-of-junior-officers-clerical-grade-c822a684": {
   "status": "nopdf"
  },
@@ -3827,6 +3836,9 @@
   "status": "nopdf"
  },
  "dpa-recruitment-of-aee-and-atm-21b770ac": {
+  "status": "nopdf"
+ },
+ "dpa-recruitment-of-aee-and-atm-c4d49273": {
   "status": "nopdf"
  },
  "dpa-recruitment-of-aee-and-atm-registration-from-05-dec-2026-7d7a3191": {
@@ -5057,7 +5069,7 @@
  },
  "interview-personality-test-for-combined-competitive-examination-2025-cd9d4b50": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "interview-program-district-sports-officer-assistant-director-sports-youth-lecturer-advt-no-90-2025-3db2c7c4": {
   "status": "notext"
@@ -5125,6 +5137,9 @@
   "status": "nopdf"
  },
  "ippb-recruitment-of-cyber-security-experts-registration-from-05-dec-2026-d3e247bf": {
+  "status": "nopdf"
+ },
+ "ippbl-recruitment-of-junior-associate-no-scale-and-assistant-manager-scale-i-2ba1e91c": {
   "status": "nopdf"
  },
  "ippbl-recruitment-of-junior-associate-no-scale-and-assistant-manager-scale-i-587bf6ca": {
@@ -5998,6 +6013,9 @@
  },
  "notificaton-for-engagement-of-full-time-sr-advisor-finance-in-mcl-on-contract-basis-for-wide-circulation-regd-8326b0cd": {
   "status": "ok"
+ },
+ "nsel-direct-recruitment-of-various-posts-1e18d8c8": {
+  "status": "nopdf"
  },
  "nsel-direct-recruitment-of-various-posts-95f224ed": {
   "status": "nopdf"
@@ -6987,6 +7005,9 @@
  "rcf-recruitment-for-the-post-of-officer-finance-e1-grade-0cca40cb": {
   "status": "nopdf"
  },
+ "rcf-recruitment-for-the-post-of-officer-finance-e1-grade-30942c2f": {
+  "status": "nopdf"
+ },
  "rcf-recruitment-of-assistant-officer-secretarial-e0-grade-c65114ca": {
   "status": "nopdf"
  },
@@ -7006,6 +7027,9 @@
   "status": "nopdf"
  },
  "rcf-recruitment-of-various-posts-8efef6c5": {
+  "status": "nopdf"
+ },
+ "rcf-recruitment-of-various-posts-e53eced7": {
   "status": "nopdf"
  },
  "rcf-recruitment-of-various-posts-registration-from-05-dec-2026-1f6eb979": {
@@ -7249,7 +7273,7 @@
  },
  "recruitment-of-experienced-professionals-in-internal-audit-on-fixed-term-basis-635d8a9b": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "recruitment-of-experienced-professionals-on-fixed-term-basis-advt-15-26-fa46fd9d": {
   "status": "fail",
@@ -7787,6 +7811,9 @@
   "status": "nopdf"
  },
  "sbi-recruitment-of-junior-associates-customer-support-sales-d60ae01b": {
+  "status": "nopdf"
+ },
+ "sbi-recruitment-of-sco-rajbhasha-adhikari-jmgs-i-be354cbc": {
   "status": "nopdf"
  },
  "sbi-recruitment-of-sco-rajbhasha-adhikari-jmgs-i-e3b3d1b8": {
