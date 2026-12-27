@@ -1607,6 +1607,9 @@
  "advt-no-a-5-e-1-2025-assistant-teacher-trained-graduate-exam-2025-sanskrit-selected-list-5abc2e62": {
   "status": "notext"
  },
+ "age-relaxation-for-sepoy-pharma-and-havildar-sac-recruiting-year-2023-24-3dab62b6": {
+  "status": "enriched"
+ },
  "agniveer-02-2022-batch-password-reset-required-99d6e56b": {
   "status": "nopdf"
  },
@@ -4897,7 +4900,7 @@
  },
  "ineligibility-list-interview-146-2024-25-for-assistant-regional-transport-officer-assistant-director-of-transport-class-2-ports-and-transport-department-d4df8e7a": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "ineligibility-list-interview-20-2026-27-deputy-executive-engineer-civil-class-2-gmb-e3bf3363": {
   "status": "fail",
@@ -5157,8 +5160,7 @@
   "tries": 3
  },
  "jag-entry-scheme-125-735ae3f0": {
-  "status": "fail",
-  "tries": 2
+  "status": "enriched"
  },
  "jkb-recruitment-of-various-posts-4807865a": {
   "status": "nopdf"
