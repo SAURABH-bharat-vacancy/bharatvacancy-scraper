@@ -2191,6 +2191,9 @@
  "assistant-professor-govt-degree-college-mains-qualified-candidates-list-advt-no-a-7-e-1-2025-aa515c79": {
   "status": "notext"
  },
+ "assistant-professor-govt-degree-college-selection-2021-interview-9bd30ae6": {
+  "status": "nopdf"
+ },
  "assistant-professor-govt-degree-college-selection-2021-interview-memo-programme-checklist-and-formats-9b21782c": {
   "status": "nopdf"
  },
@@ -2689,6 +2692,10 @@
  "bsc-nursing-2026-940bbe9e": {
   "status": "fail",
   "tries": 3
+ },
+ "bsc-nursing-2026-admission-to-afms-colleges-64ed32d5": {
+  "status": "fail",
+  "tries": 1
  },
  "bsc-nursing-course-2026-second-allotment-list-69d238aa": {
   "status": "fail",
@@ -3929,6 +3936,10 @@
  "eligibility-list-interview-53-2024-25-stenographer-grade-i-gujarati-class-2-gwrdc-23a5fbb1": {
   "status": "enriched"
  },
+ "eligibility-list-interview-8-2026-27-principal-gujarat-nursing-service-class-1-6d111f31": {
+  "status": "fail",
+  "tries": 1
+ },
  "eligibility-list-main-28-2025-26-private-secretary-english-stenographer-grade-i-class-2-special-recruitment-pwd-second-attempt-bc427362": {
   "status": "fail",
   "tries": 3
@@ -4200,6 +4211,9 @@
  },
  "engagement-of-young-professionals-at-rsp-mti-ranchi-advt-no-rsp-r-yp-2026-01-a47b25bd": {
   "status": "enriched"
+ },
+ "engagement-of-young-professionals-bhilai-steel-plant-chandrapur-cfp-advt-no-bsp-21-26-27-42ff9b13": {
+  "status": "nopdf"
  },
  "engagement-of-young-professionals-cmlo-advt-no-cmlo-yp-2026-04-613a77a1": {
   "status": "enriched"
