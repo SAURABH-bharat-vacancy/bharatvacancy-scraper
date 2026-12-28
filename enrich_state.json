@@ -1860,6 +1860,9 @@
  "answer-booklets-for-combined-civil-services-examination-ii-group-ii-and-iia-services-notification-no-08-2024-dated-20-06-2024-5575d2b9": {
   "status": "nopdf"
  },
+ "answer-booklets-for-combined-civil-services-examination-ii-group-ii-iia-posted-0ede7e4f": {
+  "status": "nopdf"
+ },
  "answer-booklets-for-main-written-examination-combined-civil-services-examination-ii-group-ii-and-iia-services-notification-no-08-2024-d3f20018": {
   "status": "nopdf"
  },
@@ -2139,6 +2142,10 @@
  "assistant-mining-engineer-2024-923d349d": {
   "status": "nopdf"
  },
+ "assistant-officer-corporate-communication-advt-20-26-b1779bb9": {
+  "status": "fail",
+  "tries": 1
+ },
  "assistant-officer-environment-management-cbt-syllabus-advt-no-06a-26-c0349f13": {
   "status": "fail",
   "tries": 3
@@ -2288,6 +2295,10 @@
  "associate-position-for-retired-executives-at-la-rr-function-ntpc-dadri-539b8d2c": {
   "status": "fail",
   "tries": 3
+ },
+ "associate-position-for-retired-executives-csr-rr-ntpc-barh-7f1d546a": {
+  "status": "fail",
+  "tries": 1
  },
  "associate-position-for-retired-executives-from-psus-govt-organizations-advt-18-26-ac65a518": {
   "status": "fail",
@@ -2695,7 +2706,7 @@
  },
  "bsc-nursing-2026-admission-to-afms-colleges-64ed32d5": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "bsc-nursing-course-2026-second-allotment-list-69d238aa": {
   "status": "fail",
@@ -3938,7 +3949,7 @@
  },
  "eligibility-list-interview-8-2026-27-principal-gujarat-nursing-service-class-1-6d111f31": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "eligibility-list-main-28-2025-26-private-secretary-english-stenographer-grade-i-class-2-special-recruitment-pwd-second-attempt-bc427362": {
   "status": "fail",
@@ -5977,6 +5988,9 @@
  "notification-no-07-2025-for-ccse-iv-group-iv-services-forest-guard-posts-press-release-8f5ba79e": {
   "status": "nopdf"
  },
+ "notification-no-13-2025-for-field-assistant-ctse-iti-level-ii-5bdd7701": {
+  "status": "nopdf"
+ },
  "notification-no-b-683-dated-08-08-2025-regarding-engagement-of-full-time-advisor-secretarial-in-director-hr-secretariat-cil-04fe92e8": {
   "status": "ok"
  },
@@ -6513,6 +6527,9 @@
  "order-re-non-nomination-of-ms-usha-rani-auxiliary-nurse-midwife-ae186bd8": {
   "status": "nopdf"
  },
+ "order-regarding-representation-of-ms-anshu-kumari-o-a-no-4349-2026-5e1058f7": {
+  "status": "ok"
+ },
  "paramedical-category-a80b9a50": {
   "status": "nopdf"
  },
@@ -6845,6 +6862,9 @@
   "status": "notext"
  },
  "protection-officer-2025-0356636c": {
+  "status": "nopdf"
+ },
+ "provisional-admission-list-for-main-exam-of-combined-civil-services-examination-i-group-i-1559ae2e": {
   "status": "nopdf"
  },
  "provisional-allotment-for-crp-rrbs-xiv-officer-scale-i-ii-iii-cd56fa4e": {
@@ -7784,6 +7804,10 @@
  },
  "revised-notice-regional-inspector-technical-exam-2020-advt-a-2-e-1-2020-2b932ce3": {
   "status": "notext"
+ },
+ "rolling-advertisement-engagement-of-visiting-part-time-lecturers-on-hourly-basis-for-esic-college-of-nursing-indiranagar-bengaluru-academic-year-2026-27-f61b8794": {
+  "status": "fail",
+  "tries": 1
  },
  "rolling-advertisement-for-recruitment-of-teaching-faculty-tutors-and-senior-residents-on-contractual-basis-857d91b1": {
   "status": "fail",
@@ -9166,6 +9190,10 @@
  },
  "walk-in-interview-in-crpf-for-engagement-of-clinical-psychologist-on-contractual-basis-12d02e59": {
   "status": "nopdf"
+ },
+ "walk-in-interview-notification-appointment-of-part-time-specialist-on-a-contract-basis-at-esi-society-hospital-mulund-w-4454e2db": {
+  "status": "fail",
+  "tries": 1
  },
  "walk-in-interview-notification-senior-resident-and-part-time-specialist-on-contract-at-esis-hospital-mulund-3124e663": {
   "status": "fail",
