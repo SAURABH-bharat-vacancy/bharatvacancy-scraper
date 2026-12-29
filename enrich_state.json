@@ -1866,6 +1866,12 @@
  "answer-booklets-for-main-written-examination-combined-civil-services-examination-ii-group-ii-and-iia-services-notification-no-08-2024-d3f20018": {
   "status": "nopdf"
  },
+ "answer-booklets-for-main-written-examination-of-ccse-ii-group-ii-iia-notification-no-08-2024-c284c82d": {
+  "status": "nopdf"
+ },
+ "answer-papers-for-ctse-non-interview-posts-notification-no-04-2026-series-d8ce8404": {
+  "status": "nopdf"
+ },
  "appendix-a-qualified-fe3fc077": {
   "status": "enriched"
  },
@@ -1968,7 +1974,13 @@
  "apply-assistant-architect-planner-sports-officer-programmer-grade-2-2026-b0988579": {
   "status": "nopdf"
  },
+ "apply-for-advt-no-06-2026-3eed8a36": {
+  "status": "nopdf"
+ },
  "apply-for-advt-no-a-5-e-1-2026-assistant-architect-planner-sports-officer-programmer-57497bc1": {
+  "status": "nopdf"
+ },
+ "apply-for-cet-group-d-05-2026-bec75125": {
   "status": "nopdf"
  },
  "apply-online-food-safety-officer-advt-no-25-of-2026-f4e51dbe": {
@@ -2144,7 +2156,7 @@
  },
  "assistant-officer-corporate-communication-advt-20-26-b1779bb9": {
   "status": "fail",
-  "tries": 2
+  "tries": 3
  },
  "assistant-officer-environment-management-cbt-syllabus-advt-no-06a-26-c0349f13": {
   "status": "fail",
@@ -2298,7 +2310,7 @@
  },
  "associate-position-for-retired-executives-csr-rr-ntpc-barh-7f1d546a": {
   "status": "fail",
-  "tries": 2
+  "tries": 3
  },
  "associate-position-for-retired-executives-from-psus-govt-organizations-advt-18-26-ac65a518": {
   "status": "fail",
@@ -2799,6 +2811,9 @@
  "caution-notice-do-not-respond-to-fake-emails-calls-da833d92": {
   "status": "fail",
   "tries": 3
+ },
+ "cbt-response-portions-for-combined-technical-services-examination-diploma-iti-2026-386e5727": {
+  "status": "nopdf"
  },
  "ccse-iv-group-iv-services-notification-no-07-2025-dated-25-04-2025-press-release-3306e51b": {
   "status": "nopdf"
@@ -5099,6 +5114,10 @@
   "status": "fail",
   "tries": 3
  },
+ "interview-of-contractual-part-time-specialist-pts-specialist-medical-officer-smo-medical-officer-mo-6fcef645": {
+  "status": "fail",
+  "tries": 1
+ },
  "interview-personality-test-for-combined-competitive-examination-2025-cd9d4b50": {
   "status": "fail",
   "tries": 3
@@ -5861,6 +5880,9 @@
  "notification-detailed-centralised-employment-notification-000f0e35": {
   "status": "nopdf"
  },
+ "notification-for-ccse-iv-group-iv-2026-8dcb2799": {
+  "status": "nopdf"
+ },
  "notification-for-common-recruitment-process-crp-csa-xvi-fa922cc9": {
   "status": "ok"
  },
@@ -6230,6 +6252,9 @@
  "online-application-for-draftsman-surveyor-cartographer-advt-no-86-115ab513": {
   "status": "enriched"
  },
+ "online-application-for-draftsman-surveyor-map-maker-advt-no-86-199f8d6f": {
+  "status": "enriched"
+ },
  "online-application-for-junior-assistant-computer-assistant-colliery-clerk-3733d531": {
   "status": "nopdf"
  },
@@ -6238,6 +6263,9 @@
  },
  "online-application-for-junior-assistant-computer-assistant-managing-clerk-42c89ef8": {
   "status": "enriched"
+ },
+ "online-application-for-personal-assistant-shorthand-writer-69281158": {
+  "status": "nopdf"
  },
  "online-application-for-personal-assistant-stenographer-75d19707": {
   "status": "enriched"
@@ -6255,6 +6283,9 @@
   "status": "enriched"
  },
  "online-application-for-uniformed-sepoi-posts-ebe694d7": {
+  "status": "enriched"
+ },
+ "online-application-for-uniformed-sepoy-posts-29c7e867": {
   "status": "enriched"
  },
  "online-application-for-uniformed-sepoy-posts-in-various-departments-4d809d7d": {
@@ -6527,6 +6558,9 @@
  "order-re-non-nomination-of-ms-usha-rani-auxiliary-nurse-midwife-ae186bd8": {
   "status": "nopdf"
  },
+ "order-re-non-nomination-of-ms-usha-rani-for-the-post-of-auxiliary-nurse-midwife-post-code-816-24-under-pwbd-category-c-in-mcd-695138a1": {
+  "status": "nopdf"
+ },
  "order-regarding-representation-of-ms-anshu-kumari-o-a-no-4349-2026-5e1058f7": {
   "status": "ok"
  },
@@ -6609,6 +6643,12 @@
   "status": "nopdf"
  },
  "physical-measurement-test-for-various-posts-advt-no-01-2026-police-department-cb6fe755": {
+  "status": "nopdf"
+ },
+ "pmt-absentees-for-forest-guard-advt-no-04-2026-eded999f": {
+  "status": "nopdf"
+ },
+ "pmt-for-various-posts-advt-no-01-2026-police-dept-816fe066": {
   "status": "nopdf"
  },
  "pnb-recruitment-of-local-bank-officer-in-jmgs-i-992905c1": {
@@ -6727,6 +6767,9 @@
  "press-note-regarding-subject-wise-exam-dates-for-sr-scientific-officer-2026-7f814388": {
   "status": "fail",
   "tries": 3
+ },
+ "press-release-for-notification-no-11-2026-ccse-iv-group-iv-4664621e": {
+  "status": "nopdf"
  },
  "press-release-publication-of-annual-planner-for-2027-ddf7eb83": {
   "status": "nopdf"
@@ -6870,6 +6913,9 @@
  "provisional-admission-list-for-main-exam-of-combined-civil-services-examination-i-group-i-1559ae2e": {
   "status": "nopdf"
  },
+ "provisional-admission-list-for-ocv-phase-for-forester-posts-ccse-ii-notification-no-11-2025-09077d35": {
+  "status": "nopdf"
+ },
  "provisional-allotment-for-crp-rrbs-xiv-officer-scale-i-ii-iii-cd56fa4e": {
   "status": "nopdf"
  },
@@ -6890,6 +6936,9 @@
   "tries": 3
  },
  "provisional-physical-measurement-test-for-forest-guard-advt-no-04-2026-9759e571": {
+  "status": "nopdf"
+ },
+ "provisional-pmt-for-forest-guard-advt-no-04-2026-228ce2fe": {
   "status": "nopdf"
  },
  "provisional-qualifiers-for-mains-advt-no-a-10-e-1-2025-cf7e3ea5": {
@@ -6918,6 +6967,9 @@
  },
  "pst-and-dv-for-constable-general-duty-close-cadre-advt-no-01-2026-19cc5e90": {
   "status": "enriched"
+ },
+ "pst-for-male-constable-gd-grp-advt-no-01-2026-5d00f527": {
+  "status": "nopdf"
  },
  "public-notice-requirement-of-valid-gate-score-for-direct-recruitment-of-scientist-b-04a8809a": {
   "status": "fail",
@@ -7810,7 +7862,7 @@
  },
  "rolling-advertisement-engagement-of-visiting-part-time-lecturers-on-hourly-basis-for-esic-college-of-nursing-indiranagar-bengaluru-academic-year-2026-27-f61b8794": {
   "status": "fail",
-  "tries": 2
+  "tries": 3
  },
  "rolling-advertisement-for-recruitment-of-teaching-faculty-tutors-and-senior-residents-on-contractual-basis-857d91b1": {
   "status": "fail",
@@ -8829,6 +8881,9 @@
   "status": "fail",
   "tries": 2
  },
+ "updated-examination-dates-for-advt-no-15-2026-tre-4-0-and-advt-no-16-2026-aedo-588a2343": {
+  "status": "enriched"
+ },
  "updated-final-vacancy-for-multi-tasking-non-technical-and-havaldar-cbic-amp-cbn-examination-2025-as-on-14-12-2026-170790e2": {
   "status": "ok"
  },
@@ -9196,7 +9251,7 @@
  },
  "walk-in-interview-notification-appointment-of-part-time-specialist-on-a-contract-basis-at-esi-society-hospital-mulund-w-4454e2db": {
   "status": "fail",
-  "tries": 2
+  "tries": 3
  },
  "walk-in-interview-notification-senior-resident-and-part-time-specialist-on-contract-at-esis-hospital-mulund-3124e663": {
   "status": "fail",
@@ -9219,6 +9274,10 @@
  "walk-in-interview-on-27-11-2026-for-teaching-faculty-broad-and-super-specialty-on-contract-basis-at-esic-medical-college-hospital-faridabad-d493b7ad": {
   "status": "fail",
   "tries": 3
+ },
+ "walk-in-interview-on-31-12-2026-for-recruitment-of-faculty-and-senior-residents-on-a-contract-basis-at-esic-medical-college-hospital-haridwar-05266372": {
+  "status": "fail",
+  "tries": 1
  },
  "walk-in-interviews-for-professors-associate-professors-assistant-professors-senior-residents-3-year-1-year-contract-esic-hospital-bibvewadi-pune-714c9a65": {
   "status": "enriched"
