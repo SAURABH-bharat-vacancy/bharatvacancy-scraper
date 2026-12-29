@@ -2144,7 +2144,7 @@
  },
  "assistant-officer-corporate-communication-advt-20-26-b1779bb9": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "assistant-officer-environment-management-cbt-syllabus-advt-no-06a-26-c0349f13": {
   "status": "fail",
@@ -2298,7 +2298,7 @@
  },
  "associate-position-for-retired-executives-csr-rr-ntpc-barh-7f1d546a": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "associate-position-for-retired-executives-from-psus-govt-organizations-advt-18-26-ac65a518": {
   "status": "fail",
@@ -2706,7 +2706,7 @@
  },
  "bsc-nursing-2026-admission-to-afms-colleges-64ed32d5": {
   "status": "fail",
-  "tries": 2
+  "tries": 3
  },
  "bsc-nursing-course-2026-second-allotment-list-69d238aa": {
   "status": "fail",
@@ -3949,7 +3949,7 @@
  },
  "eligibility-list-interview-8-2026-27-principal-gujarat-nursing-service-class-1-6d111f31": {
   "status": "fail",
-  "tries": 2
+  "tries": 3
  },
  "eligibility-list-main-28-2025-26-private-secretary-english-stenographer-grade-i-class-2-special-recruitment-pwd-second-attempt-bc427362": {
   "status": "fail",
@@ -6551,6 +6551,9 @@
  "personal-asstt-steno-online-application-link-cb5b5404": {
   "status": "nopdf"
  },
+ "personal-interaction-for-young-professionals-central-mining-and-logistics-organisation-advt-no-cmlo-yp-2026-04-4d74100f": {
+  "status": "ok"
+ },
  "personal-interaction-pi-for-engagement-of-young-professionals-rsp-advt-no-rsp-r-yp-2026-01-dated-03-07-2026-c907ba24": {
   "status": "enriched"
  },
@@ -7807,7 +7810,7 @@
  },
  "rolling-advertisement-engagement-of-visiting-part-time-lecturers-on-hourly-basis-for-esic-college-of-nursing-indiranagar-bengaluru-academic-year-2026-27-f61b8794": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "rolling-advertisement-for-recruitment-of-teaching-faculty-tutors-and-senior-residents-on-contractual-basis-857d91b1": {
   "status": "fail",
@@ -9193,7 +9196,7 @@
  },
  "walk-in-interview-notification-appointment-of-part-time-specialist-on-a-contract-basis-at-esi-society-hospital-mulund-w-4454e2db": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "walk-in-interview-notification-senior-resident-and-part-time-specialist-on-contract-at-esis-hospital-mulund-3124e663": {
   "status": "fail",
