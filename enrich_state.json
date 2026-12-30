@@ -234,6 +234,10 @@
  "10-2-b-tech-cadet-entry-jul-26-batch-joining-letters-issued-a6a85343": {
   "status": "nopdf"
  },
+ "10-2-b-tech-cadet-entry-jul-27-course-71e18081": {
+  "status": "fail",
+  "tries": 1
+ },
  "10-2-b-tech-cadet-jan-27-course-application-extended-to-29-jun-2026-6c5908ef": {
   "status": "nopdf"
  },
@@ -5116,7 +5120,7 @@
  },
  "interview-of-contractual-part-time-specialist-pts-specialist-medical-officer-smo-medical-officer-mo-6fcef645": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "interview-personality-test-for-combined-competitive-examination-2025-cd9d4b50": {
   "status": "fail",
@@ -8517,6 +8521,10 @@
  "ssc-various-entries-jan-27-course-recruitment-notice-38f98e82": {
   "status": "nopdf"
  },
+ "ssc-various-entries-jan-28-course-b009e29a": {
+  "status": "fail",
+  "tries": 1
+ },
  "ssc-various-entries-jan-28-course-online-application-window-6612e28f": {
   "status": "enriched"
  },
@@ -9277,7 +9285,7 @@
  },
  "walk-in-interview-on-31-12-2026-for-recruitment-of-faculty-and-senior-residents-on-a-contract-basis-at-esic-medical-college-hospital-haridwar-05266372": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "walk-in-interviews-for-professors-associate-professors-assistant-professors-senior-residents-3-year-1-year-contract-esic-hospital-bibvewadi-pune-714c9a65": {
   "status": "enriched"
