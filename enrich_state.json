@@ -236,7 +236,7 @@
  },
  "10-2-b-tech-cadet-entry-jul-27-course-71e18081": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "10-2-b-tech-cadet-jan-27-course-application-extended-to-29-jun-2026-6c5908ef": {
   "status": "nopdf"
@@ -927,6 +927,9 @@
  "advertisement-for-junior-associate-consultants-for-engaging-as-radio-operators-in-chennai-1dc2769c": {
   "status": "nopdf"
  },
+ "advertisement-for-junior-executive-assistant-under-home-department-and-gopabandhu-academy-of-administration-ccf8c71a": {
+  "status": "nopdf"
+ },
  "advertisement-for-lecturer-botany-at-sericultural-training-institute-titabor-jorhat-advt-no-13-2026-6525a6ec": {
   "status": "enriched"
  },
@@ -941,6 +944,9 @@
  },
  "advertisement-for-recruitment-of-junior-residents-esic-joka-da561250": {
   "status": "enriched"
+ },
+ "advertisement-for-recruitment-to-various-posts-of-assistant-lecturer-and-instructor-2026-odia-language-department-02557ade": {
+  "status": "nopdf"
  },
  "advertisement-for-recruitment-to-various-posts-of-assistant-lecturer-and-instructor-2026-odia-language-literature-and-culture-dept-f35fff1f": {
   "status": "nopdf"
@@ -4919,6 +4925,9 @@
  "indicative-advertisement-for-combined-recruitment-examination-for-junior-stenographer-and-data-entry-operator-2026-f07f166b": {
   "status": "nopdf"
  },
+ "indicative-advertisement-for-recruitment-to-the-post-of-tutor-group-b-under-directorate-of-nursing-aebef869": {
+  "status": "nopdf"
+ },
  "indicative-advertisement-for-recruitment-to-the-post-of-tutor-group-b-under-directorate-of-nursing-health-and-family-welfare-dept-72bc4624": {
   "status": "nopdf"
  },
@@ -5120,7 +5129,7 @@
  },
  "interview-of-contractual-part-time-specialist-pts-specialist-medical-officer-smo-medical-officer-mo-6fcef645": {
   "status": "fail",
-  "tries": 2
+  "tries": 3
  },
  "interview-personality-test-for-combined-competitive-examination-2025-cd9d4b50": {
   "status": "fail",
@@ -5336,6 +5345,9 @@
   "status": "notext"
  },
  "lecturers-in-govt-college-of-physical-education-advt-no-12-of-2026-27-195afb10": {
+  "status": "nopdf"
+ },
+ "lecturers-in-govt-college-of-physical-education-advt-no-12-of-2026-27-download-admission-certificate-instructions-320fcd44": {
   "status": "nopdf"
  },
  "level-1-posts-b5a871df": {
@@ -6331,7 +6343,13 @@
  "online-application-junior-asst-computer-asst-office-asst-grade-3-05bad113": {
   "status": "enriched"
  },
+ "online-application-kunishth-sahayak-computer-sahayak-nibandhak-lipik-5f7ce401": {
+  "status": "nopdf"
+ },
  "online-application-personal-assistant-typist-other-posts-027ce4b7": {
+  "status": "nopdf"
+ },
+ "online-application-praaropchar-surveyor-manchitrekra-advt-no-86-66dc052f": {
   "status": "nopdf"
  },
  "online-application-recruitment-of-various-posts-in-ibps-ea987e33": {
@@ -6345,6 +6363,9 @@
  },
  "online-application-uniformed-under-inspector-c19e9cc3": {
   "status": "enriched"
+ },
+ "online-application-vardhadari-upnireekshak-uniformed-sub-inspector-3aba8966": {
+  "status": "nopdf"
  },
  "online-application-window-for-10-2-b-tech-cadet-entry-for-jan-27-course-dc92fc0d": {
   "status": "nopdf"
@@ -7141,6 +7162,9 @@
  "rebuttal-of-fake-news-for-prohibition-constable-jail-warder-mobile-squad-advt-no-03-2025-28c12698": {
   "status": "ok"
  },
+ "recommendation-list-pravidhik-sahayak-history-023d87f2": {
+  "status": "notext"
+ },
  "recommendations-advertisement-no-156-e-c-electrical-material-0f5f74f2": {
   "status": "nopdf"
  },
@@ -7617,6 +7641,10 @@
  },
  "recruitment-of-teaching-faculty-professor-associate-professor-assistant-professor-senior-residents-contract-basis-e3060046": {
   "status": "enriched"
+ },
+ "recruitment-of-teaching-faculty-super-speciality-esic-medical-college-hospital-varanasi-9211f519": {
+  "status": "fail",
+  "tries": 1
  },
  "recruitment-of-technician-b-draughtsman-b-technical-assistant-537e8bf2": {
   "status": "nopdf"
@@ -8523,7 +8551,7 @@
  },
  "ssc-various-entries-jan-28-course-b009e29a": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "ssc-various-entries-jan-28-course-online-application-window-6612e28f": {
   "status": "enriched"
@@ -8931,6 +8959,12 @@
  "uttarakhand-combined-state-civil-lower-subordinate-service-examination-2026-recruitment-e3ae1c92": {
   "status": "nopdf"
  },
+ "uttarakhand-combined-state-engineering-services-examination-2026-recruitment-b7bb2371": {
+  "status": "nopdf"
+ },
+ "uttarakhand-combined-state-junior-engineer-service-examination-2026-recruitment-d177bd87": {
+  "status": "nopdf"
+ },
  "uttarakhand-judicial-service-civil-judge-junior-division-exam-2023-interview-programme-and-documents-a0b3e1e8": {
   "status": "nopdf"
  },
@@ -8938,6 +8972,9 @@
   "status": "nopdf"
  },
  "uttarakhand-special-subordinate-education-lecturer-group-c-services-exam-2025-application-form-hindi-9fcf5507": {
+  "status": "nopdf"
+ },
+ "uttarakhand-special-subordinate-education-lecturer-group-c-services-online-application-form-hindi-d926e76b": {
   "status": "nopdf"
  },
  "uttarakhand-sssc-communication-regarding-assistant-teacher-l-t-73ec1ee3": {
@@ -8961,6 +8998,9 @@
  "vacancy-notification-selection-of-workmen-posts-on-contract-basis-for-cmsru-c594e6de": {
   "status": "nopdf"
  },
+ "vacancy-notification-selection-to-the-post-of-chief-executive-officer-on-fixed-term-basis-at-hooghly-cochin-shipyard-limited-bc9f0aa8": {
+  "status": "nopdf"
+ },
  "vacancy-notification-selection-to-the-post-of-director-finance-4599f976": {
   "status": "nopdf"
  },
@@ -8971,6 +9011,9 @@
   "status": "nopdf"
  },
  "vacant-uniformed-soldier-positions-online-application-5d651c75": {
+  "status": "nopdf"
+ },
+ "vardhadari-sepahi-uniformed-constable-online-application-685cffdc": {
   "status": "nopdf"
  },
  "various-posts-agriculture-department-advt-nos-17-21-2026-76813cb7": {
@@ -9285,7 +9328,7 @@
  },
  "walk-in-interview-on-31-12-2026-for-recruitment-of-faculty-and-senior-residents-on-a-contract-basis-at-esic-medical-college-hospital-haridwar-05266372": {
   "status": "fail",
-  "tries": 2
+  "tries": 3
  },
  "walk-in-interviews-for-professors-associate-professors-assistant-professors-senior-residents-3-year-1-year-contract-esic-hospital-bibvewadi-pune-714c9a65": {
   "status": "enriched"
