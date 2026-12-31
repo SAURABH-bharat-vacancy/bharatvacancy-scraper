@@ -1832,6 +1832,9 @@
   "status": "fail",
   "tries": 1
  },
+ "amendment-for-accountant-assistant-accountant-office-assistant-third-cashier-advt-79-b8d0dce3": {
+  "status": "ok"
+ },
  "analyst-cum-programmer-deputy-director-2024-09fbf409": {
   "status": "nopdf"
  },
@@ -2072,6 +2075,9 @@
  "assistant-agriculture-officer-2018-7d517f3c": {
   "status": "nopdf"
  },
+ "assistant-agriculture-officer-forage-assistant-online-preference-link-3f8ba2af": {
+  "status": "nopdf"
+ },
  "assistant-architect-pwd-notice-advt-no-d-2-e-1-2024-e5449551": {
   "status": "notext"
  },
@@ -2229,6 +2235,9 @@
  "assistant-professor-govt-degree-college-selection-2021-notification-interview-memo-interview-programme-checklist-format-02-03-and-04-9d2a4e95": {
   "status": "nopdf"
  },
+ "assistant-professor-govt-degree-college-selection-2021-notification-interview-memo-interview-programme-checklist-formats-02-04-58924aa0": {
+  "status": "nopdf"
+ },
  "assistant-professor-medical-education-2024-e2c0d16b": {
   "status": "nopdf"
  },
@@ -2341,6 +2350,10 @@
  "associate-position-for-retired-executives-hr-department-ntpc-chennai-fa6dd6d8": {
   "status": "fail",
   "tries": 3
+ },
+ "associate-position-for-retired-executives-in-ehs-domain-nuclear-cell-f90ce68c": {
+  "status": "fail",
+  "tries": 1
  },
  "associate-position-for-retired-executives-ntpc-chennai-office-64824346": {
   "status": "fail",
@@ -2709,6 +2722,9 @@
  },
  "bom-recruitment-of-generalist-officers-in-scale-ii-f4d68cdb": {
   "status": "nopdf"
+ },
+ "bookkeeper-cashier-online-application-6199741d": {
+  "status": "enriched"
  },
  "bpcl-recruitment-to-non-management-posts-f3f45529": {
   "status": "nopdf"
@@ -3738,6 +3754,9 @@
  "details-of-applications-received-recruitment-of-officers-2026-5278f569": {
   "status": "ok"
  },
+ "dialogue-related-to-assistant-teacher-lt-post-07395a26": {
+  "status": "nopdf"
+ },
  "diploma-engineer-control-and-instrumentation-st-backlog-vacancy-at-kudgi-advt-no-kudgi-02-2026-d4bb99c3": {
   "status": "enriched"
  },
@@ -3961,6 +3980,10 @@
  },
  "eligibility-list-interview-19-2026-27-deputy-executive-engineer-mechanical-class-2-gmb-91bfd3a0": {
   "status": "enriched"
+ },
+ "eligibility-list-interview-38-2026-27-administrative-officer-class-2-various-municipalities-f39c2c3b": {
+  "status": "fail",
+  "tries": 1
  },
  "eligibility-list-interview-41-2026-27-district-education-officer-district-primary-education-officer-and-equivalent-gujarat-educational-service-class-1-special-recruitment-pwd-second-attempt-e80afb83": {
   "status": "enriched"
@@ -5167,6 +5190,9 @@
  "interview-viva-voce-intimation-research-assistant-finance-budget-advt-no-28-2025-7afa3ec1": {
   "status": "nopdf"
  },
+ "intimation-letter-for-interview-for-assistant-engineer-advt-no-31-2025-9309ad83": {
+  "status": "nopdf"
+ },
  "intimation-letter-for-interview-viva-voce-assistant-engineer-civil-advt-no-31-2025-6c802c95": {
   "status": "nopdf"
  },
@@ -5239,6 +5265,9 @@
  },
  "junior-assistant-computer-assistant-draftsman-written-exam-disability-notification-d190fa56": {
   "status": "ok"
+ },
+ "junior-assistant-computer-assistant-online-application-b034e96e": {
+  "status": "enriched"
  },
  "junior-associate-consultants-at-well-services-ahmedabad-asset-a0e4b6b3": {
   "status": "enriched"
@@ -6208,6 +6237,9 @@
  "online-application-for-accountant-assistant-accountant-office-assistant-9e31ea26": {
   "status": "enriched"
  },
+ "online-application-for-accountant-assistant-accountant-office-assistant-third-cashier-assistant-accountant-22f1356c": {
+  "status": "enriched"
+ },
  "online-application-for-avr-mr-inet-26-live-from-14-mar-26-b487cda9": {
   "status": "nopdf"
  },
@@ -6268,6 +6300,9 @@
  "online-application-for-drafter-surveyor-cartographer-advt-no-86-7caa04b4": {
   "status": "enriched"
  },
+ "online-application-for-drafter-surveyor-map-maker-other-posts-advt-no-86-in-various-departments-2130a9da": {
+  "status": "enriched"
+ },
  "online-application-for-draftsman-surveyor-cartographer-advt-no-86-115ab513": {
   "status": "enriched"
  },
@@ -6283,6 +6318,9 @@
  "online-application-for-junior-assistant-computer-assistant-managing-clerk-42c89ef8": {
   "status": "enriched"
  },
+ "online-application-for-junior-assistant-computer-assistant-managing-stenographer-other-posts-3b3d526f": {
+  "status": "enriched"
+ },
  "online-application-for-personal-assistant-shorthand-writer-69281158": {
   "status": "nopdf"
  },
@@ -6294,6 +6332,9 @@
  },
  "online-application-for-ssr-medical-inet-26-live-from-14-mar-26-9d8e50ed": {
   "status": "nopdf"
+ },
+ "online-application-for-technician-grade-ii-electric-mechanical-for-upptcl-ukjvnl-d5527400": {
+  "status": "enriched"
  },
  "online-application-for-uniformed-constable-4083ed53": {
   "status": "enriched"
@@ -6311,6 +6352,9 @@
   "status": "enriched"
  },
  "online-application-for-uniformed-sub-inspector-a1d9faf4": {
+  "status": "enriched"
+ },
+ "online-application-for-uniformed-sub-inspector-posts-in-various-departments-7f595177": {
   "status": "enriched"
  },
  "online-application-form-18fd3043": {
@@ -6668,6 +6712,12 @@
   "status": "nopdf"
  },
  "physical-measurement-test-for-male-constable-gd-male-constable-government-railway-police-advt-no-01-2026-a025235c": {
+  "status": "nopdf"
+ },
+ "physical-measurement-test-for-male-constable-gd-male-constable-government-railway-police-advt-no-01-2026-category-no-01-and-03-9dada7fd": {
+  "status": "nopdf"
+ },
+ "physical-measurement-test-for-various-posts-advt-no-01-2026-category-no-01-02-and-03-ab01908f": {
   "status": "nopdf"
  },
  "physical-measurement-test-for-various-posts-advt-no-01-2026-police-department-cb6fe755": {
@@ -7279,6 +7329,9 @@
  "recruitment-of-321-administrative-officers-4d1eb82b": {
   "status": "nopdf"
  },
+ "recruitment-of-596-administrative-officers-scale-i-b2bcd2dc": {
+  "status": "nopdf"
+ },
  "recruitment-of-administrative-officer-scale-i-7850e710": {
   "status": "nopdf"
  },
@@ -7286,6 +7339,9 @@
   "status": "nopdf"
  },
  "recruitment-of-administrative-officer-scale-i-uiicl-e10274bf": {
+  "status": "nopdf"
+ },
+ "recruitment-of-assistant-807d21ce": {
   "status": "nopdf"
  },
  "recruitment-of-assistant-officer-corporate-communication-advt-12-26-e8baeac9": {
@@ -7396,6 +7452,9 @@
  "recruitment-of-experienced-professionals-in-finance-advt-18-26-english-pdf-9763ba93": {
   "status": "fail",
   "tries": 3
+ },
+ "recruitment-of-experienced-professionals-in-internal-audit-02d55aa5": {
+  "status": "enriched"
  },
  "recruitment-of-experienced-professionals-in-internal-audit-advt-19-26-b07268e1": {
   "status": "fail",
@@ -7551,6 +7610,12 @@
  "recruitment-of-officers-in-various-streams-upto-scale-iv-boi-8a1bdd43": {
   "status": "nopdf"
  },
+ "recruitment-of-officers-senior-analyst-grade-on-fixed-term-basis-on-contract-be371286": {
+  "status": "nopdf"
+ },
+ "recruitment-of-officers-senior-analyst-grade-on-full-term-regular-basis-c3f0a22a": {
+  "status": "nopdf"
+ },
  "recruitment-of-operator-chemical-trainee-651c4d0e": {
   "status": "nopdf"
  },
@@ -7642,12 +7707,14 @@
  "recruitment-of-teaching-faculty-on-contract-basis-at-esic-medical-college-hospital-bihta-patna-ref-12738-2026-9d9b351a": {
   "status": "enriched"
  },
+ "recruitment-of-teaching-faculty-on-contract-basis-esic-medical-college-hospital-varanasi-9a479f7d": {
+  "status": "enriched"
+ },
  "recruitment-of-teaching-faculty-professor-associate-professor-assistant-professor-senior-residents-contract-basis-e3060046": {
   "status": "enriched"
  },
  "recruitment-of-teaching-faculty-super-speciality-esic-medical-college-hospital-varanasi-9211f519": {
-  "status": "fail",
-  "tries": 2
+  "status": "enriched"
  },
  "recruitment-of-technician-b-draughtsman-b-technical-assistant-537e8bf2": {
   "status": "nopdf"
@@ -7882,6 +7949,9 @@
  },
  "retired-ongcians-as-junior-consultant-associate-consultant-to-mentor-pmis-interns-e75ecf10": {
   "status": "enriched"
+ },
+ "review-officer-assistant-review-officer-exam-2026-notification-advertisement-and-online-application-666504ee": {
+  "status": "nopdf"
  },
  "review-officer-assistant-review-officer-in-advocate-general-s-office-nainital-examination-2024-95519d49": {
   "status": "nopdf"
@@ -8749,6 +8819,9 @@
  "sub-inspector-telecom-comp-exam-2024-48c0ad40": {
   "status": "nopdf"
  },
+ "sub-librarian-library-clerk-recruitment-advertisement-434d34db": {
+  "status": "enriched"
+ },
  "subject-wise-exam-dates-asst-director-dna-sr-scientific-officer-5-divisions-2025-d32cd39f": {
   "status": "fail",
   "tries": 3
@@ -8883,6 +8956,9 @@
  "trade-apprenticeship-advertisement-bhilai-steel-plant-fy-2026-27-bf7b3c5f": {
   "status": "ok"
  },
+ "trainer-kpf-vacant-post-recruitment-advertisement-2041a718": {
+  "status": "notext"
+ },
  "tutor-in-madre-i-meharaban-institute-of-nursing-skims-rejection-of-candidature-thereof-a19b4497": {
   "status": "fail",
   "tries": 1
@@ -8898,6 +8974,9 @@
   "status": "nopdf"
  },
  "uiicl-recruitment-of-administrative-officer-scale-i-registration-6d865aee": {
+  "status": "nopdf"
+ },
+ "uiicl-recruitment-of-assistant-a0068795": {
   "status": "nopdf"
  },
  "university-entry-scheme-27-680e8244": {
@@ -8924,6 +9003,9 @@
  },
  "up-jail-training-school-teaching-staff-service-notice-advt-no-a-6-e-1-2025-15ff8052": {
   "status": "notext"
+ },
+ "up-judicial-service-civil-judge-junior-division-exam-2026-cc1703bb": {
+  "status": "nopdf"
  },
  "up-legislative-department-notice-advt-no-d-6-e-1-2025-8bd5d2aa": {
   "status": "notext"
