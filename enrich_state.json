@@ -236,7 +236,7 @@
  },
  "10-2-b-tech-cadet-entry-jul-27-course-71e18081": {
   "status": "fail",
-  "tries": 2
+  "tries": 3
  },
  "10-2-b-tech-cadet-jan-27-course-application-extended-to-29-jun-2026-6c5908ef": {
   "status": "nopdf"
@@ -5219,6 +5219,9 @@
  "jag-entry-scheme-125-735ae3f0": {
   "status": "enriched"
  },
+ "jag-entry-scheme-125th-course-apr-2027-2232ff0a": {
+  "status": "nopdf"
+ },
  "jkb-recruitment-of-various-posts-4807865a": {
   "status": "nopdf"
  },
@@ -7644,7 +7647,7 @@
  },
  "recruitment-of-teaching-faculty-super-speciality-esic-medical-college-hospital-varanasi-9211f519": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "recruitment-of-technician-b-draughtsman-b-technical-assistant-537e8bf2": {
   "status": "nopdf"
@@ -8447,6 +8450,18 @@
  "ssc-online-application-window-open-for-jan-27-course-2c331b38": {
   "status": "nopdf"
  },
+ "ssc-rvc-men-95-notification-59197c52": {
+  "status": "nopdf"
+ },
+ "ssc-rvc-women-95-notification-1cb858e3": {
+  "status": "nopdf"
+ },
+ "ssc-technical-men-68-notification-ad3f4a36": {
+  "status": "nopdf"
+ },
+ "ssc-technical-women-68-notification-73a8ed6b": {
+  "status": "nopdf"
+ },
  "ssc-various-entries-jan-27-batch-f4d3be55": {
   "status": "nopdf"
  },
@@ -8551,7 +8566,7 @@
  },
  "ssc-various-entries-jan-28-course-b009e29a": {
   "status": "fail",
-  "tries": 2
+  "tries": 3
  },
  "ssc-various-entries-jan-28-course-online-application-window-6612e28f": {
   "status": "enriched"
@@ -8797,6 +8812,9 @@
  "tes-10-2-57-ad675d4a": {
   "status": "fail",
   "tries": 3
+ },
+ "tes-57-notification-e25319ec": {
+  "status": "nopdf"
  },
  "test-diagnostic-job-rrb-bhubaneswar-7213c66b": {
   "status": "nopdf"
@@ -9363,6 +9381,9 @@
  },
  "window-notification-for-crp-csa-xvi-fa9a3f9c": {
   "status": "ok"
+ },
+ "women-ncc-spl-entry-125-course-apr-2027-76783f5c": {
+  "status": "nopdf"
  },
  "written-examination-for-filling-up-of-gazetted-posts-in-various-disciplines-in-gmcs-skims-soura-in-hme-2025-question-booklet-afternoon-session-436b6dd7": {
   "status": "fail",
