@@ -2359,7 +2359,7 @@
  },
  "associate-position-for-retired-executives-in-ehs-domain-nuclear-cell-f90ce68c": {
   "status": "fail",
-  "tries": 2
+  "tries": 3
  },
  "associate-position-for-retired-executives-ntpc-chennai-office-64824346": {
   "status": "fail",
@@ -3989,7 +3989,7 @@
  },
  "eligibility-list-interview-38-2026-27-administrative-officer-class-2-various-municipalities-f39c2c3b": {
   "status": "fail",
-  "tries": 2
+  "tries": 3
  },
  "eligibility-list-interview-41-2026-27-district-education-officer-district-primary-education-officer-and-equivalent-gujarat-educational-service-class-1-special-recruitment-pwd-second-attempt-e80afb83": {
   "status": "enriched"
@@ -6639,6 +6639,9 @@
  "order-re-non-nomination-of-ms-usha-rani-for-the-post-of-auxiliary-nurse-midwife-post-code-816-24-under-pwbd-category-c-in-mcd-695138a1": {
   "status": "nopdf"
  },
+ "order-regarding-non-nomination-of-ms-usha-rani-for-auxiliary-nurse-midwife-post-code-816-24-14fe97a1": {
+  "status": "nopdf"
+ },
  "order-regarding-representation-of-ms-anshu-kumari-o-a-no-4349-2026-5e1058f7": {
   "status": "ok"
  },
@@ -7713,7 +7716,7 @@
  },
  "recruitment-of-project-technical-support-position-iii-7f267595": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "recruitment-of-scientific-assistant-in-imd-through-junior-engineer-examination-2026-84aa6162": {
   "status": "ok"
@@ -9496,8 +9499,7 @@
   "tries": 3
  },
  "walk-in-interview-notification-regarding-appointment-of-specialists-senior-resident-on-contract-basis-8f606acd": {
-  "status": "fail",
-  "tries": 1
+  "status": "enriched"
  },
  "walk-in-interview-notification-senior-resident-and-part-time-specialist-on-contract-at-esis-hospital-mulund-3124e663": {
   "status": "fail",
@@ -9524,6 +9526,9 @@
  "walk-in-interview-on-31-12-2026-for-recruitment-of-faculty-and-senior-residents-on-a-contract-basis-at-esic-medical-college-hospital-haridwar-05266372": {
   "status": "fail",
   "tries": 3
+ },
+ "walk-in-interviews-for-appointment-of-contractual-part-time-specialist-medical-officer-pg-medical-officer-11-months-for-mh-hospital-thane-3a7e083a": {
+  "status": "enriched"
  },
  "walk-in-interviews-for-professors-associate-professors-assistant-professors-senior-residents-3-year-1-year-contract-esic-hospital-bibvewadi-pune-714c9a65": {
   "status": "enriched"
