@@ -820,6 +820,9 @@
  "advertisement-for-appointment-of-banker-faculty-technical-banker-faculty-and-executive-secretary-to-director-on-fixed-term-full-time-contract-basis-c9d753ce": {
   "status": "enriched"
  },
+ "advertisement-for-appointment-of-executive-secretary-to-director-chief-hindi-officer-on-fixed-term-full-time-contract-basis-ec6a245a": {
+  "status": "enriched"
+ },
  "advertisement-for-appointment-of-retired-under-secretary-on-contract-basis-0ebb0323": {
   "status": "notext"
  },
@@ -836,6 +839,9 @@
   "status": "enriched"
  },
  "advertisement-for-direct-recruitment-of-hindi-officer-regular-c67dd30d": {
+  "status": "ok"
+ },
+ "advertisement-for-direct-recruitment-of-professor-deputy-manager-ai-application-developer-on-regular-basis-in-ibfs-d100550b": {
   "status": "ok"
  },
  "advertisement-for-director-marketing-hpcl-8414f95f": {
@@ -2353,7 +2359,7 @@
  },
  "associate-position-for-retired-executives-in-ehs-domain-nuclear-cell-f90ce68c": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "associate-position-for-retired-executives-ntpc-chennai-office-64824346": {
   "status": "fail",
@@ -3983,7 +3989,7 @@
  },
  "eligibility-list-interview-38-2026-27-administrative-officer-class-2-various-municipalities-f39c2c3b": {
   "status": "fail",
-  "tries": 1
+  "tries": 2
  },
  "eligibility-list-interview-41-2026-27-district-education-officer-district-primary-education-officer-and-equivalent-gujarat-educational-service-class-1-special-recruitment-pwd-second-attempt-e80afb83": {
   "status": "enriched"
@@ -7290,11 +7296,17 @@
   "status": "fail",
   "tries": 2
  },
+ "recruitment-for-non-teaching-posts-in-universities-of-jharkhand-advt-no-23-2023-f8590b63": {
+  "status": "nopdf"
+ },
  "recruitment-for-scientist-d-through-deputation-advt-no-153-55eec22a": {
   "status": "nopdf"
  },
  "recruitment-for-scientist-d-via-deputation-advt-no-153-df4d1dd4": {
   "status": "nopdf"
+ },
+ "recruitment-for-teaching-faculty-on-contractual-basis-at-esic-medical-college-and-hospital-pandeypur-varanasi-be2800a9": {
+  "status": "enriched"
  },
  "recruitment-for-the-post-of-constable-technical-tradesmen-and-pioneer-male-female-2026-in-crpf-350d9b92": {
   "status": "nopdf"
@@ -7332,6 +7344,9 @@
  "recruitment-of-596-administrative-officers-scale-i-b2bcd2dc": {
   "status": "nopdf"
  },
+ "recruitment-of-6th-limited-deputy-collector-advt-no-11-2018-7785fb4a": {
+  "status": "nopdf"
+ },
  "recruitment-of-administrative-officer-scale-i-7850e710": {
   "status": "nopdf"
  },
@@ -7342,6 +7357,9 @@
   "status": "nopdf"
  },
  "recruitment-of-assistant-807d21ce": {
+  "status": "nopdf"
+ },
+ "recruitment-of-assistant-director-senior-scientific-officer-backlog-advt-no-10-2025-e41db52b": {
   "status": "nopdf"
  },
  "recruitment-of-assistant-officer-corporate-communication-advt-12-26-e8baeac9": {
@@ -7356,10 +7374,46 @@
  "recruitment-of-assistant-officer-secretarial-e0-grade-rcf-3cee8ac8": {
   "status": "nopdf"
  },
+ "recruitment-of-assistant-professor-cum-junior-scientist-regular-advt-no-12-2023-eddd963d": {
+  "status": "nopdf"
+ },
+ "recruitment-of-assistant-professor-in-government-engineering-colleges-backlog-advt-no-02-2026-f3601643": {
+  "status": "nopdf"
+ },
+ "recruitment-of-assistant-professors-backlog-in-universities-of-jharkhand-advt-no-05-2018-20d964ea": {
+  "status": "nopdf"
+ },
+ "recruitment-of-assistant-professors-regular-in-universities-of-jharkhand-advt-no-04-2018-9cc986ae": {
+  "status": "nopdf"
+ },
+ "recruitment-of-assistant-public-prosecutor-backlog-advt-no-05-2025-3a614507": {
+  "status": "nopdf"
+ },
  "recruitment-of-assistants-4068c387": {
   "status": "nopdf"
  },
+ "recruitment-of-associate-professor-cum-senior-scientist-in-ranchi-agriculture-college-under-birsa-agricultural-university-advt-no-19-2017-58e0b0dd": {
+  "status": "nopdf"
+ },
+ "recruitment-of-associate-professor-cum-senior-scientist-in-ranchi-veterinary-college-under-birsa-agricultural-university-advt-no-23-2017-ff15558a": {
+  "status": "nopdf"
+ },
+ "recruitment-of-associate-professor-cum-senior-scientist-regular-advt-no-11-2023-99fa46c7": {
+  "status": "nopdf"
+ },
+ "recruitment-of-associate-professor-cum-senior-scientist-regular-advt-no-17-2023-569dafb5": {
+  "status": "nopdf"
+ },
+ "recruitment-of-associate-professors-in-all-universities-of-jharkhand-advt-no-41-2016-46792ad7": {
+  "status": "nopdf"
+ },
  "recruitment-of-avr-ssr-avr-mr-and-ssr-med-inet-26-bfd33bae": {
+  "status": "nopdf"
+ },
+ "recruitment-of-ayurvedic-medical-officer-regular-advt-no-09-2022-6cd2d47c": {
+  "status": "nopdf"
+ },
+ "recruitment-of-civil-judge-junior-division-advt-no-22-2023-44cacf4a": {
   "status": "nopdf"
  },
  "recruitment-of-class-i-ii-posts-97d9ef7b": {
@@ -7394,6 +7448,9 @@
   "status": "nopdf"
  },
  "recruitment-of-cyber-security-experts-2c4555f6": {
+  "status": "nopdf"
+ },
+ "recruitment-of-dean-in-ranchi-agriculture-college-under-birsa-agricultural-university-advt-no-18-2017-9e8427f8": {
   "status": "nopdf"
  },
  "recruitment-of-diploma-trainee-electrical-civil-electronics-for-regions-and-corporate-centre-778ee5a6": {
@@ -7481,6 +7538,9 @@
  "recruitment-of-faculty-and-senior-residents-on-contractual-basis-ecf4818d": {
   "status": "enriched"
  },
+ "recruitment-of-food-analyst-advt-no-05-2024-2adcc8ff": {
+  "status": "nopdf"
+ },
  "recruitment-of-generalist-officers-in-scale-ii-ebc00b4e": {
   "status": "nopdf"
  },
@@ -7502,10 +7562,19 @@
  "recruitment-of-gts-in-engineering-geoscience-disciplines-through-gate-2023-score-advt-no-1-2024-r-p-d602bad6": {
   "status": "nopdf"
  },
+ "recruitment-of-homeopathic-medical-officer-regular-advt-no-10-2022-e0c96102": {
+  "status": "nopdf"
+ },
  "recruitment-of-human-resource-0a802186": {
   "status": "nopdf"
  },
  "recruitment-of-human-resource-bob-701fd7fc": {
+  "status": "nopdf"
+ },
+ "recruitment-of-jharkhand-combined-civil-services-examination-backlog-2023-advt-no-06-2026-6dfbe71f": {
+  "status": "nopdf"
+ },
+ "recruitment-of-jharkhand-combined-civil-services-examination-backlog-2025-advt-no-05-2026-a8d0276c": {
   "status": "nopdf"
  },
  "recruitment-of-junior-associate-no-scale-and-assistant-manager-scale-i-c2105cd2": {
@@ -7527,6 +7596,9 @@
   "status": "nopdf"
  },
  "recruitment-of-junior-translation-officer-advt-no-hsfc-02-rmt-2021-b5f57558": {
+  "status": "nopdf"
+ },
+ "recruitment-of-lecturer-in-govt-polytechnic-govt-women-s-polytechnic-backlog-advt-no-03-2026-e1bbb145": {
   "status": "nopdf"
  },
  "recruitment-of-local-bank-officer-in-jmgs-i-36618dfe": {
@@ -7625,13 +7697,23 @@
  "recruitment-of-paramedical-staff-2027-95867d78": {
   "status": "enriched"
  },
+ "recruitment-of-professor-associate-professor-assistant-professor-and-assistant-librarian-in-jharkhand-raksha-shakti-university-ranchi-advt-no-02-2021-12b1f14a": {
+  "status": "nopdf"
+ },
  "recruitment-of-professor-in-esic-pgimsrs-esic-medical-colleges-c7c38778": {
   "status": "fail",
   "tries": 3
  },
+ "recruitment-of-professors-in-all-universities-of-jharkhand-advt-no-40-2016-c36eb542": {
+  "status": "nopdf"
+ },
  "recruitment-of-project-scientists-on-contractual-basis-advertisement-no-154-12fdbe67": {
   "status": "fail",
   "tries": 3
+ },
+ "recruitment-of-project-technical-support-position-iii-7f267595": {
+  "status": "fail",
+  "tries": 1
  },
  "recruitment-of-scientific-assistant-in-imd-through-junior-engineer-examination-2026-84aa6162": {
   "status": "ok"
@@ -7738,6 +7820,15 @@
   "status": "enriched"
  },
  "recruitment-of-trainee-engineer-electronics-for-powertel-through-gate-2026-advt-no-cc-04-2026-dated-13-11-2026-53e14fdf": {
+  "status": "nopdf"
+ },
+ "recruitment-of-unani-medical-officer-regular-advt-no-11-2022-e21d3cba": {
+  "status": "nopdf"
+ },
+ "recruitment-of-university-professor-cum-chief-scientist-in-ranchi-veterinary-college-under-birsa-agricultural-university-advt-no-08-2017-b7877c5f": {
+  "status": "nopdf"
+ },
+ "recruitment-of-university-professor-cum-chief-scientist-regular-advt-no-10-2023-9842674c": {
   "status": "nopdf"
  },
  "recruitment-of-various-post-35899e31": {
@@ -9403,6 +9494,10 @@
  "walk-in-interview-notification-appointment-of-part-time-specialist-on-a-contract-basis-at-esi-society-hospital-mulund-w-4454e2db": {
   "status": "fail",
   "tries": 3
+ },
+ "walk-in-interview-notification-regarding-appointment-of-specialists-senior-resident-on-contract-basis-8f606acd": {
+  "status": "fail",
+  "tries": 1
  },
  "walk-in-interview-notification-senior-resident-and-part-time-specialist-on-contract-at-esis-hospital-mulund-3124e663": {
   "status": "fail",
