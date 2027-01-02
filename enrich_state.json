@@ -3194,6 +3194,9 @@
  "change-of-pet-dates-for-up-home-guards-enrollment-2025-due-to-continuous-rain-2ac554a1": {
   "status": "enriched"
  },
+ "chief-executive-officer-fixed-term-basis-at-hooghly-cochin-shipyard-8b4f2d54": {
+  "status": "nopdf"
+ },
  "chief-information-security-officer-ciso-deputation-basis-1ea8b148": {
   "status": "nopdf"
  },
@@ -4197,6 +4200,9 @@
  "engagement-of-hpcl-graduate-apprentice-trainees-2026-27-for-refineries-division-43e05504": {
   "status": "fail",
   "tries": 1
+ },
+ "engagement-of-interns-under-pmis-8ac5b57d": {
+  "status": "nopdf"
  },
  "engagement-of-junior-associate-consultants-production-drilling-at-cambay-asset-3feda2b3": {
   "status": "enriched"
@@ -7221,6 +7227,9 @@
  "rcf-recruitment-of-various-posts-registration-from-05-dec-2026-1f6eb979": {
   "status": "nopdf"
  },
+ "re-examination-cbt-for-the-post-of-ac-ww-si-works-si-je-elect-asi-aam-radio-radar-and-hc-veterinary-in-bsf-exam-2024-2aa3b53e": {
+  "status": "enriched"
+ },
  "rebuttal-of-fake-news-for-prohibition-constable-jail-warder-mobile-squad-advt-no-03-2025-28c12698": {
   "status": "ok"
  },
@@ -7716,7 +7725,7 @@
  },
  "recruitment-of-project-technical-support-position-iii-7f267595": {
   "status": "fail",
-  "tries": 2
+  "tries": 3
  },
  "recruitment-of-scientific-assistant-in-imd-through-junior-engineer-examination-2026-84aa6162": {
   "status": "ok"
@@ -8892,6 +8901,9 @@
   "status": "nopdf"
  },
  "stenographer-skill-test-call-list-d8bfeaee": {
+  "status": "nopdf"
+ },
+ "storekeeper-for-csl-an-ship-repair-unit-3358c860": {
   "status": "nopdf"
  },
  "sub-category-selection-of-asd-disability-for-crp-spl-xvi-86d04008": {
