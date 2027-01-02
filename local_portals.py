@@ -20,6 +20,7 @@ incomplete certificate chain, which Python's own bundle rejects but Windows (lik
 completes by itself, so certificate verification stays ON.
 """
 import os
+import re
 import sys
 import time
 from pathlib import Path
@@ -51,12 +52,13 @@ truststore.inject_into_ssl()
 
 from extract_jobs_ai import extract_jobs  # noqa: E402
 from ingest_client import post_jobs  # noqa: E402
-from rule_extract import rule_based_jobs  # noqa: E402
+from rule_extract import looks_like_notice, rule_based_jobs  # noqa: E402
 from tier1_batch import fetch_page_text, MIN_USEFUL_TEXT_LENGTH  # noqa: E402
 
 # Free Groq tiers allow few tokens per minute, so the AI only gets the new lines, capped.
 EXTRACT_MAX_CHARS = 10000
 PAUSE_AFTER_AI_CALL_SECONDS = 45
+POST_BATCH = 10
 STATE_DIR = HERE / ".page-state"
 
 # (portal_name, organization, url, category). Names match the other pipelines so a notice
@@ -74,12 +76,22 @@ PORTALS = [
     # (EPFO moved to epfo.gov.in and renders its list by script, so it runs in headless_portals.py.)
     ("ONGC", "Oil and Natural Gas Corporation", "https://www.ongcindia.com/web/eng/career/recruitment-notice", "PSU"),
     ("Rajasthan PSC", "Rajasthan Public Service Commission", "https://rpsc.rajasthan.gov.in/", "State"),
+    # Added 2027-01-02: the www. address now answers 400; the bare domain works.
+    ("Indian Coast Guard", "Indian Coast Guard", "https://indiancoastguard.gov.in/", "Defence"),
 ]
 
+CATCH_UP_SINCE = "2026-11-01"
+_LINK_END = re.compile(r"(\[https?://[^\]\s]+\])")
+_ISO_DATE = re.compile(r"(?<!\d)(20\d{2}-\d{2}-\d{2})(?!\d)")
+_NUMERIC_DATE = re.compile(r"(?<!\d)(\d{1,2})[./-](\d{1,2})[./-](20\d{2})(?!\d)")
+_NAMED_DATE = re.compile(r"(?<!\d)(\d{1,2})\s+([A-Za-z]{3,9})\.?,?\s+(20\d{2})")
+_MONTH_NUMBERS = {m: i for i, m in enumerate(
+    ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"], start=1)}
 
-def _state_file(portal_name: str) -> Path:
+
+def _state_file(portal_name: str, suffix: str = ".seg.txt") -> Path:
     safe = "".join(c if c.isalnum() else "-" for c in portal_name.lower())
-    return STATE_DIR / f"{safe}.txt"
+    return STATE_DIR / f"{safe}{suffix}"
 
 
 def load_seen_lines(portal_name: str) -> set[str] | None:
@@ -94,11 +106,37 @@ def save_seen_lines(portal_name: str, lines: set[str]) -> None:
     _state_file(portal_name).write_text("\n".join(sorted(lines)), encoding="utf-8")
 
 
-def pick_new_lines(lines: list[str], seen: set[str] | None) -> list[str]:
-    """Lines that were not on the page at the last successful run, in page order."""
-    if seen is None:
-        return lines
-    return [line for line in lines if line not in seen]
+def split_segments(text: str) -> list[str]:
+    """One entry per link. Big pages arrive as a few enormous lines (PPSC and ONGC: ~170,000
+    characters), so comparing whole lines marked everything "new" after any change while the AI
+    only ever saw the first few thousand characters, i.e. the navigation menu. Split after every
+    link instead."""
+    return [s.strip() for s in _LINK_END.sub(r"\1\n", text).splitlines() if s.strip()]
+
+
+def notice_candidates(lines: list[str]) -> list[str]:
+    """Only lines that could be a notice (and the line after an unlinked one, which may hold its
+    link), so the AI's small allowance is not spent on menus."""
+    keep: set[int] = set()
+    for i, line in enumerate(lines):
+        if looks_like_notice(line):
+            keep.add(i)
+            if "[http" not in line and i + 1 < len(lines):
+                keep.add(i + 1)
+    return [line for i, line in enumerate(lines) if i in keep]
+
+
+def dated_since(line: str, cutoff: str) -> bool:
+    if any(iso >= cutoff for iso in _ISO_DATE.findall(line)):
+        return True
+    for d, m, y in _NUMERIC_DATE.findall(line):
+        if f"{y}-{int(m):02d}-{int(d):02d}" >= cutoff:
+            return True
+    for d, mon, y in _NAMED_DATE.findall(line):
+        month = _MONTH_NUMBERS.get(mon.lower()[:3])
+        if month and f"{y}-{month:02d}-{int(d):02d}" >= cutoff:
+            return True
+    return False
 
 
 def main() -> int:
@@ -120,33 +158,42 @@ def main() -> int:
             print(f"[{portal_name}] SKIPPED: content too short ({len(text)} chars), likely blocked")
             continue
 
-        lines = [line.strip() for line in text.splitlines() if line.strip()]
+        lines = split_segments(text)
         seen = load_seen_lines(portal_name)
-        new_lines = pick_new_lines(lines, seen)
-        print(f"[{portal_name}] {len(lines)} lines, {len(new_lines)} new")
-        if not new_lines:
+        # A portal read under the old whole-line format: some of what it "saw" was never processed,
+        # so take the notices dated recently once and mark the rest as read.
+        catching_up = seen is None and _state_file(portal_name, ".txt").exists()
+        new_lines = [line for line in lines if seen is None or line not in seen]
+        candidates = notice_candidates(new_lines)
+        if catching_up:
+            candidates = [line for line in candidates if dated_since(line, CATCH_UP_SINCE)]
+        print(f"[{portal_name}] {len(lines)} lines, {len(new_lines)} new, {len(candidates)} possible notices")
+        if not candidates:
+            if new_lines:
+                save_seen_lines(portal_name, (seen or set()) | set(new_lines))
             continue
 
-        # The AI sees as many new lines as fit; whatever does not fit stays "unseen" and is
-        # picked up on a later run instead of being lost.
+        # The AI sees as many candidates as fit; the others stay "unseen" for a later run. The
+        # catch-up goes straight to the rules, which read every candidate at once.
         chunk, used = [], 0
-        for line in new_lines:
+        for line in candidates:
             if used + len(line) > EXTRACT_MAX_CHARS and chunk:
                 break
             chunk.append(line)
             used += len(line) + 1
-        chunk_text = "\n".join(chunk)
 
-        jobs, handled_lines, method = None, chunk, "ai"
-        if ai_available:
+        jobs, unread, method = None, set(candidates) - set(chunk), "ai"
+        if ai_available and not catching_up:
             try:
-                jobs = extract_jobs(chunk_text[:EXTRACT_MAX_CHARS], portal_name, url, raise_on_failure=True)
+                jobs = extract_jobs("\n".join(chunk)[:EXTRACT_MAX_CHARS], portal_name, url, raise_on_failure=True)
             except RuntimeError as e:
                 print(f"[{portal_name}] AI unavailable ({e}); using the rule-based reader")
                 ai_available = False
         if jobs is None:
-            # No AI: the rules read every new line, so nothing is left unseen.
-            jobs, handled_lines, method = rule_based_jobs(new_lines, url), new_lines, "rules"
+            # The catch-up can hold weeks of notices (Rajasthan PSC had ~250), so no 40 cap then.
+            jobs = rule_based_jobs(candidates, url, limit=400 if catching_up else 40)
+            unread, method = set(), "rules"
+        handled_lines = [line for line in new_lines if line not in unread]
 
         for job in jobs:
             job["source_portal"] = portal_name
@@ -155,12 +202,18 @@ def main() -> int:
                 job["organization"] = organization
         print(f"[{portal_name}] {method}: {len(jobs)} notices found")
 
-        try:
-            post_jobs(jobs, portal_name)
-        except SystemExit:
-            # post_jobs() exits when the site can't be reached or refuses the batch. The lines are
-            # not marked as seen, so the next run reads them again.
-            print(f"[{portal_name}] posting failed, will retry next run")
+        # Small batches: the site reads new rows' PDFs while it inserts, so a large batch times out.
+        failed_batches = 0
+        for start in range(0, len(jobs), POST_BATCH):
+            try:
+                post_jobs(jobs[start:start + POST_BATCH], portal_name)
+            except SystemExit:
+                # post_jobs() exits when the site can't be reached or refuses the batch. Carry on:
+                # the server often finishes a batch it was slow to answer.
+                failed_batches += 1
+        if failed_batches:
+            # Not marked as seen, so the next run sends these again (inserted ones count as duplicates).
+            print(f"[{portal_name}] {failed_batches} batch(es) unconfirmed, will retry next run")
             continue
         save_seen_lines(portal_name, (seen or set()) | set(handled_lines))
 

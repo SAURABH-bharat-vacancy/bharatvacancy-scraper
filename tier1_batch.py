@@ -47,7 +47,7 @@ PORTALS = [
     ("ISRO", "Indian Space Research Organisation", "https://www.isro.gov.in/CurrentOpportunities.html", "PSU"),
     ("India Post", "Department of Posts", "https://www.indiapost.gov.in/vacancies", "PSU"),
     ("SAIL", "Steel Authority of India Limited", "https://sailcareers.com/", "PSU"),
-    ("Indian Coast Guard", "Indian Coast Guard", "https://www.indiancoastguard.gov.in/recruitment", "Defence"),
+    ("Indian Coast Guard", "Indian Coast Guard", "https://indiancoastguard.gov.in/", "Defence"),
 ]
 
 

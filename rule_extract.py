@@ -29,6 +29,12 @@ _PDF = re.compile(r"\.pdf(\?|#|$)", re.I)
 MAX_JOBS_PER_PAGE = 40
 
 
+def looks_like_notice(line: str) -> bool:
+    """True when a line's own text (not its URL, which says "recruitment" on every menu link of
+    some sites) reads like a notice."""
+    return bool(_KEYWORDS.search(_URL.sub("", line)))
+
+
 def _clean_title(text: str) -> str:
     text = _URL.sub("", text)
     text = re.sub(r"\s+", " ", text)
@@ -77,7 +83,18 @@ def _split_prefix(title: str) -> tuple[str, str | None]:
 _LINK_SEGMENT = re.compile(r"([^\[\]]*?)\s*\[(https?://[^\]\s]+)\]")
 
 
-def rule_based_jobs(lines: list[str], page_url: str) -> list[dict]:
+def _first_sentence(title: str, limit: int = 200) -> str:
+    """Some listings (NTPC) write a whole paragraph in front of the link: keep its first
+    sentence, which names the post and advertisement number."""
+    if len(title) <= limit:
+        return title
+    end = re.search(r"\.\s+(?=[A-Z])", title[40:limit])
+    if end:
+        return title[: 40 + end.start()]
+    return title[:limit].rsplit(" ", 1)[0]
+
+
+def rule_based_jobs(lines: list[str], page_url: str, limit: int = MAX_JOBS_PER_PAGE) -> list[dict]:
     """Each link's own text is the text between the previous link and it. Adjacent links are
     often merged onto one very long line, so lines are split at the bracketed URLs.
     """
@@ -102,6 +119,7 @@ def rule_based_jobs(lines: list[str], page_url: str) -> list[dict]:
             title = pending_title if (len(text) < 20 and pending_title) else text
             pending_title = None
             title, posted = _split_prefix(title)
+            title = _first_sentence(title)
 
             # Menu links ("Recruitment Advertisements") are short; real notices either point at a
             # PDF or are written out in a full line.
@@ -128,6 +146,6 @@ def rule_based_jobs(lines: list[str], page_url: str) -> list[dict]:
             if posted:
                 job["posted_date"] = posted  # only a date at the very start of the line, see _split_prefix
             jobs.append(job)
-            if len(jobs) >= MAX_JOBS_PER_PAGE:
+            if len(jobs) >= limit:
                 return jobs
     return jobs

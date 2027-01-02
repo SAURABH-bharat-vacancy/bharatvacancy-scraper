@@ -38,7 +38,8 @@ PORTALS = [
     # used by cron/run-tier1.php so a row found by either side dedupes against the other.
     ("Coal India", "Coal India Limited", "https://www.coalindia.in/career-cil/jobs-coal-india/", "PSU"),
     ("NTPC", "NTPC Limited", "https://careers.ntpc.co.in/recruitment/", "PSU"),
-    ("Indian Coast Guard", "Indian Coast Guard", "https://www.indiancoastguard.gov.in/recruitment", "Defence"),
+    # The www. address answers 400 since late 2026; the bare domain works.
+    ("Indian Coast Guard", "Indian Coast Guard", "https://indiancoastguard.gov.in/", "Defence"),
     ("BSF", "Border Security Force", "https://rectt.bsf.gov.in/", "Police"),
     ("BPCL", "Bharat Petroleum Corporation Limited", "https://www.bharatpetroleum.in/careers/job-openings", "PSU"),
     ("BPSC", "Bihar Public Service Commission", "https://bpsc.bihar.gov.in/", "State"),
@@ -48,6 +49,9 @@ PORTALS = [
     # EPFO moved to epfo.gov.in and its recruitments page is filled in by script: a plain fetch
     # returns only ~440 characters (checked 2026-10-28), so it needs the rendered page.
     ("EPFO", "Employees' Provident Fund Organisation", "https://www.epfo.gov.in/recruitments/", "PSU"),
+    # Rebuilt as a script-rendered app: a plain fetch returns 8 characters, which is why
+    # cron/run-tier2.php stopped adding rows (checked 2027-01-02).
+    ("AP Police SLPRB", "Andhra Pradesh State Level Police Recruitment Board", "https://slprb.ap.gov.in/UI/recruitments", "Police"),
 ]
 
 
